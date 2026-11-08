@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.cache/
+results/runs/
+data/real/raw/
+*.egg-info/
+.DS_Store
+# local secrets and editor/scratch files
+.env.*
+!.env.example
+.vscode/
+check_key.py
