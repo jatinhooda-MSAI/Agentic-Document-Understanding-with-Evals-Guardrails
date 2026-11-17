@@ -1,0 +1,4235 @@
+{
+ "drawing_id": "dev-006",
+ "archetype": "motor_control",
+ "seed": 1006,
+ "n_pages": 2,
+ "annotation_style": "desc",
+ "crowded": true,
+ "preferred_manufacturer": "Orvane Controls",
+ "supply_voltage": 240,
+ "devices": [
+  {
+   "tag": "CB1",
+   "category": "circuit_breaker",
+   "scope": "supply",
+   "part_number": "OV-MCB-3P-D60",
+   "acceptable": [
+    "OV-MCB-3P-D60",
+    "TWB3060D",
+    "QA3D060"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "BREAKER, 3-POLE, 60A, CURVE D",
+   "terminals": [],
+   "specs": {
+    "poles": 3,
+    "amps": 60,
+    "curve": "D"
+   },
+   "context": {
+    "motor": "M1",
+    "hp": 10,
+    "voltage": 240
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "CB2",
+   "category": "circuit_breaker",
+   "scope": "supply",
+   "part_number": "OV-MCB-3P-D10",
+   "acceptable": [
+    "OV-MCB-3P-D10",
+    "TWB3010D",
+    "QA3D010"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "3P D10 CB",
+   "terminals": [],
+   "specs": {
+    "poles": 3,
+    "amps": 10,
+    "curve": "D"
+   },
+   "context": {
+    "motor": "M2",
+    "hp": 1,
+    "voltage": 240
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "CB3",
+   "category": "circuit_breaker",
+   "scope": "supply",
+   "part_number": "OV-MCB-3P-D15",
+   "acceptable": [
+    "OV-MCB-3P-D15",
+    "TWB3015D",
+    "QA3D015"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "3P D15 CB",
+   "terminals": [],
+   "specs": {
+    "poles": 3,
+    "amps": 15,
+    "curve": "D"
+   },
+   "context": {
+    "motor": "M3",
+    "hp": 2,
+    "voltage": 240
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "CB4",
+   "category": "circuit_breaker",
+   "scope": "supply",
+   "part_number": "OV-MCB-3P-D50",
+   "acceptable": [
+    "OV-MCB-3P-D50",
+    "TWB3050D",
+    "QA3D050"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "CB 3P 50A D-CURVE",
+   "terminals": [],
+   "specs": {
+    "poles": 3,
+    "amps": 50,
+    "curve": "D"
+   },
+   "context": {
+    "motor": "M4",
+    "hp": 7.5,
+    "voltage": 240
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "CB5",
+   "category": "circuit_breaker",
+   "scope": "supply",
+   "part_number": "OV-MCB-3P-D20",
+   "acceptable": [
+    "OV-MCB-3P-D20",
+    "TWB3020D",
+    "QA3D020"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "MCB 3P D20",
+   "terminals": [],
+   "specs": {
+    "poles": 3,
+    "amps": 20,
+    "curve": "D"
+   },
+   "context": {
+    "motor": "M5",
+    "hp": 3,
+    "voltage": 240
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "DS1",
+   "category": "disconnect",
+   "scope": "supply",
+   "part_number": "OV-DS3-100",
+   "acceptable": [
+    "OV-DS3-100",
+    "TW100DS3",
+    "QDS100"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "100A NON-FUSED DISC SW",
+   "terminals": [],
+   "specs": {
+    "amps": 100,
+    "poles": 3
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "FU1",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "OV-FCC-2",
+   "acceptable": [
+    "OV-FCC-2",
+    "TWF-CC2",
+    "QFCC02"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "2A CLASS CC FUSE",
+   "terminals": [],
+   "specs": {
+    "amps": 2,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "FU2",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "OV-FCC-2",
+   "acceptable": [
+    "OV-FCC-2",
+    "TWF-CC2",
+    "QFCC02"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "FUSE CC 2A",
+   "terminals": [],
+   "specs": {
+    "amps": 2,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "FU3",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "OV-FCC-2",
+   "acceptable": [
+    "OV-FCC-2",
+    "TWF-CC2",
+    "QFCC02"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "FUSE CC 2A",
+   "terminals": [],
+   "specs": {
+    "amps": 2,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "K1",
+   "category": "contactor",
+   "scope": "supply",
+   "part_number": "OV-C32-A120",
+   "acceptable": [
+    "OV-C32-A120",
+    "TWK32-120A",
+    "QC032Q1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "CONTACTOR 32A 120VAC COIL",
+   "terminals": [],
+   "specs": {
+    "amps": 32,
+    "coil": "120VAC",
+    "poles": 3
+   },
+   "context": {
+    "motor": "M1",
+    "hp": 10,
+    "voltage": 240,
+    "fla": 28.0
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "K2",
+   "category": "contactor",
+   "scope": "supply",
+   "part_number": "OV-C09-A120",
+   "acceptable": [
+    "OV-C09-A120",
+    "TWK9-120A",
+    "QC009Q1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "9A CONTACTOR 120VAC",
+   "terminals": [],
+   "specs": {
+    "amps": 9,
+    "coil": "120VAC",
+    "poles": 3
+   },
+   "context": {
+    "motor": "M2",
+    "hp": 1,
+    "voltage": 240,
+    "fla": 4.2
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "K3",
+   "category": "contactor",
+   "scope": "supply",
+   "part_number": "OV-C09-A120",
+   "acceptable": [
+    "OV-C09-A120",
+    "TWK9-120A",
+    "QC009Q1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "MAG CONTACTOR 9A, 120 VAC COIL",
+   "terminals": [],
+   "specs": {
+    "amps": 9,
+    "coil": "120VAC",
+    "poles": 3
+   },
+   "context": {
+    "motor": "M3",
+    "hp": 2,
+    "voltage": 240,
+    "fla": 6.8
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "K4",
+   "category": "contactor",
+   "scope": "supply",
+   "part_number": "OV-C25-A120",
+   "acceptable": [
+    "OV-C25-A120",
+    "TWK25-120A",
+    "QC025Q1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "25A CONTACTOR 120VAC",
+   "terminals": [],
+   "specs": {
+    "amps": 25,
+    "coil": "120VAC",
+    "poles": 3
+   },
+   "context": {
+    "motor": "M4",
+    "hp": 7.5,
+    "voltage": 240,
+    "fla": 22.0
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "K5",
+   "category": "contactor",
+   "scope": "supply",
+   "part_number": "OV-C12-A120",
+   "acceptable": [
+    "OV-C12-A120",
+    "TWK12-120A",
+    "QC012Q1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "12A CONTACTOR 120VAC",
+   "terminals": [],
+   "specs": {
+    "amps": 12,
+    "coil": "120VAC",
+    "poles": 3
+   },
+   "context": {
+    "motor": "M5",
+    "hp": 3,
+    "voltage": 240,
+    "fla": 9.6
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "LT1",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "OV-PL-WHT-A120",
+   "acceptable": [
+    "OV-PL-WHT-A120",
+    "TW22PLW120",
+    "QPLWQ1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PL WHITE 120VAC",
+   "terminals": [],
+   "specs": {
+    "color": "white",
+    "voltage": "120VAC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "LT2",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "OV-PL-GRN-A120",
+   "acceptable": [
+    "OV-PL-GRN-A120",
+    "TW22PLG120",
+    "QPLGQ1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "LED INDICATOR GREEN 120VAC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "120VAC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "LT3",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "OV-PL-GRN-A120",
+   "acceptable": [
+    "OV-PL-GRN-A120",
+    "TW22PLG120",
+    "QPLGQ1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PL GREEN 120VAC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "120VAC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "LT4",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "OV-PL-GRN-A120",
+   "acceptable": [
+    "OV-PL-GRN-A120",
+    "TW22PLG120",
+    "QPLGQ1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PL GREEN 120VAC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "120VAC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "LT5",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "OV-PL-GRN-A120",
+   "acceptable": [
+    "OV-PL-GRN-A120",
+    "TW22PLG120",
+    "QPLGQ1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "LED INDICATOR GREEN 120VAC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "120VAC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "LT6",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "OV-PL-GRN-A120",
+   "acceptable": [
+    "OV-PL-GRN-A120",
+    "TW22PLG120",
+    "QPLGQ1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "LED INDICATOR GREEN 120VAC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "120VAC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "M1",
+   "category": "motor",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "hp": 10,
+    "voltage": 240
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "M2",
+   "category": "motor",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "hp": 1,
+    "voltage": 240
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "M3",
+   "category": "motor",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "hp": 2,
+    "voltage": 240
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "M4",
+   "category": "motor",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "hp": 7.5,
+    "voltage": 240
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "M5",
+   "category": "motor",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "hp": 3,
+    "voltage": 240
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "OL1",
+   "category": "overload_relay",
+   "scope": "supply",
+   "part_number": "OV-OL-L",
+   "acceptable": [
+    "OV-OL-L",
+    "TWOL-2300320",
+    "QOL11"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "THERMAL OL 23-32A",
+   "terminals": [],
+   "specs": {
+    "range": "23-32",
+    "lo": 23.0,
+    "hi": 32.0
+   },
+   "context": {
+    "motor": "M1",
+    "hp": 10,
+    "voltage": 240,
+    "fla": 28.0
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "OL2",
+   "category": "overload_relay",
+   "scope": "supply",
+   "part_number": "OV-OL-E",
+   "acceptable": [
+    "OV-OL-E",
+    "TWOL-0400060",
+    "QOL05"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "OVERLOAD 4-6A",
+   "terminals": [],
+   "specs": {
+    "range": "4-6",
+    "lo": 4.0,
+    "hi": 6.0
+   },
+   "context": {
+    "motor": "M2",
+    "hp": 1,
+    "voltage": 240,
+    "fla": 4.2
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "OL3",
+   "category": "overload_relay",
+   "scope": "supply",
+   "part_number": "OV-OL-F",
+   "acceptable": [
+    "OV-OL-F",
+    "TWOL-0550080",
+    "QOL06"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "OVERLOAD 5.5-8A",
+   "terminals": [],
+   "specs": {
+    "range": "5.5-8",
+    "lo": 5.5,
+    "hi": 8.0
+   },
+   "context": {
+    "motor": "M3",
+    "hp": 2,
+    "voltage": 240,
+    "fla": 6.8
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "OL4",
+   "category": "overload_relay",
+   "scope": "supply",
+   "part_number": "OV-OL-K",
+   "acceptable": [
+    "OV-OL-K",
+    "TWOL-1700250",
+    "QOL10"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "THERMAL OL 17-25A",
+   "terminals": [],
+   "specs": {
+    "range": "17-25",
+    "lo": 17.0,
+    "hi": 25.0
+   },
+   "context": {
+    "motor": "M4",
+    "hp": 7.5,
+    "voltage": 240,
+    "fla": 22.0
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "OL5",
+   "category": "overload_relay",
+   "scope": "supply",
+   "part_number": "OV-OL-G",
+   "acceptable": [
+    "OV-OL-G",
+    "TWOL-0700100",
+    "QOL07"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "OVERLOAD 7-10A",
+   "terminals": [],
+   "specs": {
+    "range": "7-10",
+    "lo": 7.0,
+    "hi": 10.0
+   },
+   "context": {
+    "motor": "M5",
+    "hp": 3,
+    "voltage": 240,
+    "fla": 9.6
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "PB1",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-RED-1NC",
+   "acceptable": [
+    "OV-PB-RED-1NC",
+    "TW22PBR01",
+    "QPBR01"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PB RED N.C.",
+   "terminals": [],
+   "specs": {
+    "color": "red",
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB10",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-GRN-1NO",
+   "acceptable": [
+    "OV-PB-GRN-1NO",
+    "TW22PBG10",
+    "QPBG10"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PUSHBUTTON GREEN N.O.",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB2",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-GRN-1NO",
+   "acceptable": [
+    "OV-PB-GRN-1NO",
+    "TW22PBG10",
+    "QPBG10"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PB GREEN 1NO",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB3",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-RED-1NC",
+   "acceptable": [
+    "OV-PB-RED-1NC",
+    "TW22PBR01",
+    "QPBR01"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "22MM PB RED 1NC",
+   "terminals": [],
+   "specs": {
+    "color": "red",
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB4",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-GRN-1NO",
+   "acceptable": [
+    "OV-PB-GRN-1NO",
+    "TW22PBG10",
+    "QPBG10"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PB GREEN 1NO",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB5",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-RED-1NC",
+   "acceptable": [
+    "OV-PB-RED-1NC",
+    "TW22PBR01",
+    "QPBR01"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "22MM PB RED 1NC",
+   "terminals": [],
+   "specs": {
+    "color": "red",
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB6",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-GRN-1NO",
+   "acceptable": [
+    "OV-PB-GRN-1NO",
+    "TW22PBG10",
+    "QPBG10"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PUSHBUTTON GREEN N.O.",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB7",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-RED-1NC",
+   "acceptable": [
+    "OV-PB-RED-1NC",
+    "TW22PBR01",
+    "QPBR01"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PB RED N.C.",
+   "terminals": [],
+   "specs": {
+    "color": "red",
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB8",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-GRN-1NO",
+   "acceptable": [
+    "OV-PB-GRN-1NO",
+    "TW22PBG10",
+    "QPBG10"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PB GREEN 1NO",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB9",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-RED-1NC",
+   "acceptable": [
+    "OV-PB-RED-1NC",
+    "TW22PBR01",
+    "QPBR01"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PB RED 1NC",
+   "terminals": [],
+   "specs": {
+    "color": "red",
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PDB1",
+   "category": "power_distribution_block",
+   "scope": "supply",
+   "part_number": "OV-PDB3-115",
+   "acceptable": [
+    "OV-PDB3-115",
+    "TWPD115",
+    "QPB115"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PDB 3P 115A",
+   "terminals": [],
+   "specs": {
+    "amps": 115,
+    "poles": 3
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "T1",
+   "category": "control_transformer",
+   "scope": "supply",
+   "part_number": "OV-CT150-240",
+   "acceptable": [
+    "OV-CT150-240",
+    "TWX150L",
+    "QXF0150240"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "XFMR 150VA 240-120V",
+   "terminals": [],
+   "specs": {
+    "va": 150,
+    "primary": 240,
+    "secondary": 120
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "TB1",
+   "category": "terminal_block",
+   "scope": "supply",
+   "part_number": "OV-TB-16",
+   "acceptable": [
+    "OV-TB-16",
+    "TWT16",
+    "QTB16"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "TB FEED-THRU, SIZE FOR CONDUCTOR",
+   "terminals": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "specs": {
+    "size": "16",
+    "kind": "feed-through",
+    "min_awg": "12",
+    "max_awg": "6"
+   },
+   "context": {
+    "max_gauge": "6"
+   },
+   "hard_cases": [
+    "ambiguous_description"
+   ],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "wire_number": "L1A",
+   "gauge": "3",
+   "kind": "power",
+   "tags": [
+    "DS1",
+    "PDB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "L2A",
+   "gauge": "3",
+   "kind": "power",
+   "tags": [
+    "DS1",
+    "PDB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "L3A",
+   "gauge": "3",
+   "kind": "power",
+   "tags": [
+    "DS1",
+    "PDB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1L1",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1L2",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1L3",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "111",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "CB1",
+    "K1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "112",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "CB1",
+    "K1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "113",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "CB1",
+    "K1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "121",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "K1",
+    "OL1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "122",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "K1",
+    "OL1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "123",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "K1",
+    "OL1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "131",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "OL1",
+    "TB1-1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "132",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "OL1",
+    "TB1-2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "133",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "OL1",
+    "TB1-3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1T1",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "TB1-1",
+    "M1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1T2",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "TB1-2",
+    "M1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1T3",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "TB1-3",
+    "M1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2L1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2L2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2L3",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "211",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB2",
+    "K2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "212",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB2",
+    "K2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "213",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB2",
+    "K2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "221",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "K2",
+    "OL2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "222",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "K2",
+    "OL2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "223",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "K2",
+    "OL2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "231",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "OL2",
+    "TB1-4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "232",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "OL2",
+    "TB1-5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "233",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "OL2",
+    "TB1-6"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2T1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB1-4",
+    "M2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2T2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB1-5",
+    "M2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2T3",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB1-6",
+    "M2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3L1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3L2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3L3",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "311",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB3",
+    "K3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "312",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB3",
+    "K3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "313",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB3",
+    "K3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "321",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "K3",
+    "OL3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "322",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "K3",
+    "OL3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "323",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "K3",
+    "OL3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "331",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "OL3",
+    "TB1-7"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "332",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "OL3",
+    "TB1-8"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "333",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "OL3",
+    "TB1-9"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3T1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB1-7",
+    "M3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3T2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB1-8",
+    "M3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3T3",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB1-9",
+    "M3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "4L1",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "4L2",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "4L3",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "411",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "CB4",
+    "K4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "412",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "CB4",
+    "K4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "413",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "CB4",
+    "K4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "421",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "K4",
+    "OL4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "422",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "K4",
+    "OL4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "423",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "K4",
+    "OL4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "431",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "OL4",
+    "TB1-10"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "432",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "OL4",
+    "TB1-11"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "433",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "OL4",
+    "TB1-12"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "4T1",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "TB1-10",
+    "M4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "4T2",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "TB1-11",
+    "M4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "4T3",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "TB1-12",
+    "M4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "5L1",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "5L2",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "5L3",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "511",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "CB5",
+    "K5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "512",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "CB5",
+    "K5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "513",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "CB5",
+    "K5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "521",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "K5",
+    "OL5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "522",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "K5",
+    "OL5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "523",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "K5",
+    "OL5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "531",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "OL5",
+    "TB1-13"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "532",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "OL5",
+    "TB1-14"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "533",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "OL5",
+    "TB1-15"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "5T1",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "TB1-13",
+    "M5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "5T2",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "TB1-14",
+    "M5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "5T3",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "TB1-15",
+    "M5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "6L1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "FU1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "6L2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "FU2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "611",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "FU1",
+    "T1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "612",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "FU2",
+    "T1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "X1",
+   "gauge": "14",
+   "kind": "control_ac",
+   "tags": [
+    "T1",
+    "FU3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "FU3",
+    "LT1",
+    "PB1",
+    "K1",
+    "PB3",
+    "K2",
+    "PB5",
+    "K3",
+    "PB7",
+    "K4",
+    "PB9",
+    "K5"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "T1",
+    "LT1",
+    "K1",
+    "LT2",
+    "K2",
+    "LT3",
+    "K3",
+    "LT4",
+    "K4",
+    "LT5",
+    "K5",
+    "LT6"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "10",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB1",
+    "PB2",
+    "K1"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "11",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB2",
+    "K1",
+    "OL1"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "12",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "OL1",
+    "K1"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "13",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "K1",
+    "LT2"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "14",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB3",
+    "PB4",
+    "K2"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "15",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB4",
+    "K2",
+    "OL2"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "16",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "OL2",
+    "K2"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "17",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "K2",
+    "LT3"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "18",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB5",
+    "PB6",
+    "K3"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "19",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB6",
+    "K3",
+    "OL3"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "20",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "OL3",
+    "K3"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "21",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "K3",
+    "LT4"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "22",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB7",
+    "PB8",
+    "K4"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "23",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB8",
+    "K4",
+    "OL4"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "24",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "OL4",
+    "K4"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "25",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "K4",
+    "LT5"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "26",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB9",
+    "PB10",
+    "K5"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "27",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB10",
+    "K5",
+    "OL5"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "28",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "OL5",
+    "K5"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "29",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "K5",
+    "LT6"
+   ],
+   "page": 2
+  }
+ ],
+ "hard_cases": [
+  {
+   "type": "ambiguous_description",
+   "tags": [
+    "TB1"
+   ],
+   "detail": "TB FEED-THRU, SIZE FOR CONDUCTOR"
+  },
+  {
+   "type": "crowded_layout",
+   "tags": [],
+   "detail": ""
+  }
+ ],
+ "drawn": {
+  "devices": [
+   {
+    "tag": "CB1",
+    "device_type": "circuit_breaker",
+    "page": 1,
+    "texts": [
+     "60A",
+     "BREAKER, 3-POLE, 60A, CURVE D"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "CB2",
+    "device_type": "circuit_breaker",
+    "page": 1,
+    "texts": [
+     "10A",
+     "3P D10 CB"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "CB3",
+    "device_type": "circuit_breaker",
+    "page": 1,
+    "texts": [
+     "15A",
+     "3P D15 CB"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "CB4",
+    "device_type": "circuit_breaker",
+    "page": 1,
+    "texts": [
+     "50A",
+     "CB 3P 50A D-CURVE"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "CB5",
+    "device_type": "circuit_breaker",
+    "page": 1,
+    "texts": [
+     "20A",
+     "MCB 3P D20"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "DS1",
+    "device_type": "disconnect",
+    "page": 1,
+    "texts": [
+     "100A",
+     "100A NON-FUSED DISC SW"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU1",
+    "device_type": "fuse",
+    "page": 1,
+    "texts": [
+     "2A",
+     "2A CLASS CC FUSE"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU2",
+    "device_type": "fuse",
+    "page": 1,
+    "texts": [
+     "2A",
+     "FUSE CC 2A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU3",
+    "device_type": "fuse",
+    "page": 1,
+    "texts": [
+     "2A",
+     "FUSE CC 2A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "K1",
+    "device_type": "contactor",
+    "page": 1,
+    "texts": [
+     "CONTACTOR 32A 120VAC COIL"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "K2",
+    "device_type": "contactor",
+    "page": 1,
+    "texts": [
+     "9A CONTACTOR 120VAC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "K3",
+    "device_type": "contactor",
+    "page": 1,
+    "texts": [
+     "MAG CONTACTOR 9A, 120 VAC COIL"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "K4",
+    "device_type": "contactor",
+    "page": 1,
+    "texts": [
+     "25A CONTACTOR 120VAC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "K5",
+    "device_type": "contactor",
+    "page": 1,
+    "texts": [
+     "12A CONTACTOR 120VAC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "M1",
+    "device_type": "motor",
+    "page": 1,
+    "texts": [
+     "10 HP",
+     "240V 3PH"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "M2",
+    "device_type": "motor",
+    "page": 1,
+    "texts": [
+     "1 HP",
+     "240V 3PH",
+     "BY OTHERS"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "M3",
+    "device_type": "motor",
+    "page": 1,
+    "texts": [
+     "2 HP",
+     "240V 3PH",
+     "BY OTHERS"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "M4",
+    "device_type": "motor",
+    "page": 1,
+    "texts": [
+     "7.5 HP",
+     "240V 3PH"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "M5",
+    "device_type": "motor",
+    "page": 1,
+    "texts": [
+     "3 HP",
+     "240V 3PH"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "OL1",
+    "device_type": "overload_relay",
+    "page": 1,
+    "texts": [
+     "THERMAL OL 23-32A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "OL2",
+    "device_type": "overload_relay",
+    "page": 1,
+    "texts": [
+     "OVERLOAD 4-6A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "OL3",
+    "device_type": "overload_relay",
+    "page": 1,
+    "texts": [
+     "OVERLOAD 5.5-8A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "OL4",
+    "device_type": "overload_relay",
+    "page": 1,
+    "texts": [
+     "THERMAL OL 17-25A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "OL5",
+    "device_type": "overload_relay",
+    "page": 1,
+    "texts": [
+     "OVERLOAD 7-10A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PDB1",
+    "device_type": "power_distribution_block",
+    "page": 1,
+    "texts": [
+     "PDB 3P 115A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "T1",
+    "device_type": "control_transformer",
+    "page": 1,
+    "texts": [
+     "150VA",
+     "240-120V",
+     "XFMR 150VA 240-120V"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "TB1",
+    "device_type": "terminal_block",
+    "page": 1,
+    "texts": [],
+    "terminals": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   },
+   {
+    "tag": "K1",
+    "device_type": "contactor",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "K2",
+    "device_type": "contactor",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "K3",
+    "device_type": "contactor",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "K4",
+    "device_type": "contactor",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "K5",
+    "device_type": "contactor",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "LT1",
+    "device_type": "pilot_light",
+    "page": 2,
+    "texts": [
+     "W",
+     "PL WHITE 120VAC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT2",
+    "device_type": "pilot_light",
+    "page": 2,
+    "texts": [
+     "G",
+     "LED INDICATOR GREEN 120VAC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT3",
+    "device_type": "pilot_light",
+    "page": 2,
+    "texts": [
+     "G",
+     "PL GREEN 120VAC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT4",
+    "device_type": "pilot_light",
+    "page": 2,
+    "texts": [
+     "G",
+     "PL GREEN 120VAC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT5",
+    "device_type": "pilot_light",
+    "page": 2,
+    "texts": [
+     "G",
+     "LED INDICATOR GREEN 120VAC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT6",
+    "device_type": "pilot_light",
+    "page": 2,
+    "texts": [
+     "G",
+     "LED INDICATOR GREEN 120VAC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "OL1",
+    "device_type": "overload_relay",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "OL2",
+    "device_type": "overload_relay",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "OL3",
+    "device_type": "overload_relay",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "OL4",
+    "device_type": "overload_relay",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "OL5",
+    "device_type": "overload_relay",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "PB1",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [
+     "PB RED N.C."
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB10",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [
+     "PUSHBUTTON GREEN N.O."
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB2",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [
+     "PB GREEN 1NO"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB3",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [
+     "22MM PB RED 1NC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB4",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [
+     "PB GREEN 1NO"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB5",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [
+     "22MM PB RED 1NC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB6",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [
+     "PUSHBUTTON GREEN N.O."
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB7",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [
+     "PB RED N.C."
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB8",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [
+     "PB GREEN 1NO"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB9",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [
+     "PB RED 1NC"
+    ],
+    "terminals": []
+   }
+  ],
+  "wires": [
+   {
+    "wire_number": "L1A",
+    "gauge": "3",
+    "tags": [
+     "DS1",
+     "PDB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "L2A",
+    "gauge": "3",
+    "tags": [
+     "DS1",
+     "PDB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "L3A",
+    "gauge": "3",
+    "tags": [
+     "DS1",
+     "PDB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1L1",
+    "gauge": "6",
+    "tags": [
+     "PDB1",
+     "CB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1L2",
+    "gauge": "6",
+    "tags": [
+     "PDB1",
+     "CB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1L3",
+    "gauge": "6",
+    "tags": [
+     "PDB1",
+     "CB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "111",
+    "gauge": "6",
+    "tags": [
+     "CB1",
+     "K1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "112",
+    "gauge": "6",
+    "tags": [
+     "CB1",
+     "K1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "113",
+    "gauge": "6",
+    "tags": [
+     "CB1",
+     "K1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "121",
+    "gauge": "6",
+    "tags": [
+     "K1",
+     "OL1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "122",
+    "gauge": "6",
+    "tags": [
+     "K1",
+     "OL1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "123",
+    "gauge": "6",
+    "tags": [
+     "K1",
+     "OL1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "131",
+    "gauge": "6",
+    "tags": [
+     "OL1",
+     "TB1-1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "132",
+    "gauge": "6",
+    "tags": [
+     "OL1",
+     "TB1-2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "133",
+    "gauge": "6",
+    "tags": [
+     "OL1",
+     "TB1-3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1T1",
+    "gauge": "6",
+    "tags": [
+     "TB1-1",
+     "M1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1T2",
+    "gauge": "6",
+    "tags": [
+     "TB1-2",
+     "M1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1T3",
+    "gauge": "6",
+    "tags": [
+     "TB1-3",
+     "M1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2L1",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2L2",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2L3",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "211",
+    "gauge": "14",
+    "tags": [
+     "CB2",
+     "K2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "212",
+    "gauge": "14",
+    "tags": [
+     "CB2",
+     "K2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "213",
+    "gauge": "14",
+    "tags": [
+     "CB2",
+     "K2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "221",
+    "gauge": "14",
+    "tags": [
+     "K2",
+     "OL2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "222",
+    "gauge": "14",
+    "tags": [
+     "K2",
+     "OL2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "223",
+    "gauge": "14",
+    "tags": [
+     "K2",
+     "OL2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "231",
+    "gauge": "14",
+    "tags": [
+     "OL2",
+     "TB1-4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "232",
+    "gauge": "14",
+    "tags": [
+     "OL2",
+     "TB1-5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "233",
+    "gauge": "14",
+    "tags": [
+     "OL2",
+     "TB1-6"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2T1",
+    "gauge": "14",
+    "tags": [
+     "TB1-4",
+     "M2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2T2",
+    "gauge": "14",
+    "tags": [
+     "TB1-5",
+     "M2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2T3",
+    "gauge": "14",
+    "tags": [
+     "TB1-6",
+     "M2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "3L1",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "3L2",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "3L3",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "311",
+    "gauge": "14",
+    "tags": [
+     "CB3",
+     "K3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "312",
+    "gauge": "14",
+    "tags": [
+     "CB3",
+     "K3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "313",
+    "gauge": "14",
+    "tags": [
+     "CB3",
+     "K3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "321",
+    "gauge": "14",
+    "tags": [
+     "K3",
+     "OL3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "322",
+    "gauge": "14",
+    "tags": [
+     "K3",
+     "OL3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "323",
+    "gauge": "14",
+    "tags": [
+     "K3",
+     "OL3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "331",
+    "gauge": "14",
+    "tags": [
+     "OL3",
+     "TB1-7"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "332",
+    "gauge": "14",
+    "tags": [
+     "OL3",
+     "TB1-8"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "333",
+    "gauge": "14",
+    "tags": [
+     "OL3",
+     "TB1-9"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "3T1",
+    "gauge": "14",
+    "tags": [
+     "TB1-7",
+     "M3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "3T2",
+    "gauge": "14",
+    "tags": [
+     "TB1-8",
+     "M3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "3T3",
+    "gauge": "14",
+    "tags": [
+     "TB1-9",
+     "M3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "4L1",
+    "gauge": "8",
+    "tags": [
+     "PDB1",
+     "CB4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "4L2",
+    "gauge": "8",
+    "tags": [
+     "PDB1",
+     "CB4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "4L3",
+    "gauge": "8",
+    "tags": [
+     "PDB1",
+     "CB4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "411",
+    "gauge": "8",
+    "tags": [
+     "CB4",
+     "K4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "412",
+    "gauge": "8",
+    "tags": [
+     "CB4",
+     "K4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "413",
+    "gauge": "8",
+    "tags": [
+     "CB4",
+     "K4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "421",
+    "gauge": "8",
+    "tags": [
+     "K4",
+     "OL4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "422",
+    "gauge": "8",
+    "tags": [
+     "K4",
+     "OL4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "423",
+    "gauge": "8",
+    "tags": [
+     "K4",
+     "OL4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "431",
+    "gauge": "8",
+    "tags": [
+     "OL4",
+     "TB1-10"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "432",
+    "gauge": "8",
+    "tags": [
+     "OL4",
+     "TB1-11"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "433",
+    "gauge": "8",
+    "tags": [
+     "OL4",
+     "TB1-12"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "4T1",
+    "gauge": "8",
+    "tags": [
+     "TB1-10",
+     "M4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "4T2",
+    "gauge": "8",
+    "tags": [
+     "TB1-11",
+     "M4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "4T3",
+    "gauge": "8",
+    "tags": [
+     "TB1-12",
+     "M4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "5L1",
+    "gauge": "12",
+    "tags": [
+     "PDB1",
+     "CB5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "5L2",
+    "gauge": "12",
+    "tags": [
+     "PDB1",
+     "CB5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "5L3",
+    "gauge": "12",
+    "tags": [
+     "PDB1",
+     "CB5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "511",
+    "gauge": "12",
+    "tags": [
+     "CB5",
+     "K5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "512",
+    "gauge": "12",
+    "tags": [
+     "CB5",
+     "K5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "513",
+    "gauge": "12",
+    "tags": [
+     "CB5",
+     "K5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "521",
+    "gauge": "12",
+    "tags": [
+     "K5",
+     "OL5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "522",
+    "gauge": "12",
+    "tags": [
+     "K5",
+     "OL5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "523",
+    "gauge": "12",
+    "tags": [
+     "K5",
+     "OL5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "531",
+    "gauge": "12",
+    "tags": [
+     "OL5",
+     "TB1-13"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "532",
+    "gauge": "12",
+    "tags": [
+     "OL5",
+     "TB1-14"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "533",
+    "gauge": "12",
+    "tags": [
+     "OL5",
+     "TB1-15"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "5T1",
+    "gauge": "12",
+    "tags": [
+     "TB1-13",
+     "M5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "5T2",
+    "gauge": "12",
+    "tags": [
+     "TB1-14",
+     "M5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "5T3",
+    "gauge": "12",
+    "tags": [
+     "TB1-15",
+     "M5"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "6L1",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "FU1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "6L2",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "FU2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "611",
+    "gauge": "14",
+    "tags": [
+     "FU1",
+     "T1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "612",
+    "gauge": "14",
+    "tags": [
+     "FU2",
+     "T1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "X1",
+    "gauge": "14",
+    "tags": [
+     "T1",
+     "FU3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1",
+    "gauge": null,
+    "tags": [
+     "FU3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1",
+    "gauge": null,
+    "tags": [
+     "LT1",
+     "PB1",
+     "K1",
+     "PB3",
+     "K2",
+     "PB5",
+     "K3",
+     "PB7",
+     "K4",
+     "PB9",
+     "K5"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "2",
+    "gauge": null,
+    "tags": [
+     "T1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2",
+    "gauge": null,
+    "tags": [
+     "LT1",
+     "K1",
+     "LT2",
+     "K2",
+     "LT3",
+     "K3",
+     "LT4",
+     "K4",
+     "LT5",
+     "K5",
+     "LT6"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "10",
+    "gauge": null,
+    "tags": [
+     "PB1",
+     "PB2",
+     "K1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "11",
+    "gauge": null,
+    "tags": [
+     "PB2",
+     "K1",
+     "OL1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "12",
+    "gauge": null,
+    "tags": [
+     "OL1",
+     "K1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "13",
+    "gauge": null,
+    "tags": [
+     "K1",
+     "LT2"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "14",
+    "gauge": null,
+    "tags": [
+     "PB3",
+     "PB4",
+     "K2"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "15",
+    "gauge": null,
+    "tags": [
+     "PB4",
+     "K2",
+     "OL2"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "16",
+    "gauge": null,
+    "tags": [
+     "OL2",
+     "K2"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "17",
+    "gauge": null,
+    "tags": [
+     "K2",
+     "LT3"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "18",
+    "gauge": null,
+    "tags": [
+     "PB5",
+     "PB6",
+     "K3"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "19",
+    "gauge": null,
+    "tags": [
+     "PB6",
+     "K3",
+     "OL3"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "20",
+    "gauge": null,
+    "tags": [
+     "OL3",
+     "K3"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "21",
+    "gauge": null,
+    "tags": [
+     "K3",
+     "LT4"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "22",
+    "gauge": null,
+    "tags": [
+     "PB7",
+     "PB8",
+     "K4"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "23",
+    "gauge": null,
+    "tags": [
+     "PB8",
+     "K4",
+     "OL4"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "24",
+    "gauge": null,
+    "tags": [
+     "OL4",
+     "K4"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "25",
+    "gauge": null,
+    "tags": [
+     "K4",
+     "LT5"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "26",
+    "gauge": null,
+    "tags": [
+     "PB9",
+     "PB10",
+     "K5"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "27",
+    "gauge": null,
+    "tags": [
+     "PB10",
+     "K5",
+     "OL5"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "28",
+    "gauge": null,
+    "tags": [
+     "OL5",
+     "K5"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "29",
+    "gauge": null,
+    "tags": [
+     "K5",
+     "LT6"
+    ],
+    "page": 2
+   }
+  ],
+  "bom_rows": [],
+  "notes": [
+   "ALL WIRING MTW STRANDED COPPER, 600V.",
+   "CONTROL WIRING #16 AWG, 24VDC WIRING #18 AWG UNLESS NOTED.",
+   "PREFERRED MANUFACTURER: ORVANE CONTROLS UNLESS NOTED.",
+   "MOTORS AND FIELD DEVICES BY OTHERS.",
+   "ENCLOSURE, SUBPANEL, DUCT AND DIN RAIL SIZED BY PANEL SHOP.",
+   "TB1: TB FEED-THRU, SIZE FOR CONDUCTOR."
+  ],
+  "title_block": {
+   "PROJECT": "PINE HARBOR MIXER SKID CONTROL PANEL",
+   "DWG NO": "E-DEV-006",
+   "REV": "A",
+   "DRAWN": "CAD",
+   "SCALE": "NONE",
+   "SHEETS": "2"
+  }
+ },
+ "quote": {
+  "drawing_id": "dev-006",
+  "lines": [
+   {
+    "part_number": "OV-MCB-3P-D10",
+    "description": "CIRCUIT BREAKER, 3P, 10A, CURVE D, 480Y/277VAC",
+    "category": "circuit_breaker",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 82.87,
+    "extended_sell": 103.59,
+    "tags": [
+     "CB2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-MCB-3P-D15",
+    "description": "CIRCUIT BREAKER, 3P, 15A, CURVE D, 480Y/277VAC",
+    "category": "circuit_breaker",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 94.32,
+    "extended_sell": 117.9,
+    "tags": [
+     "CB3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-MCB-3P-D20",
+    "description": "CIRCUIT BREAKER, 3P, 20A, CURVE D, 480Y/277VAC",
+    "category": "circuit_breaker",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 105.17,
+    "extended_sell": 131.46,
+    "tags": [
+     "CB5"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-MCB-3P-D50",
+    "description": "CIRCUIT BREAKER, 3P, 50A, CURVE D, 480Y/277VAC",
+    "category": "circuit_breaker",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 169.61,
+    "extended_sell": 212.01,
+    "tags": [
+     "CB4"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-MCB-3P-D60",
+    "description": "CIRCUIT BREAKER, 3P, 60A, CURVE D, 480Y/277VAC",
+    "category": "circuit_breaker",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 185.31,
+    "extended_sell": 231.64,
+    "tags": [
+     "CB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-C09-A120",
+    "description": "CONTACTOR, 3P, 9A AC-3, 120VAC COIL, 1NO AUX",
+    "category": "contactor",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 86.66,
+    "extended_sell": 216.65,
+    "tags": [
+     "K2",
+     "K3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-C12-A120",
+    "description": "CONTACTOR, 3P, 12A AC-3, 120VAC COIL, 1NO AUX",
+    "category": "contactor",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 91.17,
+    "extended_sell": 113.96,
+    "tags": [
+     "K5"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-C25-A120",
+    "description": "CONTACTOR, 3P, 25A AC-3, 120VAC COIL, 1NO AUX",
+    "category": "contactor",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 148.56,
+    "extended_sell": 185.7,
+    "tags": [
+     "K4"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-C32-A120",
+    "description": "CONTACTOR, 3P, 32A AC-3, 120VAC COIL, 1NO AUX",
+    "category": "contactor",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 187.98,
+    "extended_sell": 234.97,
+    "tags": [
+     "K1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-CT150-240",
+    "description": "CONTROL TRANSFORMER, 150VA, 240V PRI, 120V SEC",
+    "category": "control_transformer",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 131.61,
+    "extended_sell": 164.51,
+    "tags": [
+     "T1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-DS3-100",
+    "description": "DISCONNECT SWITCH, 3P, 100A, NON-FUSED, W/ HANDLE",
+    "category": "disconnect",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 333.69,
+    "extended_sell": 417.11,
+    "tags": [
+     "DS1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-FCC-2",
+    "description": "FUSE, CLASS CC, 2A, 600V, TIME DELAY",
+    "category": "fuse",
+    "qty": 3.0,
+    "unit": "ea",
+    "unit_cost": 8.65,
+    "extended_sell": 32.44,
+    "tags": [
+     "FU1",
+     "FU2",
+     "FU3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-OL-E",
+    "description": "OVERLOAD RELAY, THERMAL, 4-6A, 1NO1NC",
+    "category": "overload_relay",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 67.58,
+    "extended_sell": 84.47,
+    "tags": [
+     "OL2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-OL-F",
+    "description": "OVERLOAD RELAY, THERMAL, 5.5-8A, 1NO1NC",
+    "category": "overload_relay",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 73.8,
+    "extended_sell": 92.25,
+    "tags": [
+     "OL3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-OL-G",
+    "description": "OVERLOAD RELAY, THERMAL, 7-10A, 1NO1NC",
+    "category": "overload_relay",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 77.3,
+    "extended_sell": 96.62,
+    "tags": [
+     "OL5"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-OL-K",
+    "description": "OVERLOAD RELAY, THERMAL, 17-25A, 1NO1NC",
+    "category": "overload_relay",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 94.56,
+    "extended_sell": 118.2,
+    "tags": [
+     "OL4"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-OL-L",
+    "description": "OVERLOAD RELAY, THERMAL, 23-32A, 1NO1NC",
+    "category": "overload_relay",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 109.17,
+    "extended_sell": 136.46,
+    "tags": [
+     "OL1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-PL-GRN-A120",
+    "description": "PILOT LIGHT, 22MM, LED, GREEN, 120VAC",
+    "category": "pilot_light",
+    "qty": 5.0,
+    "unit": "ea",
+    "unit_cost": 31.26,
+    "extended_sell": 195.38,
+    "tags": [
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT5",
+     "LT6"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-PL-WHT-A120",
+    "description": "PILOT LIGHT, 22MM, LED, WHITE, 120VAC",
+    "category": "pilot_light",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 31.89,
+    "extended_sell": 39.86,
+    "tags": [
+     "LT1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-PDB3-115",
+    "description": "POWER DISTRIBUTION BLOCK, 3P, 115A",
+    "category": "power_distribution_block",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 87.91,
+    "extended_sell": 109.89,
+    "tags": [
+     "PDB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-PB-GRN-1NO",
+    "description": "PUSHBUTTON, 22MM, FLUSH, GREEN, 1NO",
+    "category": "pushbutton",
+    "qty": 5.0,
+    "unit": "ea",
+    "unit_cost": 28.1,
+    "extended_sell": 175.62,
+    "tags": [
+     "PB2",
+     "PB4",
+     "PB6",
+     "PB8",
+     "PB10"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-PB-RED-1NC",
+    "description": "PUSHBUTTON, 22MM, FLUSH, RED, 1NC",
+    "category": "pushbutton",
+    "qty": 5.0,
+    "unit": "ea",
+    "unit_cost": 26.94,
+    "extended_sell": 168.38,
+    "tags": [
+     "PB1",
+     "PB3",
+     "PB5",
+     "PB7",
+     "PB9"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-TB-16",
+    "description": "TERMINAL BLOCK, FEED-THRU, 16MM2, 12-6 AWG",
+    "category": "terminal_block",
+    "qty": 15.0,
+    "unit": "ea",
+    "unit_cost": 5.03,
+    "extended_sell": 94.31,
+    "tags": [
+     "TB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-FH-CC-1P",
+    "description": "FUSE HOLDER, CLASS CC, 1P, DIN RAIL",
+    "category": "fuse_holder",
+    "qty": 3.0,
+    "unit": "ea",
+    "unit_cost": 14.19,
+    "extended_sell": 53.21,
+    "tags": [
+     "FU1",
+     "FU2",
+     "FU3"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "OV-TB-EB",
+    "description": "TERMINAL END BARRIER",
+    "category": "terminal_accessory",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 0.58,
+    "extended_sell": 0.72,
+    "tags": [
+     "TB1"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "OV-TB-ES",
+    "description": "TERMINAL END STOP",
+    "category": "terminal_accessory",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 1.24,
+    "extended_sell": 3.1,
+    "tags": [
+     "TB1"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "DIN35-STL",
+    "description": "DIN RAIL, 35MM, STEEL, PER FT",
+    "category": "din_rail",
+    "qty": 8.0,
+    "unit": "ft",
+    "unit_cost": 2.61,
+    "extended_sell": 26.1,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "ENC-363012",
+    "description": "ENCLOSURE, NEMA 12, 36X30X12 IN, STEEL",
+    "category": "enclosure",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 1247.38,
+    "extended_sell": 1559.23,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "SUB-3630",
+    "description": "SUBPANEL, 36X30 IN ENCLOSURE",
+    "category": "subpanel",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 115.91,
+    "extended_sell": 144.89,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "DUCT-2X3",
+    "description": "WIRE DUCT, 2X3 IN, SLOTTED, W/ COVER, PER FT",
+    "category": "wire_duct",
+    "qty": 16.0,
+    "unit": "ft",
+    "unit_cost": 3.96,
+    "extended_sell": 79.2,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "MTW-12",
+    "description": "WIRE, MTW, #12 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 17.0,
+    "unit": "ft",
+    "unit_cost": 0.27,
+    "extended_sell": 5.74,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-14",
+    "description": "WIRE, MTW, #14 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 38.0,
+    "unit": "ft",
+    "unit_cost": 0.18,
+    "extended_sell": 8.55,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-16",
+    "description": "WIRE, MTW, #16 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 102.0,
+    "unit": "ft",
+    "unit_cost": 0.13,
+    "extended_sell": 16.57,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-3",
+    "description": "WIRE, MTW, #3 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 3.0,
+    "unit": "ft",
+    "unit_cost": 2.06,
+    "extended_sell": 7.72,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-6",
+    "description": "WIRE, MTW, #6 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 16.0,
+    "unit": "ft",
+    "unit_cost": 1.06,
+    "extended_sell": 21.2,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-8",
+    "description": "WIRE, MTW, #8 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 16.0,
+    "unit": "ft",
+    "unit_cost": 0.67,
+    "extended_sell": 13.4,
+    "tags": [],
+    "source": "wiring"
+   }
+  ],
+  "wire_ft_by_gauge": {
+   "3": 2.44,
+   "6": 16.0,
+   "14": 37.6,
+   "8": 15.92,
+   "12": 16.38,
+   "16": 101.27
+  },
+  "terminations": 240,
+  "enclosure": "ENC-363012",
+  "enclosure_fits": true,
+  "labor_hours": 27.62,
+  "labor_cost": 2623.9,
+  "material_sell": 5413.01,
+  "total": 8036.91,
+  "flags": [],
+  "status": "draft",
+  "approved_by": null,
+  "notes": []
+ },
+ "injection": null
+}

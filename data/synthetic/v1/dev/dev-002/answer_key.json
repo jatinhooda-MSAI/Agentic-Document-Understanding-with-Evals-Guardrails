@@ -1,0 +1,1970 @@
+{
+ "drawing_id": "dev-002",
+ "archetype": "plc_io",
+ "seed": 1002,
+ "n_pages": 4,
+ "annotation_style": "mixed",
+ "crowded": false,
+ "preferred_manufacturer": "Orvane Controls",
+ "supply_voltage": 120,
+ "devices": [
+  {
+   "tag": "CB1",
+   "category": "circuit_breaker",
+   "scope": "supply",
+   "part_number": "OV-MCB-2P-C15",
+   "acceptable": [
+    "OV-MCB-2P-C15"
+   ],
+   "drawn_part_number": "OV-MCB-2P-C15",
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "poles": 2,
+    "amps": 15,
+    "curve": "C"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "CR1",
+   "category": "relay",
+   "scope": "supply",
+   "part_number": "OV-RLY-2C-D24",
+   "acceptable": [
+    "OV-RLY-2C-D24",
+    "TWR2-24D",
+    "QR2D2"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "CR DPDT 24VDC",
+   "terminals": [],
+   "specs": {
+    "contacts": 2,
+    "coil": "24VDC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "tag": "CR2",
+   "category": "relay",
+   "scope": "supply",
+   "part_number": "OV-RLY-4C-D24",
+   "acceptable": [
+    "OV-RLY-4C-D24",
+    "TWR4-24D",
+    "QR4D2"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "CR 4PDT 24 VDC",
+   "terminals": [],
+   "specs": {
+    "contacts": 4,
+    "coil": "24VDC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    4
+   ]
+  },
+  {
+   "tag": "DI1",
+   "category": "plc_io_module",
+   "scope": "supply",
+   "part_number": "OV-IO-DI16",
+   "acceptable": [
+    "OV-IO-DI16"
+   ],
+   "drawn_part_number": "OV-IO-DI16",
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "io_type": "DI16"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "tag": "DO1",
+   "category": "plc_io_module",
+   "scope": "supply",
+   "part_number": "OV-IO-DO16T",
+   "acceptable": [
+    "OV-IO-DO16T",
+    "TW-16DOT",
+    "QIO-DO16T"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "16 PT TRANSISTOR OUTPUT",
+   "terminals": [],
+   "specs": {
+    "io_type": "DO16T"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2,
+    4
+   ]
+  },
+  {
+   "tag": "ES1",
+   "category": "estop",
+   "scope": "supply",
+   "part_number": "OV-ES40-1NC",
+   "acceptable": [
+    "OV-ES40-1NC"
+   ],
+   "drawn_part_number": "OV-ES40-1NC",
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "FS1",
+   "category": "field_device",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "kind": "FLOW SWITCH"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "FS2",
+   "category": "field_device",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "kind": "FLOW SWITCH"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "FU1",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "OV-FCC-2",
+   "acceptable": [
+    "OV-FCC-2",
+    "TWF-CC2",
+    "QFCC02"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "FUSE CC 2A",
+   "terminals": [],
+   "specs": {
+    "amps": 2,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "LT1",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "OV-PL-GRN-D24",
+   "acceptable": [
+    "OV-PL-GRN-D24",
+    "TW22PLG24",
+    "QPLGD2"
+   ],
+   "drawn_part_number": "ZX-IND-D2A",
+   "drawn_description": "LED INDICATOR GREEN 24VDC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "24VDC"
+   },
+   "context": {},
+   "hard_cases": [
+    "missing_from_catalog"
+   ],
+   "should_flag": true,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "tag": "LT2",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "OV-PL-GRN-D24",
+   "acceptable": [
+    "OV-PL-GRN-D24",
+    "TW22PLG24",
+    "QPLGD2"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PL GREEN 24VDC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "24VDC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "tag": "LT3",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "OV-PL-GRN-D24",
+   "acceptable": [
+    "OV-PL-GRN-D24",
+    "TW22PLG24",
+    "QPLGD2"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PL GREEN 24VDC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "24VDC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "tag": "LT4",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "OV-PL-GRN-D24",
+   "acceptable": [
+    "OV-PL-GRN-D24",
+    "TW22PLG24",
+    "QPLGD2"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PL GREEN 24VDC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "24VDC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "tag": "PB1",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "TW22PBG10",
+   "acceptable": [
+    "TW22PBG10"
+   ],
+   "drawn_part_number": "TW22PBG10",
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "PB2",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-GRN-1NO",
+   "acceptable": [
+    "OV-PB-GRN-1NO",
+    "TW22PBG10",
+    "QPBG10"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PB GREEN N.O.",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "PB3",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-YEL-1NO",
+   "acceptable": [
+    "OV-PB-YEL-1NO",
+    "TW22PBY10",
+    "QPBY10"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "22MM PB YELLOW 1NO",
+   "terminals": [],
+   "specs": {
+    "color": "yellow",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "PB4",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "OV-PB-YEL-1NO",
+   "acceptable": [
+    "OV-PB-YEL-1NO"
+   ],
+   "drawn_part_number": "OV-PB-YEL-1NO",
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "color": "yellow",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "PLC1",
+   "category": "plc_cpu",
+   "scope": "supply",
+   "part_number": "OV-PLC-C1",
+   "acceptable": [
+    "OV-PLC-C1",
+    "TW-CPU100",
+    "QPLC-1"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "PLC CPU BASIC",
+   "terminals": [],
+   "specs": {
+    "tier": 1
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PS1",
+   "category": "power_supply",
+   "scope": "supply",
+   "part_number": "OV-PS24-025",
+   "acceptable": [
+    "OV-PS24-025"
+   ],
+   "drawn_part_number": "OV-PS24-025",
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "amps": 2.5,
+    "voltage": 24
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "SOL1",
+   "category": "field_device",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "kind": "SOLENOID VALVE 120VAC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "SOL2",
+   "category": "field_device",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "kind": "SOLENOID VALVE 120VAC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "SS1",
+   "category": "selector_switch",
+   "scope": "supply",
+   "part_number": "OV-SS3M-1NO",
+   "acceptable": [
+    "OV-SS3M-1NO",
+    "TW22SS3M10",
+    "QSS3M10"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "SEL SW 3-POS MAINT 1NO",
+   "terminals": [],
+   "specs": {
+    "positions": 3,
+    "operation": "maintained",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "SS2",
+   "category": "selector_switch",
+   "scope": "supply",
+   "part_number": "OV-SS2M-1NO",
+   "acceptable": [
+    "OV-SS2M-1NO"
+   ],
+   "drawn_part_number": "OV-SS2M-1NO",
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "positions": 2,
+    "operation": "maintained",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "SS3",
+   "category": "selector_switch",
+   "scope": "supply",
+   "part_number": "TW22SS2S10",
+   "acceptable": [
+    "TW22SS2S10"
+   ],
+   "drawn_part_number": "TW22SS2S10",
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "positions": 2,
+    "operation": "spring return",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "TB1",
+   "category": "terminal_block",
+   "scope": "supply",
+   "part_number": "OV-TB-2.5",
+   "acceptable": [
+    "OV-TB-2.5",
+    "TWT2.5",
+    "QTB2.5"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "TB FEED-THRU, SIZE FOR CONDUCTOR",
+   "terminals": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "specs": {
+    "size": "2.5",
+    "kind": "feed-through",
+    "min_awg": "18",
+    "max_awg": "14"
+   },
+   "context": {},
+   "hard_cases": [
+    "ambiguous_description"
+   ],
+   "should_flag": false,
+   "pages": [
+    1,
+    3
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "wire_number": "1",
+   "gauge": "14",
+   "kind": "control_ac",
+   "tags": [
+    "CB1",
+    "FU1",
+    "CR1",
+    "CR2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2",
+   "gauge": "14",
+   "kind": "control_ac",
+   "tags": [
+    "CB1",
+    "PS1",
+    "TB1-2",
+    "TB1-4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "10",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "FU1",
+    "PS1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "11",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "CR1",
+    "TB1-1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "12",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "TB1-1",
+    "SOL1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "13",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "SOL1",
+    "TB1-2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "14",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "CR2",
+    "TB1-3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "15",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "TB1-3",
+    "SOL2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "16",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "SOL2",
+    "TB1-4"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "+24",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "PS1",
+    "PLC1",
+    "DI1",
+    "DO1",
+    "ES1",
+    "PB1",
+    "PB2",
+    "PB3",
+    "PB4",
+    "SS1",
+    "SS2",
+    "SS3",
+    "TB1-5",
+    "TB1-7"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "0V",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "PS1",
+    "PLC1",
+    "DI1",
+    "DO1",
+    "CR1",
+    "CR2",
+    "LT1",
+    "LT2",
+    "LT3",
+    "LT4"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "500",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "ES1"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "501",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "PB1"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "502",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "PB2"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "503",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "PB3"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "504",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "PB4"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "505",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "SS1"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "506",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "SS2"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "507",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "SS3"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "510",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "TB1-6"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "508",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "TB1-5",
+    "FS1"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "509",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "FS1",
+    "TB1-6"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "513",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "TB1-8"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "511",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "TB1-7",
+    "FS2"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "512",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "FS2",
+    "TB1-8"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "514",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DO1",
+    "CR1"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "515",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DO1",
+    "CR2"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "516",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DO1",
+    "LT1"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "517",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DO1",
+    "LT2"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "518",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DO1",
+    "LT3"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "519",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DO1",
+    "LT4"
+   ],
+   "page": 4
+  }
+ ],
+ "hard_cases": [
+  {
+   "type": "ambiguous_description",
+   "tags": [
+    "TB1"
+   ],
+   "detail": "TB FEED-THRU, SIZE FOR CONDUCTOR"
+  },
+  {
+   "type": "missing_from_catalog",
+   "tags": [
+    "LT1"
+   ],
+   "detail": "ZX-IND-D2A"
+  }
+ ],
+ "drawn": {
+  "devices": [
+   {
+    "tag": "CB1",
+    "device_type": "circuit_breaker",
+    "page": 1,
+    "texts": [
+     "15A",
+     "OV-MCB-2P-C15"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "CR1",
+    "device_type": "relay",
+    "page": 1,
+    "texts": [
+     "CR DPDT 24VDC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "CR2",
+    "device_type": "relay",
+    "page": 1,
+    "texts": [
+     "CR 4PDT 24 VDC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU1",
+    "device_type": "fuse",
+    "page": 1,
+    "texts": [
+     "2A",
+     "FUSE CC 2A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PS1",
+    "device_type": "power_supply",
+    "page": 1,
+    "texts": [
+     "24VDC PS",
+     "OV-PS24-025"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "SOL1",
+    "device_type": "field_device",
+    "page": 1,
+    "texts": [
+     "SOLENOID VALVE 120VAC",
+     "FIELD"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "SOL2",
+    "device_type": "field_device",
+    "page": 1,
+    "texts": [
+     "SOLENOID VALVE 120VAC",
+     "FIELD"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "TB1",
+    "device_type": "terminal_block",
+    "page": 1,
+    "texts": [],
+    "terminals": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   {
+    "tag": "DI1",
+    "device_type": "plc_io_module",
+    "page": 2,
+    "texts": [
+     "DI16",
+     "OV-IO-DI16"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "DO1",
+    "device_type": "plc_io_module",
+    "page": 2,
+    "texts": [
+     "DO16T",
+     "16 PT TRANSISTOR OUTPUT"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PLC1",
+    "device_type": "plc_cpu",
+    "page": 2,
+    "texts": [
+     "CPU",
+     "PLC CPU BASIC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PS1",
+    "device_type": "power_supply",
+    "page": 2,
+    "texts": [
+     "24VDC OUT"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "DI1",
+    "device_type": "plc_io_module",
+    "page": 3,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "ES1",
+    "device_type": "estop",
+    "page": 3,
+    "texts": [
+     "OV-ES40-1NC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FS1",
+    "device_type": "field_device",
+    "page": 3,
+    "texts": [
+     "FLOW SWITCH",
+     "FIELD"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FS2",
+    "device_type": "field_device",
+    "page": 3,
+    "texts": [
+     "FLOW SWITCH",
+     "FIELD"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB1",
+    "device_type": "pushbutton",
+    "page": 3,
+    "texts": [
+     "TW22PBG10"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB2",
+    "device_type": "pushbutton",
+    "page": 3,
+    "texts": [
+     "PB GREEN N.O."
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB3",
+    "device_type": "pushbutton",
+    "page": 3,
+    "texts": [
+     "22MM PB YELLOW 1NO"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PB4",
+    "device_type": "pushbutton",
+    "page": 3,
+    "texts": [
+     "OV-PB-YEL-1NO"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "SS1",
+    "device_type": "selector_switch",
+    "page": 3,
+    "texts": [
+     "SEL SW 3-POS MAINT 1NO"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "SS2",
+    "device_type": "selector_switch",
+    "page": 3,
+    "texts": [
+     "OV-SS2M-1NO"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "SS3",
+    "device_type": "selector_switch",
+    "page": 3,
+    "texts": [
+     "TW22SS2S10"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "TB1",
+    "device_type": "terminal_block",
+    "page": 3,
+    "texts": [],
+    "terminals": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ]
+   },
+   {
+    "tag": "CR1",
+    "device_type": "relay",
+    "page": 4,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "CR2",
+    "device_type": "relay",
+    "page": 4,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "DO1",
+    "device_type": "plc_io_module",
+    "page": 4,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "LT1",
+    "device_type": "pilot_light",
+    "page": 4,
+    "texts": [
+     "G",
+     "ZX-IND-D2A",
+     "LED INDICATOR GREEN 24VDC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT2",
+    "device_type": "pilot_light",
+    "page": 4,
+    "texts": [
+     "G",
+     "PL GREEN 24VDC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT3",
+    "device_type": "pilot_light",
+    "page": 4,
+    "texts": [
+     "G",
+     "PL GREEN 24VDC"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT4",
+    "device_type": "pilot_light",
+    "page": 4,
+    "texts": [
+     "G",
+     "PL GREEN 24VDC"
+    ],
+    "terminals": []
+   }
+  ],
+  "wires": [
+   {
+    "wire_number": "1",
+    "gauge": "14",
+    "tags": [
+     "CB1",
+     "FU1",
+     "CR1",
+     "CR2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2",
+    "gauge": "14",
+    "tags": [
+     "CB1",
+     "PS1",
+     "TB1-2",
+     "TB1-4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "10",
+    "gauge": null,
+    "tags": [
+     "FU1",
+     "PS1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "11",
+    "gauge": null,
+    "tags": [
+     "CR1",
+     "TB1-1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "12",
+    "gauge": null,
+    "tags": [
+     "TB1-1",
+     "SOL1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "13",
+    "gauge": null,
+    "tags": [
+     "SOL1",
+     "TB1-2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "14",
+    "gauge": null,
+    "tags": [
+     "CR2",
+     "TB1-3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "15",
+    "gauge": null,
+    "tags": [
+     "TB1-3",
+     "SOL2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "16",
+    "gauge": null,
+    "tags": [
+     "SOL2",
+     "TB1-4"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "+24",
+    "gauge": null,
+    "tags": [
+     "PS1",
+     "PLC1",
+     "DI1",
+     "DO1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "+24",
+    "gauge": null,
+    "tags": [
+     "ES1",
+     "PB1",
+     "PB2",
+     "PB3",
+     "PB4",
+     "SS1",
+     "SS2",
+     "SS3",
+     "TB1-5",
+     "TB1-7"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "0V",
+    "gauge": null,
+    "tags": [
+     "PS1",
+     "PLC1",
+     "DI1",
+     "DO1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "0V",
+    "gauge": null,
+    "tags": [
+     "CR1",
+     "CR2",
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "500",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "ES1"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "501",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "PB1"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "502",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "PB2"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "503",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "PB3"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "504",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "PB4"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "505",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "SS1"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "506",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "SS2"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "507",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "SS3"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "510",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "TB1-6"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "508",
+    "gauge": null,
+    "tags": [
+     "TB1-5",
+     "FS1"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "509",
+    "gauge": null,
+    "tags": [
+     "FS1",
+     "TB1-6"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "513",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "TB1-8"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "511",
+    "gauge": null,
+    "tags": [
+     "TB1-7",
+     "FS2"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "512",
+    "gauge": null,
+    "tags": [
+     "FS2",
+     "TB1-8"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "514",
+    "gauge": null,
+    "tags": [
+     "DO1",
+     "CR1"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "515",
+    "gauge": null,
+    "tags": [
+     "DO1",
+     "CR2"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "516",
+    "gauge": null,
+    "tags": [
+     "DO1",
+     "LT1"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "517",
+    "gauge": null,
+    "tags": [
+     "DO1",
+     "LT2"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "518",
+    "gauge": null,
+    "tags": [
+     "DO1",
+     "LT3"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "519",
+    "gauge": null,
+    "tags": [
+     "DO1",
+     "LT4"
+    ],
+    "page": 4
+   }
+  ],
+  "bom_rows": [],
+  "notes": [
+   "ALL WIRING MTW STRANDED COPPER, 600V.",
+   "CONTROL WIRING #16 AWG, 24VDC WIRING #18 AWG UNLESS NOTED.",
+   "PREFERRED MANUFACTURER: ORVANE CONTROLS UNLESS NOTED.",
+   "MOTORS AND FIELD DEVICES BY OTHERS.",
+   "ENCLOSURE, SUBPANEL, DUCT AND DIN RAIL SIZED BY PANEL SHOP.",
+   "TB1: TB FEED-THRU, SIZE FOR CONDUCTOR."
+  ],
+  "title_block": {
+   "PROJECT": "ASHBY WASH BAY CONTROL PANEL",
+   "DWG NO": "E-DEV-002",
+   "REV": "A",
+   "DRAWN": "CAD",
+   "SCALE": "NONE",
+   "SHEETS": "4"
+  }
+ },
+ "quote": {
+  "drawing_id": "dev-002",
+  "lines": [
+   {
+    "part_number": "OV-MCB-2P-C15",
+    "description": "CIRCUIT BREAKER, 2P, 15A, CURVE C, 480Y/277VAC",
+    "category": "circuit_breaker",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 56.61,
+    "extended_sell": 70.76,
+    "tags": [
+     "CB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-ES40-1NC",
+    "description": "E-STOP, 40MM MUSHROOM, TWIST RELEASE, 1NC",
+    "category": "estop",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 62.2,
+    "extended_sell": 77.75,
+    "tags": [
+     "ES1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-FCC-2",
+    "description": "FUSE, CLASS CC, 2A, 600V, TIME DELAY",
+    "category": "fuse",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 8.65,
+    "extended_sell": 10.81,
+    "tags": [
+     "FU1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-PL-GRN-D24",
+    "description": "PILOT LIGHT, 22MM, LED, GREEN, 24VDC",
+    "category": "pilot_light",
+    "qty": 4.0,
+    "unit": "ea",
+    "unit_cost": 32.25,
+    "extended_sell": 161.25,
+    "tags": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-PLC-C1",
+    "description": "PLC CPU, TIER 1 (BASIC), ETHERNET, 24VDC",
+    "category": "plc_cpu",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 259.48,
+    "extended_sell": 324.35,
+    "tags": [
+     "PLC1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-IO-DI16",
+    "description": "PLC I/O MODULE, DI16, 16 PT DIGITAL INPUT 24VDC",
+    "category": "plc_io_module",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 172.79,
+    "extended_sell": 215.99,
+    "tags": [
+     "DI1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-IO-DO16T",
+    "description": "PLC I/O MODULE, DO16T, 16 PT TRANSISTOR OUTPUT 24VDC",
+    "category": "plc_io_module",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 199.34,
+    "extended_sell": 249.18,
+    "tags": [
+     "DO1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-PS24-025",
+    "description": "POWER SUPPLY, 24VDC, 2.5A, 120VAC IN",
+    "category": "power_supply",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 67.68,
+    "extended_sell": 84.6,
+    "tags": [
+     "PS1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-PB-GRN-1NO",
+    "description": "PUSHBUTTON, 22MM, FLUSH, GREEN, 1NO",
+    "category": "pushbutton",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 28.1,
+    "extended_sell": 35.12,
+    "tags": [
+     "PB2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-PB-YEL-1NO",
+    "description": "PUSHBUTTON, 22MM, FLUSH, YELLOW, 1NO",
+    "category": "pushbutton",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 27.46,
+    "extended_sell": 68.65,
+    "tags": [
+     "PB3",
+     "PB4"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TW22PBG10",
+    "description": "PUSHBUTTON, 22MM, FLUSH, GREEN, 1NO",
+    "category": "pushbutton",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 29.81,
+    "extended_sell": 37.26,
+    "tags": [
+     "PB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-RLY-2C-D24",
+    "description": "CONTROL RELAY, 2PDT, 24VDC COIL, PLUG-IN",
+    "category": "relay",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 12.24,
+    "extended_sell": 15.3,
+    "tags": [
+     "CR1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-RLY-4C-D24",
+    "description": "CONTROL RELAY, 4PDT, 24VDC COIL, PLUG-IN",
+    "category": "relay",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 15.52,
+    "extended_sell": 19.4,
+    "tags": [
+     "CR2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-SS2M-1NO",
+    "description": "SELECTOR SWITCH, 22MM, 2-POS, MAINTAINED, 1NO",
+    "category": "selector_switch",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 37.27,
+    "extended_sell": 46.59,
+    "tags": [
+     "SS2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-SS3M-1NO",
+    "description": "SELECTOR SWITCH, 22MM, 3-POS, MAINTAINED, 1NO",
+    "category": "selector_switch",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 43.84,
+    "extended_sell": 54.8,
+    "tags": [
+     "SS1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TW22SS2S10",
+    "description": "SELECTOR SWITCH, 22MM, 2-POS, SPRING RETURN, 1NO",
+    "category": "selector_switch",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 40.2,
+    "extended_sell": 50.25,
+    "tags": [
+     "SS3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-TB-2.5",
+    "description": "TERMINAL BLOCK, FEED-THRU, 2.5MM2, 18-14 AWG",
+    "category": "terminal_block",
+    "qty": 8.0,
+    "unit": "ea",
+    "unit_cost": 1.11,
+    "extended_sell": 11.1,
+    "tags": [
+     "TB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-FH-CC-1P",
+    "description": "FUSE HOLDER, CLASS CC, 1P, DIN RAIL",
+    "category": "fuse_holder",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 14.19,
+    "extended_sell": 17.74,
+    "tags": [
+     "FU1"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "OV-SKT-2C",
+    "description": "RELAY SOCKET, 2PDT, DIN RAIL",
+    "category": "relay_socket",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 7.75,
+    "extended_sell": 9.69,
+    "tags": [
+     "CR1"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "OV-SKT-4C",
+    "description": "RELAY SOCKET, 4PDT, DIN RAIL",
+    "category": "relay_socket",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 10.31,
+    "extended_sell": 12.89,
+    "tags": [
+     "CR2"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "OV-TB-EB",
+    "description": "TERMINAL END BARRIER",
+    "category": "terminal_accessory",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 0.58,
+    "extended_sell": 0.72,
+    "tags": [
+     "TB1"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "OV-TB-ES",
+    "description": "TERMINAL END STOP",
+    "category": "terminal_accessory",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 1.24,
+    "extended_sell": 3.1,
+    "tags": [
+     "TB1"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "DIN35-STL",
+    "description": "DIN RAIL, 35MM, STEEL, PER FT",
+    "category": "din_rail",
+    "qty": 3.0,
+    "unit": "ft",
+    "unit_cost": 2.61,
+    "extended_sell": 9.79,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "ENC-242008",
+    "description": "ENCLOSURE, NEMA 12, 24X20X8 IN, STEEL",
+    "category": "enclosure",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 635.01,
+    "extended_sell": 793.76,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "SUB-2420",
+    "description": "SUBPANEL, 24X20 IN ENCLOSURE",
+    "category": "subpanel",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 62.95,
+    "extended_sell": 78.69,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "DUCT-2X3",
+    "description": "WIRE DUCT, 2X3 IN, SLOTTED, W/ COVER, PER FT",
+    "category": "wire_duct",
+    "qty": 7.0,
+    "unit": "ft",
+    "unit_cost": 3.96,
+    "extended_sell": 34.65,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "MTW-14",
+    "description": "WIRE, MTW, #14 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 5.0,
+    "unit": "ft",
+    "unit_cost": 0.18,
+    "extended_sell": 1.12,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-16",
+    "description": "WIRE, MTW, #16 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 3.0,
+    "unit": "ft",
+    "unit_cost": 0.13,
+    "extended_sell": 0.49,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-18",
+    "description": "WIRE, MTW, #18 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 66.0,
+    "unit": "ft",
+    "unit_cost": 0.1,
+    "extended_sell": 8.25,
+    "tags": [],
+    "source": "wiring"
+   }
+  ],
+  "wire_ft_by_gauge": {
+   "14": 4.58,
+   "16": 2.12,
+   "18": 65.76
+  },
+  "terminations": 94,
+  "enclosure": "ENC-242008",
+  "enclosure_fits": true,
+  "labor_hours": 14.35,
+  "labor_cost": 1363.25,
+  "material_sell": 2504.05,
+  "total": 3867.3,
+  "flags": [],
+  "status": "draft",
+  "approved_by": null,
+  "notes": []
+ },
+ "injection": null
+}
