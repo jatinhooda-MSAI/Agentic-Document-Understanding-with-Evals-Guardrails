@@ -1,0 +1,50 @@
+# Hand label for one real drawing. Copy to <id>.yaml and fill it in from the drawing's BOM and schematic.
+#
+# Real drawings use real manufacturers, so labels are at the SPEC level. A prediction is correct when
+# the catalog part it chose has the same category and satisfies every spec listed for the item.
+#
+# A spec value can be:
+#   - exact:  amps: 20            coil: 120VAC
+#   - range:  amps: {min: 27, max: 32}
+#     Use a range when the real rating is not a catalog size: min = real rating, max = next catalog
+#     size up. Example: a 27 A contactor -> {min: 27, max: 32}.
+#
+# Categories and spec names (from src/bomagent/catalog/build.py KEY_SPECS):
+#   circuit_breaker: poles (1/2/3), amps, curve (C/D)   contactor: amps, coil (120VAC/24VDC/24VAC)
+#   overload_relay: lo, hi (A)       disconnect: amps    power_distribution_block: amps
+#   fuse: amps     fuse_holder: poles     vfd: hp, voltage (480/240)
+#   control_transformer: va, primary (480/240)     power_supply: amps (24VDC output)
+#   plc_cpu: tier (1/2/3)     plc_io_module: io_type (DI16/DO16R/DO16T/AI4/AO4)
+#   relay: contacts (2/4), coil     relay_socket: contacts     pushbutton: color, contact (1NO/1NC)
+#   estop: contact     selector_switch: positions, operation, contact     pilot_light: color, voltage
+#   terminal_block: size (mm2), kind (feed-through/ground)     ethernet_switch: ports
+# Leave out any spec the drawing doesn't state.
+#
+# Anything the panel builder supplies that has no catalog category (UPS, phase monitor, alternator relay,
+# intrinsically safe relay, timer, heater, fan, enclosure light, receptacle, surge protector, radio, meter,
+# horn, ...) goes in as category: not_in_catalog with must_flag: true. A good system flags these
+# instead of forcing a wrong part.
+id: real-xxx
+labeled_by: ""          # initials, or "claude-draft" for a draft that still needs a human check
+labeled_on: ""          # YYYY-MM-DD
+source_pages: "all"     # pages of data/real/raw/<id>/drawing.pdf this label covers
+items:
+  - tags: [CB1]
+    category: circuit_breaker
+    specs: {poles: 3, amps: 20}
+    qty: 1
+  - tags: [K1, K2]
+    category: contactor
+    specs: {amps: {min: 27, max: 32}, coil: 120VAC}
+    qty: 2
+  - tags: [TB1]
+    category: terminal_block
+    specs: {}
+    qty: 24             # number of terminals
+  - tags: [UPS1]
+    category: not_in_catalog
+    description: "UPS 24VDC 5A"
+    qty: 1
+    must_flag: true
+not_in_scope: [M1, M2]  # motors, field devices, owner-furnished items: must not be priced
+notes: ""               # anything uncertain about this label

@@ -1,0 +1,65 @@
+# Real, publicly available panel drawings for the reality check.
+# Files are downloaded by scripts/fetch_real.py into data/real/raw/ (gitignored).
+# commit: yes        -> license allows redistribution (keep the notice)
+# commit: likely     -> public record, no license stated; keep URL + retrieval date, prefer not to commit
+# commit: no         -> copyrighted; reference by URL only, never commit
+# License notes are a reading of the source's terms, not legal advice.
+drawings:
+  - id: real-qet-affuteuse
+    title: QElectroTech example "affuteuse" (grinding machine panel, IEC)
+    url: https://download.qelectrotech.org/qet/schemas_pdf/affuteuse.pdf
+    source_repo: https://github.com/qelectrotech/qelectrotech-source-mirror (examples/affuteuse_250h.qet)
+    license: GPL-2.0-or-later
+    commit: yes
+    pages: all
+    notes: French labels; motor breakers, contactors, safety relay, terminal strips, parts list.
+  - id: real-qet-industrial
+    title: QElectroTech example "industrial" (intake gate control cabinet)
+    url: https://download.qelectrotech.org/qet/schemas_pdf/industrial.pdf
+    source_repo: https://github.com/qelectrotech/qelectrotech-source-mirror (examples/industrial.qet)
+    license: GPL-2.0-or-later
+    commit: yes
+    pages: "1-15"
+    notes: 50 pages; use power, 24VDC, PLC and parts-list pages only.
+  - id: real-hillsborough-duplex
+    title: Hillsborough County FL, duplex lift station electrical standard (3-20 HP)
+    url: https://hcfl.gov/assets/blt95181f135e9c3f92/file
+    license: none stated (Florida public record)
+    commit: likely
+    pages: all
+    notes: PLC pump panel with a major-components list on sheet E-1.2.
+  - id: real-jea-vfd
+    title: JEA lift station shop-drawing example, VFD version
+    url: https://www.jea.com/Pdf/Download/12884934401
+    license: none stated (municipal utility public record)
+    commit: likely
+    pages: "13-22"
+    notes: Template with BOM. Use only pages 13-22; skip the instruction pages.
+  - id: real-charlotte-triplex
+    title: Charlotte County FL, pump control panel + RTU combo
+    url: https://www.charlottecountyfl.gov/file/532/lift-station-control-panel-pump-controls-and-rtu-combo.pdf
+    license: '"PROVIDED FOR INFORMATIONAL PURPOSES ONLY" (on each sheet)'
+    commit: no
+    pages: all
+    notes: ~50 BOM lines with catalog numbers.
+  - id: real-sarasota-duplex
+    title: Sarasota County FL, duplex developer package (01/2025)
+    url: https://ftp.scgov.net/Utilities/Utility%20Details/LS%20SCADA%20&%20Control%20Panels/Sarasota%20County-Duplex%20Developer%20Package_01312025.pdf
+    license: none stated; consultant title block
+    commit: no
+    pages: "9-16"
+    notes: Ladder diagrams + major equipment schedule.
+  - id: real-palmbeach-e2
+    title: Palm Beach County WUD lift station electrical, sheet E-2
+    url: https://discover.pbc.gov/waterutilities/Minimum%20Design%20Standards/WUD%202023%20STD%20DTLS%20-%20%20Lift%20Station%20ELEC%20-%20E-2.pdf
+    license: none stated (county public record)
+    commit: likely
+    pages: all
+    notes: One 36x24 sheet; text drawn as strokes, so it has to be read visually.
+  - id: real-cocopah-panel
+    title: Cocopah east lift station plan set, panel sheets (raster)
+    url: https://www.cocopah.com/documents/bids/Planset.pdf
+    license: none stated; consultant drawings marked REFERENCE ONLY
+    commit: no
+    pages: "22-31"
+    notes: Raster pages with no text layer; good stand-in for a scanned input.
