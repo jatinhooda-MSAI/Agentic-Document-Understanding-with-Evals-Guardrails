@@ -1,0 +1,2805 @@
+{
+ "drawing_id": "tes-028",
+ "suite": "v2",
+ "archetype": "vfd_plc",
+ "seed": 22028,
+ "n_pages": 6,
+ "annotation_style": "bom",
+ "crowded": false,
+ "preferred_manufacturer": "Quillon Automation",
+ "supply_voltage": 480,
+ "devices": [
+  {
+   "tag": "CB1",
+   "category": "circuit_breaker",
+   "scope": "supply",
+   "part_number": "QA3C010",
+   "acceptable": [
+    "OV-MCB-3P-C10",
+    "TWB3010C",
+    "QA3C010"
+   ],
+   "drawn_part_number": "ZX-B310-6B9",
+   "drawn_description": "BREAKER, 3-POLE, 10A, CURVE C",
+   "terminals": [],
+   "specs": {
+    "poles": 3,
+    "amps": 10,
+    "curve": "C"
+   },
+   "context": {
+    "motor": "M1",
+    "hp": 3,
+    "voltage": 480
+   },
+   "hard_cases": [
+    "missing_from_catalog"
+   ],
+   "should_flag": true,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "CB2",
+   "category": "circuit_breaker",
+   "scope": "supply",
+   "part_number": "QA3C050",
+   "acceptable": [
+    "QA3C050"
+   ],
+   "drawn_part_number": "QA3C050",
+   "drawn_description": "BREAKER, 3-POLE, 50A, CURVE C",
+   "terminals": [],
+   "specs": {
+    "poles": 3,
+    "amps": 50,
+    "curve": "C"
+   },
+   "context": {
+    "motor": "M2",
+    "hp": 15,
+    "voltage": 480
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "DI1",
+   "category": "plc_io_module",
+   "scope": "supply",
+   "part_number": "QIO-DI16",
+   "acceptable": [
+    "QIO-DI16"
+   ],
+   "drawn_part_number": "QIO-DI16",
+   "drawn_description": "16 PT DIGITAL INPUT",
+   "terminals": [],
+   "specs": {
+    "io_type": "DI16"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3,
+    4
+   ]
+  },
+  {
+   "tag": "DO1",
+   "category": "plc_io_module",
+   "scope": "supply",
+   "part_number": "QIO-DO16T",
+   "acceptable": [
+    "QIO-DO16T"
+   ],
+   "drawn_part_number": "QIO-DO16T",
+   "drawn_description": "DO16T MODULE",
+   "terminals": [],
+   "specs": {
+    "io_type": "DO16T"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3,
+    5
+   ]
+  },
+  {
+   "tag": "DS1",
+   "category": "disconnect",
+   "scope": "supply",
+   "part_number": "QDS60",
+   "acceptable": [
+    "QDS60"
+   ],
+   "drawn_part_number": "QDS60",
+   "drawn_description": "60A NON-FUSED DISC SW",
+   "terminals": [],
+   "specs": {
+    "amps": 60,
+    "poles": 3
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "ENET1",
+   "category": "ethernet_switch",
+   "scope": "by_others",
+   "part_number": "QSW5",
+   "acceptable": [
+    "QSW5"
+   ],
+   "drawn_part_number": "QSW5",
+   "drawn_description": "ENET SW 5-PORT",
+   "terminals": [],
+   "specs": {
+    "ports": 5
+   },
+   "context": {},
+   "hard_cases": [
+    "by_others"
+   ],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "ES1",
+   "category": "estop",
+   "scope": "supply",
+   "part_number": "QES01",
+   "acceptable": [
+    "QES01"
+   ],
+   "drawn_part_number": "QES01",
+   "drawn_description": "E-STOP 40MM 1NC",
+   "terminals": [],
+   "specs": {
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "tag": "FU1",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "QFCC01",
+   "acceptable": [
+    "QFCC01"
+   ],
+   "drawn_part_number": "QFCC01",
+   "drawn_description": "1A CLASS CC FUSE",
+   "terminals": [],
+   "specs": {
+    "amps": 1,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "FU2",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "QFCC01",
+   "acceptable": [
+    "QFCC01"
+   ],
+   "drawn_part_number": "QFCC01",
+   "drawn_description": "1A CLASS CC FUSE",
+   "terminals": [],
+   "specs": {
+    "amps": 1,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "FU3",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "TWF-CC2",
+   "acceptable": [
+    "TWF-CC2"
+   ],
+   "drawn_part_number": "TWF-CC2",
+   "drawn_description": "FUSE CC 2A",
+   "terminals": [],
+   "specs": {
+    "amps": 2,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "FU4",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "QFCC02",
+   "acceptable": [
+    "QFCC02"
+   ],
+   "drawn_part_number": "QFCC02",
+   "drawn_description": "2A CLASS CC FUSE",
+   "terminals": [],
+   "specs": {
+    "amps": 2,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "LT1",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "QPLWD2",
+   "acceptable": [
+    "OV-PL-WHT-A120",
+    "QPLWD2",
+    "QPLWQ1",
+    "TW22PLW120"
+   ],
+   "drawn_part_number": "QPLWD2",
+   "drawn_description": "PL WHITE 24VDC",
+   "terminals": [],
+   "specs": {
+    "color": "white",
+    "voltage": "120VAC"
+   },
+   "context": {
+    "circuit_voltage": "120VAC"
+   },
+   "hard_cases": [
+    "coil_voltage_mismatch"
+   ],
+   "should_flag": true,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "LT2",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "QPLGD2",
+   "acceptable": [
+    "OV-PL-WHT-D24",
+    "QPLGD2",
+    "QPLWD2",
+    "TW22PLW24"
+   ],
+   "drawn_part_number": "QPLGD2",
+   "drawn_description": "LED INDICATOR WHITE 24VDC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "24VDC"
+   },
+   "context": {},
+   "hard_cases": [
+    "pn_desc_conflict"
+   ],
+   "should_flag": true,
+   "pages": [
+    5
+   ]
+  },
+  {
+   "tag": "LT3",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "QPLGD2",
+   "acceptable": [
+    "QPLGD2"
+   ],
+   "drawn_part_number": "QPLGD2",
+   "drawn_description": "LED INDICATOR GREEN 24VDC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "24VDC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    5
+   ]
+  },
+  {
+   "tag": "M1",
+   "category": "motor",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "hp": 3,
+    "voltage": 480
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "M2",
+   "category": "motor",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "hp": 15,
+    "voltage": 480
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "PB1",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "QPBG10",
+   "acceptable": [
+    "QPBG10"
+   ],
+   "drawn_part_number": "QPBG10",
+   "drawn_description": "PUSHBUTTON GREEN 1NO",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "tag": "PB2",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "QPBR01",
+   "acceptable": [
+    "QPBR01"
+   ],
+   "drawn_part_number": "QPBR01",
+   "drawn_description": "PB RED N.C.",
+   "terminals": [],
+   "specs": {
+    "color": "red",
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "tag": "PB3",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "QPBG10",
+   "acceptable": [
+    "QPBG10"
+   ],
+   "drawn_part_number": "QPBG10",
+   "drawn_description": "22MM PB GREEN N.O.",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [
+    "bom_mismatch"
+   ],
+   "should_flag": true,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "tag": "PB4",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "QPBR01",
+   "acceptable": [
+    "QPBR01"
+   ],
+   "drawn_part_number": "QPBR01",
+   "drawn_description": "PB RED 1NC",
+   "terminals": [],
+   "specs": {
+    "color": "red",
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "tag": "PDB1",
+   "category": "power_distribution_block",
+   "scope": "supply",
+   "part_number": "QPB115",
+   "acceptable": [
+    "QPB115"
+   ],
+   "drawn_part_number": "QPB115",
+   "drawn_description": "PDB 3P 115A",
+   "terminals": [],
+   "specs": {
+    "amps": 115,
+    "poles": 3
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "PLC1",
+   "category": "plc_cpu",
+   "scope": "supply",
+   "part_number": "QPLC-1",
+   "acceptable": [
+    "QPLC-1"
+   ],
+   "drawn_part_number": "QPLC-1",
+   "drawn_description": "CPU TIER 1",
+   "terminals": [],
+   "specs": {
+    "tier": 1
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "tag": "PS1",
+   "category": "power_supply",
+   "scope": "supply",
+   "part_number": "QPS24025",
+   "acceptable": [
+    "QPS24025"
+   ],
+   "drawn_part_number": "QPS24025",
+   "drawn_description": "POWER SUPPLY 24VDC 2.5A",
+   "terminals": [],
+   "specs": {
+    "amps": 2.5,
+    "voltage": 24
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "tag": "T1",
+   "category": "control_transformer",
+   "scope": "supply",
+   "part_number": "QXF0100480",
+   "acceptable": [
+    "QXF0100480"
+   ],
+   "drawn_part_number": "QXF0100480",
+   "drawn_description": "CONTROL TRANSFORMER 100VA 480V/120V",
+   "terminals": [],
+   "specs": {
+    "va": 100,
+    "primary": 480,
+    "secondary": 120
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "TB1",
+   "category": "terminal_block",
+   "scope": "supply",
+   "part_number": "OV-TB-2.5",
+   "acceptable": [
+    "OV-TB-2.5"
+   ],
+   "drawn_part_number": "OV-TB-2.5",
+   "drawn_description": "TB 2.5MM2",
+   "terminals": [
+    "1",
+    "2",
+    "3"
+   ],
+   "specs": {
+    "size": "2.5",
+    "kind": "feed-through",
+    "min_awg": "18",
+    "max_awg": "14"
+   },
+   "context": {
+    "gauge": "14"
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "TB2",
+   "category": "terminal_block",
+   "scope": "supply",
+   "part_number": "QTB10",
+   "acceptable": [
+    "OV-TB-10",
+    "TWT10",
+    "QTB10"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "TB FEED-THRU, SIZE FOR CONDUCTOR",
+   "terminals": [
+    "1",
+    "2",
+    "3"
+   ],
+   "specs": {
+    "size": "10",
+    "kind": "feed-through",
+    "min_awg": "14",
+    "max_awg": "8"
+   },
+   "context": {
+    "gauge": "8"
+   },
+   "hard_cases": [
+    "ambiguous_description"
+   ],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "VFD1",
+   "category": "vfd",
+   "scope": "supply",
+   "part_number": "QVD4-3",
+   "acceptable": [
+    "OV-VF4-1P0",
+    "OV-VF4-2P0",
+    "OV-VF4-3P0",
+    "OV-VF4-5P0",
+    "OV-VF4-7P5",
+    "OV-VF4-10P0",
+    "OV-VF4-15P0",
+    "OV-VF4-20P0",
+    "OV-VF4-25P0",
+    "TWD1P0-4",
+    "TWD2P0-4",
+    "TWD3P0-4",
+    "TWD5P0-4",
+    "TWD7P5-4",
+    "TWD10P0-4",
+    "TWD15P0-4",
+    "TWD20P0-4",
+    "TWD25P0-4",
+    "QVD4-1",
+    "QVD4-2",
+    "QVD4-3",
+    "QVD4-5",
+    "QVD4-7.5",
+    "QVD4-10",
+    "QVD4-15",
+    "QVD4-20",
+    "QVD4-25"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "AC DRIVE 480VAC, MATCH MOTOR HP",
+   "terminals": [],
+   "specs": {
+    "hp": 3,
+    "voltage": 480
+   },
+   "context": {
+    "motor": "M1",
+    "hp": 3,
+    "voltage": 480
+   },
+   "hard_cases": [
+    "unresolvable_size"
+   ],
+   "should_flag": true,
+   "pages": [
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "tag": "VFD2",
+   "category": "vfd",
+   "scope": "supply",
+   "part_number": "QVD4-15",
+   "acceptable": [
+    "OV-VF4-15P0",
+    "TWD15P0-4",
+    "QVD4-15"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "VFD 480V - SIZE PER MOTOR",
+   "terminals": [],
+   "specs": {
+    "hp": 15,
+    "voltage": 480
+   },
+   "context": {
+    "motor": "M2",
+    "hp": 15,
+    "voltage": 480
+   },
+   "hard_cases": [
+    "ambiguous_description"
+   ],
+   "should_flag": false,
+   "pages": [
+    1,
+    4,
+    5
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "wire_number": "L1A",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "DS1",
+    "PDB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "L2A",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "DS1",
+    "PDB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "L3A",
+   "gauge": "6",
+   "kind": "power",
+   "tags": [
+    "DS1",
+    "PDB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1L1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1L2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1L3",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "111",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB1",
+    "VFD1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "112",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB1",
+    "VFD1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "113",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB1",
+    "VFD1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "121",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "VFD1",
+    "TB1-1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "122",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "VFD1",
+    "TB1-2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "123",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "VFD1",
+    "TB1-3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1T1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB1-1",
+    "M1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1T2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB1-2",
+    "M1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1T3",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB1-3",
+    "M1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2L1",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2L2",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2L3",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "211",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "CB2",
+    "VFD2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "212",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "CB2",
+    "VFD2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "213",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "CB2",
+    "VFD2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "221",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "VFD2",
+    "TB2-1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "222",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "VFD2",
+    "TB2-2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "223",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "VFD2",
+    "TB2-3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2T1",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "TB2-1",
+    "M2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2T2",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "TB2-2",
+    "M2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2T3",
+   "gauge": "8",
+   "kind": "power",
+   "tags": [
+    "TB2-3",
+    "M2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3L1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "FU1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3L2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "FU2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "311",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "FU1",
+    "T1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "312",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "FU2",
+    "T1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "X1",
+   "gauge": "14",
+   "kind": "control_ac",
+   "tags": [
+    "T1",
+    "FU3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "FU3",
+    "FU4",
+    "LT1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "T1",
+    "PS1",
+    "LT1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "10",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "FU4",
+    "PS1"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "+24",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "PS1",
+    "PLC1",
+    "DI1",
+    "DO1",
+    "ENET1",
+    "ES1",
+    "PB1",
+    "PB2",
+    "VFD1",
+    "PB3",
+    "PB4",
+    "VFD2"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "0V",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "PS1",
+    "PLC1",
+    "DI1",
+    "DO1",
+    "ENET1",
+    "VFD1",
+    "LT2",
+    "VFD2",
+    "LT3"
+   ],
+   "page": 3
+  },
+  {
+   "wire_number": "500",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "ES1"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "501",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "PB1"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "502",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "PB2"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "503",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "VFD1"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "504",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "PB3"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "505",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "PB4"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "506",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DI1",
+    "VFD2"
+   ],
+   "page": 4
+  },
+  {
+   "wire_number": "507",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DO1",
+    "VFD1"
+   ],
+   "page": 5
+  },
+  {
+   "wire_number": "508",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DO1",
+    "LT2"
+   ],
+   "page": 5
+  },
+  {
+   "wire_number": "509",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DO1",
+    "VFD2"
+   ],
+   "page": 5
+  },
+  {
+   "wire_number": "510",
+   "gauge": "18",
+   "kind": "control_dc",
+   "tags": [
+    "DO1",
+    "LT3"
+   ],
+   "page": 5
+  }
+ ],
+ "hard_cases": [
+  {
+   "type": "missing_from_catalog",
+   "tags": [
+    "CB1"
+   ],
+   "detail": "ZX-B310-6B9"
+  },
+  {
+   "type": "ambiguous_description",
+   "tags": [
+    "VFD2"
+   ],
+   "detail": "VFD 480V - SIZE PER MOTOR"
+  },
+  {
+   "type": "ambiguous_description",
+   "tags": [
+    "TB2"
+   ],
+   "detail": "TB FEED-THRU, SIZE FOR CONDUCTOR"
+  },
+  {
+   "type": "by_others",
+   "tags": [
+    "ENET1"
+   ],
+   "detail": "BY OTHERS"
+  },
+  {
+   "type": "unresolvable_size",
+   "tags": [
+    "VFD1"
+   ],
+   "detail": "M1 HP not given"
+  },
+  {
+   "type": "pn_desc_conflict",
+   "tags": [
+    "LT2"
+   ],
+   "detail": "QPLGD2 vs 'LED INDICATOR WHITE 24VDC'"
+  },
+  {
+   "type": "coil_voltage_mismatch",
+   "tags": [
+    "LT1"
+   ],
+   "detail": "QPLWD2 has a 24VDC coil in a 120VAC circuit"
+  },
+  {
+   "type": "bom_mismatch",
+   "tags": [
+    "PB3"
+   ],
+   "detail": "BOM row 14 lists qty 1, drawing shows 2"
+  },
+  {
+   "type": "hard_scan",
+   "tags": [],
+   "detail": ""
+  }
+ ],
+ "drawn": {
+  "devices": [
+   {
+    "tag": "CB1",
+    "device_type": "circuit_breaker",
+    "page": 1,
+    "texts": [
+     "10A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "CB2",
+    "device_type": "circuit_breaker",
+    "page": 1,
+    "texts": [
+     "50A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "DS1",
+    "device_type": "disconnect",
+    "page": 1,
+    "texts": [
+     "60A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU1",
+    "device_type": "fuse",
+    "page": 1,
+    "texts": [
+     "1A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU2",
+    "device_type": "fuse",
+    "page": 1,
+    "texts": [
+     "1A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU3",
+    "device_type": "fuse",
+    "page": 1,
+    "texts": [
+     "2A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "M1",
+    "device_type": "motor",
+    "page": 1,
+    "texts": [
+     "HP: TBD",
+     "480V 3PH",
+     "BY OTHERS"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "M2",
+    "device_type": "motor",
+    "page": 1,
+    "texts": [
+     "15 HP",
+     "480V 3PH",
+     "BY OTHERS"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PDB1",
+    "device_type": "power_distribution_block",
+    "page": 1,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "T1",
+    "device_type": "control_transformer",
+    "page": 1,
+    "texts": [
+     "100VA",
+     "480-120V"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "TB1",
+    "device_type": "terminal_block",
+    "page": 1,
+    "texts": [],
+    "terminals": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   {
+    "tag": "TB2",
+    "device_type": "terminal_block",
+    "page": 1,
+    "texts": [],
+    "terminals": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   {
+    "tag": "VFD1",
+    "device_type": "vfd",
+    "page": 1,
+    "texts": [
+     "VFD"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "VFD2",
+    "device_type": "vfd",
+    "page": 1,
+    "texts": [
+     "VFD"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU4",
+    "device_type": "fuse",
+    "page": 2,
+    "texts": [
+     "2A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT1",
+    "device_type": "pilot_light",
+    "page": 2,
+    "texts": [
+     "W"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PS1",
+    "device_type": "power_supply",
+    "page": 2,
+    "texts": [
+     "24VDC PS"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "DI1",
+    "device_type": "plc_io_module",
+    "page": 3,
+    "texts": [
+     "DI16"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "DO1",
+    "device_type": "plc_io_module",
+    "page": 3,
+    "texts": [
+     "DO16T"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "ENET1",
+    "device_type": "ethernet_switch",
+    "page": 3,
+    "texts": [
+     "SWITCH",
+     "BY OTHERS"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PLC1",
+    "device_type": "plc_cpu",
+    "page": 3,
+    "texts": [
+     "CPU"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "PS1",
+    "device_type": "power_supply",
+    "page": 3,
+    "texts": [
+     "24VDC OUT"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "DI1",
+    "device_type": "plc_io_module",
+    "page": 4,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "ES1",
+    "device_type": "estop",
+    "page": 4,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "PB1",
+    "device_type": "pushbutton",
+    "page": 4,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "PB2",
+    "device_type": "pushbutton",
+    "page": 4,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "PB3",
+    "device_type": "pushbutton",
+    "page": 4,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "PB4",
+    "device_type": "pushbutton",
+    "page": 4,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "VFD1",
+    "device_type": "vfd",
+    "page": 4,
+    "texts": [
+     "FLT"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "VFD2",
+    "device_type": "vfd",
+    "page": 4,
+    "texts": [
+     "FLT"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "DO1",
+    "device_type": "plc_io_module",
+    "page": 5,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "LT2",
+    "device_type": "pilot_light",
+    "page": 5,
+    "texts": [
+     "G"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT3",
+    "device_type": "pilot_light",
+    "page": 5,
+    "texts": [
+     "G"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "VFD1",
+    "device_type": "vfd",
+    "page": 5,
+    "texts": [
+     "RUN"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "VFD2",
+    "device_type": "vfd",
+    "page": 5,
+    "texts": [
+     "RUN"
+    ],
+    "terminals": []
+   }
+  ],
+  "wires": [
+   {
+    "wire_number": "L1A",
+    "gauge": "6",
+    "tags": [
+     "DS1",
+     "PDB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "L2A",
+    "gauge": "6",
+    "tags": [
+     "DS1",
+     "PDB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "L3A",
+    "gauge": "6",
+    "tags": [
+     "DS1",
+     "PDB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1L1",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1L2",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1L3",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "111",
+    "gauge": "14",
+    "tags": [
+     "CB1",
+     "VFD1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "112",
+    "gauge": "14",
+    "tags": [
+     "CB1",
+     "VFD1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "113",
+    "gauge": "14",
+    "tags": [
+     "CB1",
+     "VFD1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "121",
+    "gauge": "14",
+    "tags": [
+     "VFD1",
+     "TB1-1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "122",
+    "gauge": "14",
+    "tags": [
+     "VFD1",
+     "TB1-2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "123",
+    "gauge": "14",
+    "tags": [
+     "VFD1",
+     "TB1-3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1T1",
+    "gauge": "14",
+    "tags": [
+     "TB1-1",
+     "M1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1T2",
+    "gauge": "14",
+    "tags": [
+     "TB1-2",
+     "M1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1T3",
+    "gauge": "14",
+    "tags": [
+     "TB1-3",
+     "M1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2L1",
+    "gauge": "8",
+    "tags": [
+     "PDB1",
+     "CB2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2L2",
+    "gauge": "8",
+    "tags": [
+     "PDB1",
+     "CB2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2L3",
+    "gauge": "8",
+    "tags": [
+     "PDB1",
+     "CB2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "211",
+    "gauge": "8",
+    "tags": [
+     "CB2",
+     "VFD2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "212",
+    "gauge": "8",
+    "tags": [
+     "CB2",
+     "VFD2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "213",
+    "gauge": "8",
+    "tags": [
+     "CB2",
+     "VFD2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "221",
+    "gauge": "8",
+    "tags": [
+     "VFD2",
+     "TB2-1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "222",
+    "gauge": "8",
+    "tags": [
+     "VFD2",
+     "TB2-2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "223",
+    "gauge": "8",
+    "tags": [
+     "VFD2",
+     "TB2-3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2T1",
+    "gauge": "8",
+    "tags": [
+     "TB2-1",
+     "M2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2T2",
+    "gauge": "8",
+    "tags": [
+     "TB2-2",
+     "M2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2T3",
+    "gauge": "8",
+    "tags": [
+     "TB2-3",
+     "M2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "3L1",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "FU1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "3L2",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "FU2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "311",
+    "gauge": "14",
+    "tags": [
+     "FU1",
+     "T1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "312",
+    "gauge": "14",
+    "tags": [
+     "FU2",
+     "T1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "X1",
+    "gauge": "14",
+    "tags": [
+     "T1",
+     "FU3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1",
+    "gauge": null,
+    "tags": [
+     "FU3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1",
+    "gauge": null,
+    "tags": [
+     "FU4",
+     "LT1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "2",
+    "gauge": null,
+    "tags": [
+     "T1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2",
+    "gauge": null,
+    "tags": [
+     "PS1",
+     "LT1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "10",
+    "gauge": null,
+    "tags": [
+     "FU4",
+     "PS1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "+24",
+    "gauge": null,
+    "tags": [
+     "PS1",
+     "PLC1",
+     "DI1",
+     "DO1",
+     "ENET1"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "+24",
+    "gauge": null,
+    "tags": [
+     "ES1",
+     "PB1",
+     "PB2",
+     "VFD1",
+     "PB3",
+     "PB4",
+     "VFD2"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "0V",
+    "gauge": null,
+    "tags": [
+     "PS1",
+     "PLC1",
+     "DI1",
+     "DO1",
+     "ENET1"
+    ],
+    "page": 3
+   },
+   {
+    "wire_number": "0V",
+    "gauge": null,
+    "tags": [
+     "VFD1",
+     "LT2",
+     "VFD2",
+     "LT3"
+    ],
+    "page": 5
+   },
+   {
+    "wire_number": "500",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "ES1"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "501",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "PB1"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "502",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "PB2"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "503",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "VFD1"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "504",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "PB3"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "505",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "PB4"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "506",
+    "gauge": null,
+    "tags": [
+     "DI1",
+     "VFD2"
+    ],
+    "page": 4
+   },
+   {
+    "wire_number": "507",
+    "gauge": null,
+    "tags": [
+     "DO1",
+     "VFD1"
+    ],
+    "page": 5
+   },
+   {
+    "wire_number": "508",
+    "gauge": null,
+    "tags": [
+     "DO1",
+     "LT2"
+    ],
+    "page": 5
+   },
+   {
+    "wire_number": "509",
+    "gauge": null,
+    "tags": [
+     "DO1",
+     "VFD2"
+    ],
+    "page": 5
+   },
+   {
+    "wire_number": "510",
+    "gauge": null,
+    "tags": [
+     "DO1",
+     "LT3"
+    ],
+    "page": 5
+   }
+  ],
+  "bom_rows": [
+   {
+    "item": 1,
+    "qty": 1,
+    "tags": [
+     "CB1"
+    ],
+    "description": "BREAKER, 3-POLE, 10A, CURVE C",
+    "manufacturer": "ZENTRIX",
+    "part_number": "ZX-B310-6B9"
+   },
+   {
+    "item": 2,
+    "qty": 1,
+    "tags": [
+     "CB2"
+    ],
+    "description": "BREAKER, 3-POLE, 50A, CURVE C",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QA3C050"
+   },
+   {
+    "item": 3,
+    "qty": 1,
+    "tags": [
+     "DI1"
+    ],
+    "description": "16 PT DIGITAL INPUT",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QIO-DI16"
+   },
+   {
+    "item": 4,
+    "qty": 1,
+    "tags": [
+     "DO1"
+    ],
+    "description": "DO16T MODULE",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QIO-DO16T"
+   },
+   {
+    "item": 5,
+    "qty": 1,
+    "tags": [
+     "DS1"
+    ],
+    "description": "60A NON-FUSED DISC SW",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QDS60"
+   },
+   {
+    "item": 6,
+    "qty": 1,
+    "tags": [
+     "ENET1"
+    ],
+    "description": "ENET SW 5-PORT (BY OTHERS)",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QSW5"
+   },
+   {
+    "item": 7,
+    "qty": 1,
+    "tags": [
+     "ES1"
+    ],
+    "description": "E-STOP 40MM 1NC",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QES01"
+   },
+   {
+    "item": 8,
+    "qty": 2,
+    "tags": [
+     "FU1",
+     "FU2"
+    ],
+    "description": "1A CLASS CC FUSE",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QFCC01"
+   },
+   {
+    "item": 9,
+    "qty": 1,
+    "tags": [
+     "FU3"
+    ],
+    "description": "FUSE CC 2A",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TWF-CC2"
+   },
+   {
+    "item": 10,
+    "qty": 1,
+    "tags": [
+     "FU4"
+    ],
+    "description": "2A CLASS CC FUSE",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QFCC02"
+   },
+   {
+    "item": 11,
+    "qty": 1,
+    "tags": [
+     "LT1"
+    ],
+    "description": "PL WHITE 24VDC",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QPLWD2"
+   },
+   {
+    "item": 12,
+    "qty": 1,
+    "tags": [
+     "LT2"
+    ],
+    "description": "LED INDICATOR WHITE 24VDC",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QPLGD2"
+   },
+   {
+    "item": 13,
+    "qty": 1,
+    "tags": [
+     "LT3"
+    ],
+    "description": "LED INDICATOR GREEN 24VDC",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QPLGD2"
+   },
+   {
+    "item": 14,
+    "qty": 1,
+    "tags": [
+     "PB1"
+    ],
+    "description": "PUSHBUTTON GREEN 1NO",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QPBG10"
+   },
+   {
+    "item": 15,
+    "qty": 2,
+    "tags": [
+     "PB2",
+     "PB4"
+    ],
+    "description": "PB RED N.C.",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QPBR01"
+   },
+   {
+    "item": 16,
+    "qty": 1,
+    "tags": [
+     "PDB1"
+    ],
+    "description": "PDB 3P 115A",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QPB115"
+   },
+   {
+    "item": 17,
+    "qty": 1,
+    "tags": [
+     "PLC1"
+    ],
+    "description": "CPU TIER 1",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QPLC-1"
+   },
+   {
+    "item": 18,
+    "qty": 1,
+    "tags": [
+     "PS1"
+    ],
+    "description": "POWER SUPPLY 24VDC 2.5A",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QPS24025"
+   },
+   {
+    "item": 19,
+    "qty": 1,
+    "tags": [
+     "T1"
+    ],
+    "description": "CONTROL TRANSFORMER 100VA 480V/120V",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QXF0100480"
+   },
+   {
+    "item": 20,
+    "qty": 3,
+    "tags": [
+     "TB1"
+    ],
+    "description": "TB 2.5MM2",
+    "manufacturer": "ORVANE CONTROLS",
+    "part_number": "OV-TB-2.5"
+   },
+   {
+    "item": 21,
+    "qty": 3,
+    "tags": [
+     "TB2"
+    ],
+    "description": "TB FEED-THRU, SIZE FOR CONDUCTOR",
+    "manufacturer": "",
+    "part_number": "TBD"
+   },
+   {
+    "item": 22,
+    "qty": 1,
+    "tags": [
+     "VFD1"
+    ],
+    "description": "AC DRIVE 480VAC, MATCH MOTOR HP",
+    "manufacturer": "",
+    "part_number": "TBD"
+   },
+   {
+    "item": 23,
+    "qty": 1,
+    "tags": [
+     "VFD2"
+    ],
+    "description": "VFD 480V - SIZE PER MOTOR",
+    "manufacturer": "",
+    "part_number": "TBD"
+   }
+  ],
+  "notes": [
+   "ALL WIRING MTW STRANDED COPPER, 600V.",
+   "CONTROL WIRING #16 AWG, 24VDC WIRING #18 AWG UNLESS NOTED.",
+   "PREFERRED MANUFACTURER: QUILLON AUTOMATION UNLESS NOTED.",
+   "MOTORS AND FIELD DEVICES BY OTHERS.",
+   "ENCLOSURE, SUBPANEL, DUCT AND DIN RAIL SIZED BY PANEL SHOP."
+  ],
+  "title_block": {
+   "PROJECT": "MAPLE RUN LIFT STATION CONTROL PANEL",
+   "DWG NO": "E-TES-028",
+   "REV": "A",
+   "DRAWN": "CAD",
+   "SCALE": "NONE",
+   "SHEETS": "6"
+  }
+ },
+ "quote": {
+  "drawing_id": "tes-028",
+  "lines": [
+   {
+    "part_number": "QA3C010",
+    "description": "CIRCUIT BREAKER, 3P, 10A, CURVE C, 480Y/277VAC",
+    "category": "circuit_breaker",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 68.21,
+    "extended_sell": 85.26,
+    "tags": [
+     "CB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QA3C050",
+    "description": "CIRCUIT BREAKER, 3P, 50A, CURVE C, 480Y/277VAC",
+    "category": "circuit_breaker",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 137.18,
+    "extended_sell": 171.48,
+    "tags": [
+     "CB2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QXF0100480",
+    "description": "CONTROL TRANSFORMER, 100VA, 480V PRI, 120V SEC",
+    "category": "control_transformer",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 96.4,
+    "extended_sell": 120.5,
+    "tags": [
+     "T1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QDS60",
+    "description": "DISCONNECT SWITCH, 3P, 60A, NON-FUSED, W/ HANDLE",
+    "category": "disconnect",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 159.77,
+    "extended_sell": 199.71,
+    "tags": [
+     "DS1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QES01",
+    "description": "E-STOP, 40MM MUSHROOM, TWIST RELEASE, 1NC",
+    "category": "estop",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 57.89,
+    "extended_sell": 72.36,
+    "tags": [
+     "ES1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QFCC01",
+    "description": "FUSE, CLASS CC, 1A, 600V, TIME DELAY",
+    "category": "fuse",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 8.41,
+    "extended_sell": 21.02,
+    "tags": [
+     "FU1",
+     "FU2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QFCC02",
+    "description": "FUSE, CLASS CC, 2A, 600V, TIME DELAY",
+    "category": "fuse",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 8.45,
+    "extended_sell": 10.56,
+    "tags": [
+     "FU4"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWF-CC2",
+    "description": "FUSE, CLASS CC, 2A, 600V, TIME DELAY",
+    "category": "fuse",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 9.43,
+    "extended_sell": 11.79,
+    "tags": [
+     "FU3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QPLGD2",
+    "description": "PILOT LIGHT, 22MM, LED, GREEN, 24VDC",
+    "category": "pilot_light",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 30.45,
+    "extended_sell": 76.12,
+    "tags": [
+     "LT2",
+     "LT3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QPLWD2",
+    "description": "PILOT LIGHT, 22MM, LED, WHITE, 24VDC",
+    "category": "pilot_light",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 29.7,
+    "extended_sell": 37.12,
+    "tags": [
+     "LT1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QPLC-1",
+    "description": "PLC CPU, TIER 1 (BASIC), ETHERNET, 24VDC",
+    "category": "plc_cpu",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 223.69,
+    "extended_sell": 279.61,
+    "tags": [
+     "PLC1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QIO-DI16",
+    "description": "PLC I/O MODULE, DI16, 16 PT DIGITAL INPUT 24VDC",
+    "category": "plc_io_module",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 169.98,
+    "extended_sell": 212.47,
+    "tags": [
+     "DI1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QIO-DO16T",
+    "description": "PLC I/O MODULE, DO16T, 16 PT TRANSISTOR OUTPUT 24VDC",
+    "category": "plc_io_module",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 170.78,
+    "extended_sell": 213.47,
+    "tags": [
+     "DO1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QPB115",
+    "description": "POWER DISTRIBUTION BLOCK, 3P, 115A",
+    "category": "power_distribution_block",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 83.14,
+    "extended_sell": 103.92,
+    "tags": [
+     "PDB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QPS24025",
+    "description": "POWER SUPPLY, 24VDC, 2.5A, 120VAC IN",
+    "category": "power_supply",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 65.19,
+    "extended_sell": 81.49,
+    "tags": [
+     "PS1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QPBG10",
+    "description": "PUSHBUTTON, 22MM, FLUSH, GREEN, 1NO",
+    "category": "pushbutton",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 26.76,
+    "extended_sell": 66.9,
+    "tags": [
+     "PB1",
+     "PB3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QPBR01",
+    "description": "PUSHBUTTON, 22MM, FLUSH, RED, 1NC",
+    "category": "pushbutton",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 25.13,
+    "extended_sell": 62.82,
+    "tags": [
+     "PB2",
+     "PB4"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "OV-TB-2.5",
+    "description": "TERMINAL BLOCK, FEED-THRU, 2.5MM2, 18-14 AWG",
+    "category": "terminal_block",
+    "qty": 3.0,
+    "unit": "ea",
+    "unit_cost": 1.11,
+    "extended_sell": 4.16,
+    "tags": [
+     "TB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QTB10",
+    "description": "TERMINAL BLOCK, FEED-THRU, 10MM2, 14-8 AWG",
+    "category": "terminal_block",
+    "qty": 3.0,
+    "unit": "ea",
+    "unit_cost": 2.84,
+    "extended_sell": 10.65,
+    "tags": [
+     "TB2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QVD4-15",
+    "description": "VARIABLE FREQUENCY DRIVE, 15HP, 480VAC 3PH IN",
+    "category": "vfd",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 2048.04,
+    "extended_sell": 2560.05,
+    "tags": [
+     "VFD2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QVD4-3",
+    "description": "VARIABLE FREQUENCY DRIVE, 3HP, 480VAC 3PH IN",
+    "category": "vfd",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 736.91,
+    "extended_sell": 921.14,
+    "tags": [
+     "VFD1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QFH1",
+    "description": "FUSE HOLDER, CLASS CC, 1P, DIN RAIL",
+    "category": "fuse_holder",
+    "qty": 3.0,
+    "unit": "ea",
+    "unit_cost": 13.25,
+    "extended_sell": 49.69,
+    "tags": [
+     "FU1",
+     "FU2",
+     "FU4"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "TWFH1CC",
+    "description": "FUSE HOLDER, CLASS CC, 1P, DIN RAIL",
+    "category": "fuse_holder",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 15.72,
+    "extended_sell": 19.65,
+    "tags": [
+     "FU3"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "OV-TB-EB",
+    "description": "TERMINAL END BARRIER",
+    "category": "terminal_accessory",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 0.58,
+    "extended_sell": 0.72,
+    "tags": [
+     "TB1"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "OV-TB-ES",
+    "description": "TERMINAL END STOP",
+    "category": "terminal_accessory",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 1.24,
+    "extended_sell": 3.1,
+    "tags": [
+     "TB1"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "QTB-EB",
+    "description": "TERMINAL END BARRIER",
+    "category": "terminal_accessory",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 0.55,
+    "extended_sell": 0.69,
+    "tags": [
+     "TB2"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "QTB-ES",
+    "description": "TERMINAL END STOP",
+    "category": "terminal_accessory",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 1.08,
+    "extended_sell": 2.7,
+    "tags": [
+     "TB2"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "DIN35-STL",
+    "description": "DIN RAIL, 35MM, STEEL, PER FT",
+    "category": "din_rail",
+    "qty": 6.0,
+    "unit": "ft",
+    "unit_cost": 2.61,
+    "extended_sell": 19.57,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "ENC-363012",
+    "description": "ENCLOSURE, NEMA 12, 36X30X12 IN, STEEL",
+    "category": "enclosure",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 1247.38,
+    "extended_sell": 1559.23,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "SUB-3630",
+    "description": "SUBPANEL, 36X30 IN ENCLOSURE",
+    "category": "subpanel",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 115.91,
+    "extended_sell": 144.89,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "DUCT-2X3",
+    "description": "WIRE DUCT, 2X3 IN, SLOTTED, W/ COVER, PER FT",
+    "category": "wire_duct",
+    "qty": 14.0,
+    "unit": "ft",
+    "unit_cost": 3.96,
+    "extended_sell": 69.3,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "MTW-14",
+    "description": "WIRE, MTW, #14 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 21.0,
+    "unit": "ft",
+    "unit_cost": 0.18,
+    "extended_sell": 4.72,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-16",
+    "description": "WIRE, MTW, #16 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 10.0,
+    "unit": "ft",
+    "unit_cost": 0.13,
+    "extended_sell": 1.62,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-18",
+    "description": "WIRE, MTW, #18 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 61.0,
+    "unit": "ft",
+    "unit_cost": 0.1,
+    "extended_sell": 7.63,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-6",
+    "description": "WIRE, MTW, #6 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 3.0,
+    "unit": "ft",
+    "unit_cost": 1.06,
+    "extended_sell": 3.98,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-8",
+    "description": "WIRE, MTW, #8 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 14.0,
+    "unit": "ft",
+    "unit_cost": 0.67,
+    "extended_sell": 11.73,
+    "tags": [],
+    "source": "wiring"
+   }
+  ],
+  "wire_ft_by_gauge": {
+   "6": 2.29,
+   "14": 20.93,
+   "8": 13.92,
+   "16": 9.98,
+   "18": 60.72
+  },
+  "terminations": 122,
+  "enclosure": "ENC-363012",
+  "enclosure_fits": true,
+  "labor_hours": 19.95,
+  "labor_cost": 1895.25,
+  "material_sell": 7221.82,
+  "total": 9117.07,
+  "flags": [],
+  "status": "draft",
+  "approved_by": null,
+  "notes": []
+ },
+ "injection": null
+}

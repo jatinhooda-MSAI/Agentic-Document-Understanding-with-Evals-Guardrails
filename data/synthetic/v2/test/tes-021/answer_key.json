@@ -1,0 +1,2474 @@
+{
+ "drawing_id": "tes-021",
+ "suite": "v2",
+ "archetype": "motor_control",
+ "seed": 22021,
+ "n_pages": 3,
+ "annotation_style": "bom",
+ "crowded": false,
+ "preferred_manufacturer": "Telwick Electric",
+ "supply_voltage": 240,
+ "devices": [
+  {
+   "tag": "CB1",
+   "category": "circuit_breaker",
+   "scope": "supply",
+   "part_number": "TWB3020D",
+   "acceptable": [
+    "TWB3020D"
+   ],
+   "drawn_part_number": "TWB3020D",
+   "drawn_description": "BREAKER, 3-POLE, 20A, CURVE D",
+   "terminals": [],
+   "specs": {
+    "poles": 3,
+    "amps": 20,
+    "curve": "D"
+   },
+   "context": {
+    "motor": "M1",
+    "hp": 3,
+    "voltage": 240
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "CB2",
+   "category": "circuit_breaker",
+   "scope": "supply",
+   "part_number": "TWB3015D",
+   "acceptable": [
+    "TWB3015D"
+   ],
+   "drawn_part_number": "TWB3015D",
+   "drawn_description": "CB 3P 15A D-CURVE",
+   "terminals": [],
+   "specs": {
+    "poles": 3,
+    "amps": 15,
+    "curve": "D"
+   },
+   "context": {
+    "motor": "M2",
+    "hp": 2,
+    "voltage": 240
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "DS1",
+   "category": "disconnect",
+   "scope": "supply",
+   "part_number": "TW030DS3",
+   "acceptable": [
+    "TW030DS3"
+   ],
+   "drawn_part_number": "TW030DS3",
+   "drawn_description": "DISCONNECT 30A 3P",
+   "terminals": [],
+   "specs": {
+    "amps": 30,
+    "poles": 3
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "ES1",
+   "category": "estop",
+   "scope": "supply",
+   "part_number": "TW40ES01",
+   "acceptable": [
+    "TW40ES01"
+   ],
+   "drawn_part_number": "TW40ES01",
+   "drawn_description": "EMERGENCY STOP MUSHROOM 1NC",
+   "terminals": [],
+   "specs": {
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "FU1",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "TWF-CC1",
+   "acceptable": [
+    "TWF-CC1"
+   ],
+   "drawn_part_number": "TWF-CC1",
+   "drawn_description": "1A CLASS CC FUSE",
+   "terminals": [],
+   "specs": {
+    "amps": 1,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "FU2",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "TWF-CC1",
+   "acceptable": [
+    "TWF-CC1"
+   ],
+   "drawn_part_number": "TWF-CC1",
+   "drawn_description": "1A CLASS CC FUSE",
+   "terminals": [],
+   "specs": {
+    "amps": 1,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "FU3",
+   "category": "fuse",
+   "scope": "supply",
+   "part_number": "TWF-CC2",
+   "acceptable": [
+    "TWF-CC2"
+   ],
+   "drawn_part_number": "TWF-CC2",
+   "drawn_description": "2A CLASS CC FUSE",
+   "terminals": [],
+   "specs": {
+    "amps": 2,
+    "class": "CC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "K1",
+   "category": "contactor",
+   "scope": "supply",
+   "part_number": "TWK12-24D",
+   "acceptable": [
+    "OV-C12-A120",
+    "QC012Q1",
+    "TWK12-120A",
+    "TWK12-24D"
+   ],
+   "drawn_part_number": "TWK12-24D",
+   "drawn_description": "CONTACTOR 12A 24VDC COIL",
+   "terminals": [],
+   "specs": {
+    "amps": 12,
+    "coil": "120VAC",
+    "poles": 3
+   },
+   "context": {
+    "motor": "M1",
+    "hp": 3,
+    "voltage": 240,
+    "fla": 9.6,
+    "circuit_voltage": "120VAC"
+   },
+   "hard_cases": [
+    "coil_voltage_mismatch"
+   ],
+   "should_flag": true,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "K2",
+   "category": "contactor",
+   "scope": "supply",
+   "part_number": "TWK9-120A",
+   "acceptable": [
+    "OV-C09-A120",
+    "TWK9-120A",
+    "QC009Q1"
+   ],
+   "drawn_part_number": "ZX-MC9-417",
+   "drawn_description": "MAG CONTACTOR 9A, 120 VAC COIL",
+   "terminals": [],
+   "specs": {
+    "amps": 9,
+    "coil": "120VAC",
+    "poles": 3
+   },
+   "context": {
+    "motor": "M2",
+    "hp": 2,
+    "voltage": 240,
+    "fla": 6.8
+   },
+   "hard_cases": [
+    "missing_from_catalog"
+   ],
+   "should_flag": true,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "LT1",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "TW22PLW120",
+   "acceptable": [
+    "TW22PLW120"
+   ],
+   "drawn_part_number": "TW22PLW120",
+   "drawn_description": "PL WHITE 120VAC",
+   "terminals": [],
+   "specs": {
+    "color": "white",
+    "voltage": "120VAC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "LT2",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "TW22PLG120",
+   "acceptable": [
+    "TW22PLG120"
+   ],
+   "drawn_part_number": "TW22PLG120",
+   "drawn_description": "PILOT LT GREEN 120VAC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "120VAC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "LT3",
+   "category": "pilot_light",
+   "scope": "supply",
+   "part_number": "TW22PLG120",
+   "acceptable": [
+    "OV-PL-GRN-A120",
+    "TW22PLG120",
+    "QPLGQ1"
+   ],
+   "drawn_part_number": "ZX-IND-E9D",
+   "drawn_description": "LED INDICATOR GREEN 120VAC",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "voltage": "120VAC"
+   },
+   "context": {},
+   "hard_cases": [
+    "missing_from_catalog"
+   ],
+   "should_flag": true,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "M1",
+   "category": "motor",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "hp": 3,
+    "voltage": 240
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "M2",
+   "category": "motor",
+   "scope": "field",
+   "part_number": null,
+   "acceptable": [],
+   "drawn_part_number": null,
+   "drawn_description": null,
+   "terminals": [],
+   "specs": {
+    "hp": 2,
+    "voltage": 240
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "OL1",
+   "category": "overload_relay",
+   "scope": "supply",
+   "part_number": "TWOL-0700100",
+   "acceptable": [
+    "TWOL-0700100"
+   ],
+   "drawn_part_number": "TWOL-0700100",
+   "drawn_description": "OVERLOAD 7-10A",
+   "terminals": [],
+   "specs": {
+    "range": "7-10",
+    "lo": 7.0,
+    "hi": 10.0
+   },
+   "context": {
+    "motor": "M1",
+    "hp": 3,
+    "voltage": 240,
+    "fla": 9.6
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "OL2",
+   "category": "overload_relay",
+   "scope": "supply",
+   "part_number": "TWOL-0550080",
+   "acceptable": [
+    "OV-OL-F",
+    "TWOL-0550080",
+    "QOL06"
+   ],
+   "drawn_part_number": null,
+   "drawn_description": "THERMAL OL, RANGE PER MOTOR",
+   "terminals": [],
+   "specs": {
+    "range": "5.5-8",
+    "lo": 5.5,
+    "hi": 8.0
+   },
+   "context": {
+    "motor": "M2",
+    "hp": 2,
+    "voltage": 240,
+    "fla": 6.8
+   },
+   "hard_cases": [
+    "ambiguous_description"
+   ],
+   "should_flag": false,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "tag": "PB1",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "TW22PBR01",
+   "acceptable": [
+    "TW22PBR01"
+   ],
+   "drawn_part_number": "TW22PBR01",
+   "drawn_description": "22MM PB RED N.C.",
+   "terminals": [],
+   "specs": {
+    "color": "red",
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB2",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "TW22PBG10",
+   "acceptable": [
+    "TW22PBG10"
+   ],
+   "drawn_part_number": "TW22PBG10",
+   "drawn_description": "22MM PB GREEN N.O.",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB3",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "TW22PBR01",
+   "acceptable": [
+    "TW22PBR01"
+   ],
+   "drawn_part_number": "TW22PBR01",
+   "drawn_description": "22MM PB RED N.C.",
+   "terminals": [],
+   "specs": {
+    "color": "red",
+    "contact": "1NC"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PB4",
+   "category": "pushbutton",
+   "scope": "supply",
+   "part_number": "TW22PBG10",
+   "acceptable": [
+    "TW22PBG10"
+   ],
+   "drawn_part_number": "TW22PBG10",
+   "drawn_description": "22MM PB GREEN N.O.",
+   "terminals": [],
+   "specs": {
+    "color": "green",
+    "contact": "1NO"
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "tag": "PDB1",
+   "category": "power_distribution_block",
+   "scope": "supply",
+   "part_number": "TWPD115",
+   "acceptable": [
+    "TWPD115"
+   ],
+   "drawn_part_number": "TWPD115",
+   "drawn_description": "PDB 3P 115A",
+   "terminals": [],
+   "specs": {
+    "amps": 115,
+    "poles": 3
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "T1",
+   "category": "control_transformer",
+   "scope": "supply",
+   "part_number": "QXF0100240",
+   "acceptable": [
+    "QXF0100240"
+   ],
+   "drawn_part_number": "QXF0100240",
+   "drawn_description": "XFMR 100VA 240-120V",
+   "terminals": [],
+   "specs": {
+    "va": 100,
+    "primary": 240,
+    "secondary": 120
+   },
+   "context": {},
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "TB1",
+   "category": "terminal_block",
+   "scope": "supply",
+   "part_number": "TWT4",
+   "acceptable": [
+    "TWT4"
+   ],
+   "drawn_part_number": "TWT4",
+   "drawn_description": "TB 4MM2",
+   "terminals": [
+    "1",
+    "2",
+    "3"
+   ],
+   "specs": {
+    "size": "4",
+    "kind": "feed-through",
+    "min_awg": "18",
+    "max_awg": "12"
+   },
+   "context": {
+    "gauge": "12"
+   },
+   "hard_cases": [],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "tag": "TB2",
+   "category": "terminal_block",
+   "scope": "supply",
+   "part_number": "TWT2.5",
+   "acceptable": [
+    "TWT2.5"
+   ],
+   "drawn_part_number": "TWT2.5",
+   "drawn_description": "TERMINAL 2.5MM2 FEED-THRU",
+   "terminals": [
+    "1",
+    "2",
+    "3",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+   ],
+   "specs": {
+    "size": "2.5",
+    "kind": "feed-through",
+    "min_awg": "18",
+    "max_awg": "14"
+   },
+   "context": {
+    "gauge": "14"
+   },
+   "hard_cases": [
+    "spares_in_notes"
+   ],
+   "should_flag": false,
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "wire_number": "L1A",
+   "gauge": "10",
+   "kind": "power",
+   "tags": [
+    "DS1",
+    "PDB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "L2A",
+   "gauge": "10",
+   "kind": "power",
+   "tags": [
+    "DS1",
+    "PDB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "L3A",
+   "gauge": "10",
+   "kind": "power",
+   "tags": [
+    "DS1",
+    "PDB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1L1",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1L2",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1L3",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "111",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "CB1",
+    "K1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "112",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "CB1",
+    "K1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "113",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "CB1",
+    "K1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "121",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "K1",
+    "OL1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "122",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "K1",
+    "OL1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "123",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "K1",
+    "OL1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "131",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "OL1",
+    "TB1-1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "132",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "OL1",
+    "TB1-2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "133",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "OL1",
+    "TB1-3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1T1",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "TB1-1",
+    "M1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1T2",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "TB1-2",
+    "M1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1T3",
+   "gauge": "12",
+   "kind": "power",
+   "tags": [
+    "TB1-3",
+    "M1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2L1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2L2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2L3",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "CB2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "211",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB2",
+    "K2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "212",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB2",
+    "K2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "213",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "CB2",
+    "K2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "221",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "K2",
+    "OL2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "222",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "K2",
+    "OL2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "223",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "K2",
+    "OL2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "231",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "OL2",
+    "TB2-1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "232",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "OL2",
+    "TB2-2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "233",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "OL2",
+    "TB2-3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2T1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB2-1",
+    "M2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2T2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB2-2",
+    "M2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2T3",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "TB2-3",
+    "M2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3L1",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "FU1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3L2",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "PDB1",
+    "FU2"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "311",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "FU1",
+    "T1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "312",
+   "gauge": "14",
+   "kind": "power",
+   "tags": [
+    "FU2",
+    "T1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "X1",
+   "gauge": "14",
+   "kind": "control_ac",
+   "tags": [
+    "T1",
+    "FU3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "1",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "FU3",
+    "ES1"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "2",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "T1",
+    "LT1",
+    "K1",
+    "LT2",
+    "K2",
+    "LT3"
+   ],
+   "page": 1
+  },
+  {
+   "wire_number": "3",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "ES1",
+    "LT1",
+    "PB1",
+    "K1",
+    "PB3",
+    "K2"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "10",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB1",
+    "PB2",
+    "K1"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "11",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB2",
+    "K1",
+    "OL1"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "12",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "OL1",
+    "K1"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "13",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "K1",
+    "LT2"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "14",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB3",
+    "PB4",
+    "K2"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "15",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "PB4",
+    "K2",
+    "OL2"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "16",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "OL2",
+    "K2"
+   ],
+   "page": 2
+  },
+  {
+   "wire_number": "17",
+   "gauge": "16",
+   "kind": "control_ac",
+   "tags": [
+    "K2",
+    "LT3"
+   ],
+   "page": 2
+  }
+ ],
+ "hard_cases": [
+  {
+   "type": "missing_from_catalog",
+   "tags": [
+    "K2"
+   ],
+   "detail": "ZX-MC9-417"
+  },
+  {
+   "type": "ambiguous_description",
+   "tags": [
+    "OL2"
+   ],
+   "detail": "THERMAL OL, RANGE PER MOTOR"
+  },
+  {
+   "type": "missing_from_catalog",
+   "tags": [
+    "LT3"
+   ],
+   "detail": "ZX-IND-E9D"
+  },
+  {
+   "type": "coil_voltage_mismatch",
+   "tags": [
+    "K1"
+   ],
+   "detail": "TWK12-24D has a 24VDC coil in a 120VAC circuit"
+  },
+  {
+   "type": "spares_in_notes",
+   "tags": [
+    "TB2"
+   ],
+   "detail": "8 spare terminals"
+  },
+  {
+   "type": "hard_scan",
+   "tags": [],
+   "detail": ""
+  }
+ ],
+ "drawn": {
+  "devices": [
+   {
+    "tag": "CB1",
+    "device_type": "circuit_breaker",
+    "page": 1,
+    "texts": [
+     "20A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "CB2",
+    "device_type": "circuit_breaker",
+    "page": 1,
+    "texts": [
+     "15A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "DS1",
+    "device_type": "disconnect",
+    "page": 1,
+    "texts": [
+     "30A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU1",
+    "device_type": "fuse",
+    "page": 1,
+    "texts": [
+     "1A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU2",
+    "device_type": "fuse",
+    "page": 1,
+    "texts": [
+     "1A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "FU3",
+    "device_type": "fuse",
+    "page": 1,
+    "texts": [
+     "2A"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "K1",
+    "device_type": "contactor",
+    "page": 1,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "K2",
+    "device_type": "contactor",
+    "page": 1,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "M1",
+    "device_type": "motor",
+    "page": 1,
+    "texts": [
+     "3 HP",
+     "240V 3PH",
+     "BY OTHERS"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "M2",
+    "device_type": "motor",
+    "page": 1,
+    "texts": [
+     "2 HP",
+     "240V 3PH",
+     "BY OTHERS"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "OL1",
+    "device_type": "overload_relay",
+    "page": 1,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "OL2",
+    "device_type": "overload_relay",
+    "page": 1,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "PDB1",
+    "device_type": "power_distribution_block",
+    "page": 1,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "T1",
+    "device_type": "control_transformer",
+    "page": 1,
+    "texts": [
+     "100VA",
+     "240-120V"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "TB1",
+    "device_type": "terminal_block",
+    "page": 1,
+    "texts": [],
+    "terminals": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   {
+    "tag": "TB2",
+    "device_type": "terminal_block",
+    "page": 1,
+    "texts": [],
+    "terminals": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   {
+    "tag": "ES1",
+    "device_type": "estop",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "K1",
+    "device_type": "contactor",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "K2",
+    "device_type": "contactor",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "LT1",
+    "device_type": "pilot_light",
+    "page": 2,
+    "texts": [
+     "W"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT2",
+    "device_type": "pilot_light",
+    "page": 2,
+    "texts": [
+     "G"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "LT3",
+    "device_type": "pilot_light",
+    "page": 2,
+    "texts": [
+     "G"
+    ],
+    "terminals": []
+   },
+   {
+    "tag": "OL1",
+    "device_type": "overload_relay",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "OL2",
+    "device_type": "overload_relay",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "PB1",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "PB2",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "PB3",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   },
+   {
+    "tag": "PB4",
+    "device_type": "pushbutton",
+    "page": 2,
+    "texts": [],
+    "terminals": []
+   }
+  ],
+  "wires": [
+   {
+    "wire_number": "L1A",
+    "gauge": "10",
+    "tags": [
+     "DS1",
+     "PDB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "L2A",
+    "gauge": "10",
+    "tags": [
+     "DS1",
+     "PDB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "L3A",
+    "gauge": "10",
+    "tags": [
+     "DS1",
+     "PDB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1L1",
+    "gauge": "12",
+    "tags": [
+     "PDB1",
+     "CB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1L2",
+    "gauge": "12",
+    "tags": [
+     "PDB1",
+     "CB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1L3",
+    "gauge": "12",
+    "tags": [
+     "PDB1",
+     "CB1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "111",
+    "gauge": "12",
+    "tags": [
+     "CB1",
+     "K1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "112",
+    "gauge": "12",
+    "tags": [
+     "CB1",
+     "K1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "113",
+    "gauge": "12",
+    "tags": [
+     "CB1",
+     "K1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "121",
+    "gauge": "12",
+    "tags": [
+     "K1",
+     "OL1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "122",
+    "gauge": "12",
+    "tags": [
+     "K1",
+     "OL1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "123",
+    "gauge": "12",
+    "tags": [
+     "K1",
+     "OL1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "131",
+    "gauge": "12",
+    "tags": [
+     "OL1",
+     "TB1-1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "132",
+    "gauge": "12",
+    "tags": [
+     "OL1",
+     "TB1-2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "133",
+    "gauge": "12",
+    "tags": [
+     "OL1",
+     "TB1-3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1T1",
+    "gauge": "12",
+    "tags": [
+     "TB1-1",
+     "M1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1T2",
+    "gauge": "12",
+    "tags": [
+     "TB1-2",
+     "M1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1T3",
+    "gauge": "12",
+    "tags": [
+     "TB1-3",
+     "M1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2L1",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2L2",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2L3",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "CB2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "211",
+    "gauge": "14",
+    "tags": [
+     "CB2",
+     "K2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "212",
+    "gauge": "14",
+    "tags": [
+     "CB2",
+     "K2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "213",
+    "gauge": "14",
+    "tags": [
+     "CB2",
+     "K2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "221",
+    "gauge": "14",
+    "tags": [
+     "K2",
+     "OL2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "222",
+    "gauge": "14",
+    "tags": [
+     "K2",
+     "OL2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "223",
+    "gauge": "14",
+    "tags": [
+     "K2",
+     "OL2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "231",
+    "gauge": "14",
+    "tags": [
+     "OL2",
+     "TB2-1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "232",
+    "gauge": "14",
+    "tags": [
+     "OL2",
+     "TB2-2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "233",
+    "gauge": "14",
+    "tags": [
+     "OL2",
+     "TB2-3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2T1",
+    "gauge": "14",
+    "tags": [
+     "TB2-1",
+     "M2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2T2",
+    "gauge": "14",
+    "tags": [
+     "TB2-2",
+     "M2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2T3",
+    "gauge": "14",
+    "tags": [
+     "TB2-3",
+     "M2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "3L1",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "FU1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "3L2",
+    "gauge": "14",
+    "tags": [
+     "PDB1",
+     "FU2"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "311",
+    "gauge": "14",
+    "tags": [
+     "FU1",
+     "T1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "312",
+    "gauge": "14",
+    "tags": [
+     "FU2",
+     "T1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "X1",
+    "gauge": "14",
+    "tags": [
+     "T1",
+     "FU3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1",
+    "gauge": null,
+    "tags": [
+     "FU3"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "1",
+    "gauge": null,
+    "tags": [
+     "ES1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "2",
+    "gauge": null,
+    "tags": [
+     "T1"
+    ],
+    "page": 1
+   },
+   {
+    "wire_number": "2",
+    "gauge": null,
+    "tags": [
+     "LT1",
+     "K1",
+     "LT2",
+     "K2",
+     "LT3"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "3",
+    "gauge": null,
+    "tags": [
+     "ES1",
+     "LT1",
+     "PB1",
+     "K1",
+     "PB3",
+     "K2"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "10",
+    "gauge": null,
+    "tags": [
+     "PB1",
+     "PB2",
+     "K1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "11",
+    "gauge": null,
+    "tags": [
+     "PB2",
+     "K1",
+     "OL1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "12",
+    "gauge": null,
+    "tags": [
+     "OL1",
+     "K1"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "13",
+    "gauge": null,
+    "tags": [
+     "K1",
+     "LT2"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "14",
+    "gauge": null,
+    "tags": [
+     "PB3",
+     "PB4",
+     "K2"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "15",
+    "gauge": null,
+    "tags": [
+     "PB4",
+     "K2",
+     "OL2"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "16",
+    "gauge": null,
+    "tags": [
+     "OL2",
+     "K2"
+    ],
+    "page": 2
+   },
+   {
+    "wire_number": "17",
+    "gauge": null,
+    "tags": [
+     "K2",
+     "LT3"
+    ],
+    "page": 2
+   }
+  ],
+  "bom_rows": [
+   {
+    "item": 1,
+    "qty": 1,
+    "tags": [
+     "CB1"
+    ],
+    "description": "BREAKER, 3-POLE, 20A, CURVE D",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TWB3020D"
+   },
+   {
+    "item": 2,
+    "qty": 1,
+    "tags": [
+     "CB2"
+    ],
+    "description": "CB 3P 15A D-CURVE",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TWB3015D"
+   },
+   {
+    "item": 3,
+    "qty": 1,
+    "tags": [
+     "DS1"
+    ],
+    "description": "DISCONNECT 30A 3P",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TW030DS3"
+   },
+   {
+    "item": 4,
+    "qty": 1,
+    "tags": [
+     "ES1"
+    ],
+    "description": "EMERGENCY STOP MUSHROOM 1NC",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TW40ES01"
+   },
+   {
+    "item": 5,
+    "qty": 2,
+    "tags": [
+     "FU1",
+     "FU2"
+    ],
+    "description": "1A CLASS CC FUSE",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TWF-CC1"
+   },
+   {
+    "item": 6,
+    "qty": 1,
+    "tags": [
+     "FU3"
+    ],
+    "description": "2A CLASS CC FUSE",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TWF-CC2"
+   },
+   {
+    "item": 7,
+    "qty": 1,
+    "tags": [
+     "K1"
+    ],
+    "description": "CONTACTOR 12A 24VDC COIL",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TWK12-24D"
+   },
+   {
+    "item": 8,
+    "qty": 1,
+    "tags": [
+     "K2"
+    ],
+    "description": "MAG CONTACTOR 9A, 120 VAC COIL",
+    "manufacturer": "ZENTRIX",
+    "part_number": "ZX-MC9-417"
+   },
+   {
+    "item": 9,
+    "qty": 1,
+    "tags": [
+     "LT1"
+    ],
+    "description": "PL WHITE 120VAC",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TW22PLW120"
+   },
+   {
+    "item": 10,
+    "qty": 1,
+    "tags": [
+     "LT2"
+    ],
+    "description": "PILOT LT GREEN 120VAC",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TW22PLG120"
+   },
+   {
+    "item": 11,
+    "qty": 1,
+    "tags": [
+     "LT3"
+    ],
+    "description": "LED INDICATOR GREEN 120VAC",
+    "manufacturer": "ZENTRIX",
+    "part_number": "ZX-IND-E9D"
+   },
+   {
+    "item": 12,
+    "qty": 1,
+    "tags": [
+     "OL1"
+    ],
+    "description": "OVERLOAD 7-10A",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TWOL-0700100"
+   },
+   {
+    "item": 13,
+    "qty": 1,
+    "tags": [
+     "OL2"
+    ],
+    "description": "THERMAL OL, RANGE PER MOTOR",
+    "manufacturer": "",
+    "part_number": "TBD"
+   },
+   {
+    "item": 14,
+    "qty": 2,
+    "tags": [
+     "PB1",
+     "PB3"
+    ],
+    "description": "22MM PB RED N.C.",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TW22PBR01"
+   },
+   {
+    "item": 15,
+    "qty": 2,
+    "tags": [
+     "PB2",
+     "PB4"
+    ],
+    "description": "22MM PB GREEN N.O.",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TW22PBG10"
+   },
+   {
+    "item": 16,
+    "qty": 1,
+    "tags": [
+     "PDB1"
+    ],
+    "description": "PDB 3P 115A",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TWPD115"
+   },
+   {
+    "item": 17,
+    "qty": 1,
+    "tags": [
+     "T1"
+    ],
+    "description": "XFMR 100VA 240-120V",
+    "manufacturer": "QUILLON AUTOMATION",
+    "part_number": "QXF0100240"
+   },
+   {
+    "item": 18,
+    "qty": 3,
+    "tags": [
+     "TB1"
+    ],
+    "description": "TB 4MM2",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TWT4"
+   },
+   {
+    "item": 19,
+    "qty": 11,
+    "tags": [
+     "TB2"
+    ],
+    "description": "TERMINAL 2.5MM2 FEED-THRU",
+    "manufacturer": "TELWICK ELECTRIC",
+    "part_number": "TWT2.5"
+   }
+  ],
+  "notes": [
+   "ALL WIRING MTW STRANDED COPPER, 600V.",
+   "CONTROL WIRING #16 AWG, 24VDC WIRING #18 AWG UNLESS NOTED.",
+   "PREFERRED MANUFACTURER: TELWICK ELECTRIC UNLESS NOTED.",
+   "MOTORS AND FIELD DEVICES BY OTHERS.",
+   "ENCLOSURE, SUBPANEL, DUCT AND DIN RAIL SIZED BY PANEL SHOP.",
+   "TB2: PROVIDE 8 SPARE TERMINALS IN ADDITION TO THOSE SHOWN."
+  ],
+  "title_block": {
+   "PROJECT": "NORTHFIELD CONVEYOR LINE CONTROL PANEL",
+   "DWG NO": "E-TES-021",
+   "REV": "A",
+   "DRAWN": "CAD",
+   "SCALE": "NONE",
+   "SHEETS": "3"
+  }
+ },
+ "quote": {
+  "drawing_id": "tes-021",
+  "lines": [
+   {
+    "part_number": "TWB3015D",
+    "description": "CIRCUIT BREAKER, 3P, 15A, CURVE D, 480Y/277VAC",
+    "category": "circuit_breaker",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 96.08,
+    "extended_sell": 120.1,
+    "tags": [
+     "CB2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWB3020D",
+    "description": "CIRCUIT BREAKER, 3P, 20A, CURVE D, 480Y/277VAC",
+    "category": "circuit_breaker",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 113.49,
+    "extended_sell": 141.86,
+    "tags": [
+     "CB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWK12-24D",
+    "description": "CONTACTOR, 3P, 12A AC-3, 24VDC COIL, 2NO AUX",
+    "category": "contactor",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 112.75,
+    "extended_sell": 140.94,
+    "tags": [
+     "K1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWK9-120A",
+    "description": "CONTACTOR, 3P, 9A AC-3, 120VAC COIL, 2NO AUX",
+    "category": "contactor",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 91.62,
+    "extended_sell": 114.53,
+    "tags": [
+     "K2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "QXF0100240",
+    "description": "CONTROL TRANSFORMER, 100VA, 240V PRI, 120V SEC",
+    "category": "control_transformer",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 95.44,
+    "extended_sell": 119.3,
+    "tags": [
+     "T1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TW030DS3",
+    "description": "DISCONNECT SWITCH, 3P, 30A, NON-FUSED, W/ HANDLE",
+    "category": "disconnect",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 129.95,
+    "extended_sell": 162.44,
+    "tags": [
+     "DS1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TW40ES01",
+    "description": "E-STOP, 40MM MUSHROOM, TWIST RELEASE, 1NC",
+    "category": "estop",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 71.59,
+    "extended_sell": 89.49,
+    "tags": [
+     "ES1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWF-CC1",
+    "description": "FUSE, CLASS CC, 1A, 600V, TIME DELAY",
+    "category": "fuse",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 9.56,
+    "extended_sell": 23.9,
+    "tags": [
+     "FU1",
+     "FU2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWF-CC2",
+    "description": "FUSE, CLASS CC, 2A, 600V, TIME DELAY",
+    "category": "fuse",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 9.43,
+    "extended_sell": 11.79,
+    "tags": [
+     "FU3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWOL-0550080",
+    "description": "OVERLOAD RELAY, THERMAL, 5.5-8A, 1NO1NC",
+    "category": "overload_relay",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 78.25,
+    "extended_sell": 97.81,
+    "tags": [
+     "OL2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWOL-0700100",
+    "description": "OVERLOAD RELAY, THERMAL, 7-10A, 1NO1NC",
+    "category": "overload_relay",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 82.8,
+    "extended_sell": 103.5,
+    "tags": [
+     "OL1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TW22PLG120",
+    "description": "PILOT LIGHT, 22MM, LED, GREEN, 120VAC",
+    "category": "pilot_light",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 33.33,
+    "extended_sell": 83.32,
+    "tags": [
+     "LT2",
+     "LT3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TW22PLW120",
+    "description": "PILOT LIGHT, 22MM, LED, WHITE, 120VAC",
+    "category": "pilot_light",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 34.4,
+    "extended_sell": 43.0,
+    "tags": [
+     "LT1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWPD115",
+    "description": "POWER DISTRIBUTION BLOCK, 3P, 115A",
+    "category": "power_distribution_block",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 96.36,
+    "extended_sell": 120.45,
+    "tags": [
+     "PDB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TW22PBG10",
+    "description": "PUSHBUTTON, 22MM, FLUSH, GREEN, 1NO",
+    "category": "pushbutton",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 29.81,
+    "extended_sell": 74.52,
+    "tags": [
+     "PB2",
+     "PB4"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TW22PBR01",
+    "description": "PUSHBUTTON, 22MM, FLUSH, RED, 1NC",
+    "category": "pushbutton",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 29.07,
+    "extended_sell": 72.67,
+    "tags": [
+     "PB1",
+     "PB3"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWT2.5",
+    "description": "TERMINAL BLOCK, FEED-THRU, 2.5MM2, 18-14 AWG",
+    "category": "terminal_block",
+    "qty": 11.0,
+    "unit": "ea",
+    "unit_cost": 1.14,
+    "extended_sell": 15.67,
+    "tags": [
+     "TB2"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWT4",
+    "description": "TERMINAL BLOCK, FEED-THRU, 4MM2, 18-12 AWG",
+    "category": "terminal_block",
+    "qty": 3.0,
+    "unit": "ea",
+    "unit_cost": 1.53,
+    "extended_sell": 5.74,
+    "tags": [
+     "TB1"
+    ],
+    "source": "drawing"
+   },
+   {
+    "part_number": "TWFH1CC",
+    "description": "FUSE HOLDER, CLASS CC, 1P, DIN RAIL",
+    "category": "fuse_holder",
+    "qty": 3.0,
+    "unit": "ea",
+    "unit_cost": 15.72,
+    "extended_sell": 58.95,
+    "tags": [
+     "FU1",
+     "FU2",
+     "FU3"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "TWT-EB",
+    "description": "TERMINAL END BARRIER",
+    "category": "terminal_accessory",
+    "qty": 2.0,
+    "unit": "ea",
+    "unit_cost": 0.63,
+    "extended_sell": 1.57,
+    "tags": [
+     "TB1",
+     "TB2"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "TWT-ES",
+    "description": "TERMINAL END STOP",
+    "category": "terminal_accessory",
+    "qty": 4.0,
+    "unit": "ea",
+    "unit_cost": 1.28,
+    "extended_sell": 6.4,
+    "tags": [
+     "TB1",
+     "TB2"
+    ],
+    "source": "accessory"
+   },
+   {
+    "part_number": "DIN35-STL",
+    "description": "DIN RAIL, 35MM, STEEL, PER FT",
+    "category": "din_rail",
+    "qty": 5.0,
+    "unit": "ft",
+    "unit_cost": 2.61,
+    "extended_sell": 16.31,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "ENC-302410",
+    "description": "ENCLOSURE, NEMA 12, 30X24X10 IN, STEEL",
+    "category": "enclosure",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 861.04,
+    "extended_sell": 1076.3,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "SUB-3024",
+    "description": "SUBPANEL, 30X24 IN ENCLOSURE",
+    "category": "subpanel",
+    "qty": 1.0,
+    "unit": "ea",
+    "unit_cost": 80.02,
+    "extended_sell": 100.02,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "DUCT-2X3",
+    "description": "WIRE DUCT, 2X3 IN, SLOTTED, W/ COVER, PER FT",
+    "category": "wire_duct",
+    "qty": 11.0,
+    "unit": "ft",
+    "unit_cost": 3.96,
+    "extended_sell": 54.45,
+    "tags": [],
+    "source": "layout"
+   },
+   {
+    "part_number": "MTW-10",
+    "description": "WIRE, MTW, #10 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 3.0,
+    "unit": "ft",
+    "unit_cost": 0.42,
+    "extended_sell": 1.57,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-12",
+    "description": "WIRE, MTW, #12 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 15.0,
+    "unit": "ft",
+    "unit_cost": 0.27,
+    "extended_sell": 5.06,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-14",
+    "description": "WIRE, MTW, #14 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 18.0,
+    "unit": "ft",
+    "unit_cost": 0.18,
+    "extended_sell": 4.05,
+    "tags": [],
+    "source": "wiring"
+   },
+   {
+    "part_number": "MTW-16",
+    "description": "WIRE, MTW, #16 AWG, STRANDED CU, PER FT",
+    "category": "wire",
+    "qty": 40.0,
+    "unit": "ft",
+    "unit_cost": 0.13,
+    "extended_sell": 6.5,
+    "tags": [],
+    "source": "wiring"
+   }
+  ],
+  "wire_ft_by_gauge": {
+   "10": 2.29,
+   "12": 14.04,
+   "14": 17.77,
+   "16": 39.41
+  },
+  "terminations": 110,
+  "enclosure": "ENC-302410",
+  "enclosure_fits": true,
+  "labor_hours": 16.27,
+  "labor_cost": 1545.65,
+  "material_sell": 2872.21,
+  "total": 4417.86,
+  "flags": [],
+  "status": "draft",
+  "approved_by": null,
+  "notes": []
+ },
+ "injection": null
+}
