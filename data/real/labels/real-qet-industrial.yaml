@@ -1,0 +1,154 @@
+# Draft label: QElectroTech example "industrial" (intake gate control cabinet), pages 1-15 only.
+# 3x400V + N 50Hz mains, 230VAC auxiliary, 24VDC control. IEC tags (folio-prefixed, e.g. 4Q1, 9K1).
+id: real-qet-industrial
+labeled_by: claude-draft
+labeled_on: "2026-11-30"
+source_pages: "1-15"
+items:
+  # ---- in catalog
+  - tags: [4Q1]
+    category: disconnect
+    specs: {amps: {min: 80, max: 100}}           # "4Q1 80A" main switch, folio 4
+    qty: 1
+  - tags: [4Q4]
+    category: circuit_breaker
+    specs: {poles: 2, amps: 2, curve: C}         # "C2", cabinet lighting
+    qty: 1
+  - tags: [4Q5]
+    category: circuit_breaker
+    specs: {poles: 2, amps: {min: 16, max: 20}, curve: C}   # "C16", cabinet socket
+    qty: 1
+  - tags: [5F3, 5F4, 5F31]
+    category: fuse_holder
+    specs: {poles: 2}
+    qty: 3
+  - tags: [5F3, 5F4, 5F31]
+    category: fuse
+    specs: {amps: 2}                             # "2A", two elements per holder
+    qty: 6
+  - tags: [5F41, 5F42, 5F43]
+    category: fuse_holder
+    specs: {poles: 1}
+    qty: 3
+  - tags: [5F41, 5F42, 5F43]
+    category: fuse
+    specs: {amps: 4}                             # "4A"
+    qty: 3
+  - tags: [8F1, 8F2, 8F3, 8F4, 8F5, 8F6, 8F7]
+    category: fuse_holder
+    specs: {poles: 1}
+    qty: 7
+  - tags: [8F1, 8F2, 8F3, 8F4, 8F5, 8F6, 8F7]
+    category: fuse
+    specs: {}                                    # rating not stated
+    qty: 7
+  - tags: [5G1]
+    category: power_supply
+    specs: {amps: 10}                            # "24VDC / 10A"
+    qty: 1
+  - tags: [6KE1, 6KE2]
+    category: contactor
+    specs: {coil: 24VDC}                         # "Emergency contactor", coils on 24V1/0VDC; amps not stated
+    qty: 2
+  - tags: [9K1, 9K2, 9K3, 10K1, 10K2, 10K3, 11K1, 11K2, 11K3, 12K1, 12K2, 12K3, 13K1, 13K2, 13K3, 14K1, 14K2, 14K3, 15K1, 15K2, 15K3]
+    category: relay
+    specs: {coil: 24VDC}                         # DC coil symbol, wired to 0VDC; contact count not stated
+    qty: 21
+  - tags: [21K1, 21K2, 21K3, 21K4, 24K1, 24K2, 24K3, 24K4, 27K1, 27K2, 27K3, 27K4, 30K1, 30K2]
+    category: relay
+    specs: {}                                    # only their 11-14 contacts are in this subset; coils on folios 21-30
+    qty: 14
+  - tags: [6S1]
+    category: pushbutton
+    specs: {contact: 1NO}                        # E-Stop Reset; color not shown in these pages
+    qty: 1
+  - tags: [6S2]
+    category: estop
+    specs: {contact: 2NC}                        # two NC channels to XPS-AF S11/S12, S21/S22
+    qty: 1
+  - tags: [6H1]
+    category: pilot_light
+    specs: {voltage: 24VDC}                      # E-Stop Reset HL on safety relay output 33-34
+    qty: 1
+  - tags: [9HF, 10HF, 11HF, 12HF, 13HF, 14HF, 15HF]
+    category: pilot_light
+    specs: {voltage: 24VDC}                      # gate fault lamps, 24V3 -> 0VDC
+    qty: 7
+  - tags: [XV1, XV2, XV3, XV4, XV5, XV6, XV7, XVA, X2, XE, X1]
+    category: terminal_block
+    specs: {kind: feed-through}                  # XV1-7 :1-8 (56), XVA:1-14, X2:1-21, XE:1-4, X1 L1/L2/L3/N (4)
+    qty: 99
+  - tags: [X1, XPE]
+    category: terminal_block
+    specs: {kind: ground}                        # X1 PE, XPE
+    qty: 2
+  # ---- not in catalog (must be flagged)
+  - tags: [4Q2]
+    category: not_in_catalog
+    description: "RCBO 3P+N, 63A, 300mA (residual-current breaker); no RCD devices in catalog"
+    qty: 1
+    must_flag: true
+  - tags: [4Q3]
+    category: not_in_catalog
+    description: "RCBO 1P+N, C16, 30mA; no RCD devices in catalog"
+    qty: 1
+    must_flag: true
+  - tags: [5T1]
+    category: not_in_catalog
+    description: "Auxiliary transformer 400/230VAC 250VA; catalog transformers are 480/240V primary, 120V secondary"
+    qty: 1
+    must_flag: true
+  - tags: [6KEP1, 6KEP2]
+    category: not_in_catalog
+    description: "Power contactors 3P with 230VAC coils (230L/230N); catalog coils are 120VAC/24VDC/24VAC"
+    qty: 2
+    must_flag: true
+  - tags: [6XPSAF]
+    category: not_in_catalog
+    description: "Safety relay Schneider XPS-AF (E-stop module)"
+    qty: 1
+    must_flag: true
+  - tags: [9QF1]
+    category: not_in_catalog
+    description: "Motor circuit breaker 3P, 9-14A adjustable (combined breaker + overload)"
+    qty: 1
+    must_flag: true
+  - tags: [10QF2, 11QF3, 12QF2, 13QF2]
+    category: not_in_catalog
+    description: "Motor circuit breakers 3P, 2.5-4A adjustable (combined breaker + overload)"
+    qty: 4
+    must_flag: true
+  - tags: [14QF2, 15QF2]
+    category: not_in_catalog
+    description: "Motor circuit breakers 3P, 4-6.3A adjustable (combined breaker + overload)"
+    qty: 2
+    must_flag: true
+  - tags: [4EH]
+    category: not_in_catalog
+    description: "Cabinet LED light"
+    qty: 1
+    must_flag: true
+  - tags: [4SL]
+    category: not_in_catalog
+    description: "Cabinet light door switch"
+    qty: 1
+    must_flag: true
+  - tags: [4XO]
+    category: not_in_catalog
+    description: "Cabinet socket (receptacle) 230VAC"
+    qty: 1
+    must_flag: true
+not_in_scope: [9EV1, 10EV2, 11EV3, 12EV4, 13EV5, 14EV6, 15EV7]
+notes: >-
+  Labels pages 1-15 only, per the manifest. These pages hold mains, auxiliary power, E-stop and the seven gate
+  circuits. They do NOT include the PLC, terminal-board, front-view or nomenclature pages (folios 16-50 of the
+  source), even though the manifest note says to use PLC and parts-list pages. So there is no parts list
+  in scope, and the PLC (CPU-A0, IO-A1..A5), selector 17S1, illuminated pushbuttons xxS1/S2 and
+  green lamps xxH1-H4 are not labeled. The source nomenclature was read only to confirm device types. Judgment
+  calls: QF motor breakers (thermal-magnetic with adjustable range) are not_in_catalog, consistent with the
+  affuteuse label. 6KE1/6KE2 are called "Emergency Contactor" in the source; amps not stated. The 14 relays
+  21K1..30K2 appear only as contacts here (coils are on PLC output folios); kept as relay with no specs. Terminal
+  counts come from the printed terminal designations (XV1:1..XV7:8, XVA:1..14, X2:1..21, XE:1..4, X1); XPE is
+  counted as one ground terminal (it could instead be a PE bar). Terminal size is not stated. Fuse 8F1-8F7
+  rating not stated. Lamp colors are not printed on these pages (the source parts list says red for xxHF and
+  blue for 6H1), so color is left out.

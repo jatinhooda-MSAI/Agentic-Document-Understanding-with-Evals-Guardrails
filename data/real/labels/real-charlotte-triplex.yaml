@@ -1,0 +1,186 @@
+# Draft label: Charlotte County Utilities remote-site pump control panel + RTU standard (sheets E1.0-E1.8).
+# Source of truth: Bill of Materials on E1.3 (pdf page 4). BOM has no device IDs, so tags come from the
+# backpanel view (E1.3) and schematics (E1.6, E1.7). Items marked "T" come from the E1.4 component table,
+# which varies by service voltage and pump HP.
+id: real-charlotte-triplex
+labeled_by: claude-draft
+labeled_on: "2026-11-30"
+source_pages: "all"
+items:
+  # ---- in catalog
+  - tags: [CCB, DRB]
+    category: circuit_breaker
+    specs: {poles: 1, amps: 15, curve: C}          # BOM 8: 2x FAZ-C15/1-NA
+    qty: 2
+  - tags: [CB4]
+    category: circuit_breaker
+    specs: {poles: 1, amps: 10, curve: C}          # BOM 9: FAZ-C10/1-NA
+    qty: 1
+  - tags: [CB1, CB2]
+    category: circuit_breaker
+    specs: {poles: 1, amps: 1, curve: C}           # BOM 10: FAZ-C1/1-NA
+    qty: 2
+  - tags: [CB3, CB6]
+    category: circuit_breaker
+    specs: {poles: 1, amps: 5, curve: C}           # BOM 11: FAZ-C5/1-NA
+    qty: 2
+  - tags: [CB5, CB7]
+    category: circuit_breaker
+    specs: {poles: 1, amps: 3, curve: C}           # BOM 12: FAZ-C3/1-NA
+    qty: 2
+  - tags: [CB264, CB320, CB322]
+    category: circuit_breaker
+    specs: {amps: {min: 0.5, max: 1}}              # BOM 33: thermomagnetic device CB 1/2A (BOM qty 2, 3 drawn)
+    qty: 3
+  - tags: [MCB, ECB]
+    category: circuit_breaker
+    specs: {}                                      # "T": main + generator, 100-250A by service, interlocked
+    qty: 2
+  - tags: [MB1, MB2]
+    category: circuit_breaker
+    specs: {}                                      # "T": motor breakers, 15-110A by HP/voltage
+    qty: 2
+  - tags: [OCB]
+    category: circuit_breaker
+    specs: {amps: 30}                              # "T": odor control breaker, 30A in every table row (optional)
+    qty: 1
+  - tags: [FU1]
+    category: fuse_holder
+    specs: {poles: 3}                              # BOM 3: CHCC3DIU
+    qty: 1
+  - tags: [FU1]
+    category: fuse
+    specs: {amps: 1}                               # BOM 2: 3x FNQ-R-1, FU1 A/B/C
+    qty: 3
+  - tags: [DB]
+    category: power_distribution_block
+    specs: {}                                      # BOM 46: 3-pole, 9080LBC363206; rating not stated
+    qty: 1
+  - tags: [DB]
+    category: power_distribution_block
+    specs: {}                                      # BOM 47: 1-pole (neutral N1), 9080LBC163206
+    qty: 1
+  - tags: [CRP, MCR1, MCR2, CR1, CR2, CR3, CR4, CR5]
+    category: relay
+    specs: {contacts: 2, coil: 120VAC}             # BOM 43: 8x 792XBXM4L-120A DPDT
+    qty: 8
+  - tags: [CROF, CRH]
+    category: relay
+    specs: {contacts: 2, coil: 24VDC}              # BOM 44: 2x 792XBXM4L-24D DPDT
+    qty: 2
+  - tags: []
+    category: relay_socket
+    specs: {contacts: 2}                           # BOM 42: 11x 8-pin relay base (for DPDT relays + TR1)
+    qty: 11
+  - tags: [LIGHT SWITCH]
+    category: selector_switch
+    specs: {positions: 3}                          # BOM 49: 9001SKS43B, INT-OFF-IN/EXT, 3 contacts
+    qty: 1
+  - tags: [ALARM SILENCE]
+    category: pushbutton
+    specs: {contact: 1NO}                          # BOM 51: momentary 9001SKR1U, drawn NO on E1.7
+    qty: 1
+  - tags: [RESET]
+    category: pushbutton
+    specs: {color: red}                            # BOM 53: illuminated red 120V 1NO-1NC
+    qty: 1
+  - tags: []
+    category: terminal_block
+    specs: {kind: feed-through}                    # BOM 34: 10 standard 30A + BOM 36: 30 two-tier
+    qty: 40
+  - tags: []
+    category: terminal_block
+    specs: {kind: ground}                          # BOM 41
+    qty: 5
+  - tags: []
+    category: terminal_accessory
+    specs: {kind: end barrier}                     # BOM 35 (4) + BOM 37 two-tier end covers (6)
+    qty: 10
+  - tags: []
+    category: terminal_accessory
+    specs: {kind: end stop}                        # BOM 39: DIN rail end brackets
+    qty: 16
+  # ---- not in catalog (must be flagged)
+  - tags: [MS1, MS2]
+    category: not_in_catalog
+    description: "Motor starters from E1.4 table: NEMA Size 1/2 combination starter + heater elements, or soft starter at high HP"
+    qty: 2
+    must_flag: true
+  - tags: [PM]
+    category: not_in_catalog
+    description: "Phase monitor (ATC-SLA series per E1.4)"
+    qty: 1
+    must_flag: true
+  - tags: [MSP]
+    category: not_in_catalog
+    description: "Main surge protector (Phoenix PC-29103xx per E1.4)"
+    qty: 1
+    must_flag: true
+  - tags: [SP120]
+    category: not_in_catalog
+    description: "120VAC surge protector with status, plug and base (2907918)"
+    qty: 1
+    must_flag: true
+  - tags: [SP2, SP3]
+    category: not_in_catalog
+    description: "Plug Trab surge protectors 24VDC 4-point with base (2800982)"
+    qty: 2
+    must_flag: true
+  - tags: [SA1, SA2]
+    category: not_in_catalog
+    description: "Analog signal surge protectors with base (2800976)"
+    qty: 2
+    must_flag: true
+  - tags: [PS/UPS]
+    category: not_in_catalog
+    description: "24VDC 10A power supply with integrated UPS (Phoenix 2907161); combined device"
+    qty: 1
+    must_flag: true
+  - tags: [BATT]
+    category: not_in_catalog
+    description: "24VDC backup battery 4Ah (1274117)"
+    qty: 1
+    must_flag: true
+  - tags: [TR1]
+    category: not_in_catalog
+    description: "DPDT on-delay timer 120VAC (TDR782XBXA-110A)"
+    qty: 1
+    must_flag: true
+  - tags: [EMC/SEL]
+    category: not_in_catalog
+    description: "EMC SEL-70C1 pump controller (SEL-2411P) with housing kit and harness"
+    qty: 1
+    must_flag: true
+  - tags: [CELL MODEM]
+    category: not_in_catalog
+    description: "Cradlepoint S700 cellular router"
+    qty: 1
+    must_flag: true
+  - tags: [ETM]
+    category: not_in_catalog
+    description: "120VAC elapsed time meters (Intermatic UWZ48E-120U)"
+    qty: 2
+    must_flag: true
+  - tags: [MINI-CAS]
+    category: not_in_catalog
+    description: "Flygt MiniCAS door-mounted pump monitor relays, 120V"
+    qty: 2
+    must_flag: true
+not_in_scope: [M1, M2, FL1, FL2, FL3, FL4, FL5, RG, GEN]
+notes: >-
+  County standard, not a single station: the BOM says it is "for example only", and the "T" items (MCB, ECB, MSP,
+  PM, MB1/MB2, MS1/MS2, OCB) vary with the E1.4 table (208/240/480V, 1-60 HP). MCB/ECB and MB1/MB2 are left
+  with no specs because their rating spans the table (some rows exceed the 100A catalog max). OCB is 30A in
+  every row and feeds an optional odor control system. The drawing is a duplex (MB1/MB2, MS1/MS2; pump 3 start
+  "NOT USED") despite the manifest id. Breaker poles and curve C come from the Eaton part numbers
+  (FAZ-Cxx/1). BOM lists 2x 1/2A Phoenix breakers but CB264, CB320 and CB322 are all drawn; labeled 3.
+  The 24VDC PS/UPS is one combined Phoenix module, so it is not_in_catalog rather than power_supply.
+  Two-tier terminal blocks are counted once per block (30), not per tier. Two-tier end covers are mapped to
+  "end barrier"; jumpers, ground lugs, ground bar, wireway, enclosure, backpanel, deadfront, vent drain,
+  breaker shelf, nameplates, radio bracket and antenna are left out. Untagged panel-supplied devices with no
+  catalog category (alarm strobe, alarm horn, GFCI receptacle, intrusion switch, under-cabinet light) are left
+  out because they cannot be matched to a flag; the site-specific generator receptacle is optional. Tags
+  "LIGHT SWITCH", "ALARM SILENCE", "RESET", "CELL MODEM", "MINI-CAS" and "ETM" are printed labels, not device IDs.
+  The H-O-A labels SS1-SS3 belong to the EMC/SEL controller faceplate and are not separate BOM items.
+  The 480V control transformer is "not shown" and not labeled. MCR1/MCR2 are Schneider relays in 8-pin bases
+  driven by the MiniCAS units.

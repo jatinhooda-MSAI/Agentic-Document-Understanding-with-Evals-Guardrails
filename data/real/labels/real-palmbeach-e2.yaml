@@ -1,0 +1,153 @@
+# Draft label: Palm Beach County WUD lift station electrical standard, sheet E-2 (one 36x24 sheet, stroked text).
+# Source of truth: "Bill of Materials (Control Panel)" (66S) has no quantities, so quantities are counted from the
+# item bubbles on the standard schematic (68S-70S). Labels the base build: 240V 3PH, pumps under 15 HP, NEMA starters.
+id: real-palmbeach-e2
+labeled_by: claude-draft
+labeled_on: "2026-11-30"
+source_pages: "all"
+items:
+  # ---- in catalog
+  - tags: [MAIN BKR, GEN BKR]
+    category: circuit_breaker
+    specs: {poles: 3, amps: 100}                   # items 1, 2: 3p-100A 240V, PowerPact H, interlocked
+    qty: 2
+  - tags: [TRANS. BKR.]
+    category: circuit_breaker
+    specs: {poles: 2, amps: 30}                    # item 19: 2p-30A (240V panel)
+    qty: 1
+  - tags: []
+    category: circuit_breaker
+    specs: {poles: 3, amps: 30}                    # item 24: TVSS/SPD breaker 3p-30A
+    qty: 1
+  - tags: []
+    category: circuit_breaker
+    specs: {poles: 1, amps: 30}                    # item 11: 120V secondary breaker "30A"
+    qty: 1
+  - tags: []
+    category: circuit_breaker
+    specs: {poles: 1, amps: 20}                    # item 11: floodlight / GFI branch "20A"
+    qty: 1
+  - tags: []
+    category: circuit_breaker
+    specs: {poles: 1, amps: 10}                    # item 11: "TO RTU", "FUTURE", control, each "10A"
+    qty: 3
+  - tags: [PM]
+    category: fuse
+    specs: {amps: {min: 0.2, max: 1}}              # item 10: KTK "0.2A" for phase monitor, three lines
+    qty: 3
+  - tags: [PM]
+    category: fuse_holder
+    specs: {}                                      # item 10: "finger-safe fuseholder"; pole count not stated
+    qty: 1
+  - tags: []
+    category: power_distribution_block
+    specs: {}                                      # item 16: 3p, (2) 500KCM-#4 line, (8) #2/0-#14 load; amps not stated
+    qty: 1
+  - tags: [R3]
+    category: relay
+    specs: {contacts: 2, coil: 24VDC}              # item 27: DPDT 8-pin, 24VDC
+    qty: 1
+  - tags: []
+    category: selector_switch
+    specs: {positions: 3, operation: maintained}   # item 15: H-O-A "(Manual Return)", SKS43B, one per pump
+    qty: 2
+  - tags: [PL1, PL-3, PL-4]
+    category: pilot_light
+    specs: {color: red, voltage: 120VAC}           # item 25: high level alarm and pump run lights, "R"
+    qty: 3
+  - tags: [PL2]
+    category: pilot_light
+    specs: {color: green, voltage: 120VAC}         # item 25: power on, "G"
+    qty: 1
+  - tags: [SILENCE HORN]
+    category: pushbutton
+    specs: {contact: 1NO}                          # item 28: SKR1UH5, drawn NO
+    qty: 1
+  # ---- not in catalog (must be flagged)
+  - tags: [M1 BKR, M2 BKR]
+    category: not_in_catalog
+    description: "Motor circuit protectors, magnetic only w/ aux contact, size per motor (item 6); catalog breakers are thermal-magnetic"
+    qty: 2
+    must_flag: true
+  - tags: [M1, M2]
+    category: not_in_catalog
+    description: "Motor starters 3p NEMA size 1 min., Square D 8536 with overload and transient suppression module (item 8); combined starter"
+    qty: 2
+    must_flag: true
+  - tags: [OUTSIDE TRANSFORMER]
+    category: not_in_catalog
+    description: "Control transformer 3kVA 240/480 to 120/240, NEMA 3R, mounted outside (item 7); above 1000VA catalog max"
+    qty: 1
+    must_flag: true
+  - tags: [PMR, R1, R2]
+    category: not_in_catalog
+    description: "Control relays 120VAC, 11-pin round base (3PDT, RUMC3AB2F7) with LED (item 14); catalog relays are 2 or 4 pole"
+    qty: 3
+    must_flag: true
+  - tags: [PM]
+    category: not_in_catalog
+    description: "Phase monitor, plug-in 8 pin, 240V 3p, Diversified SUA-230-ALAU (item 9)"
+    qty: 1
+    must_flag: true
+  - tags: [TD1]
+    category: not_in_catalog
+    description: "Time delay relay, delay on break, 1-1023 s, 120V (item 26)"
+    qty: 1
+    must_flag: true
+  - tags: [TD2]
+    category: not_in_catalog
+    description: "Time delay relay, delay on make, 1-1023 s, 120V (item 18)"
+    qty: 1
+    must_flag: true
+  - tags: [RTM]
+    category: not_in_catalog
+    description: "Running time meters, 120V (item 17)"
+    qty: 2
+    must_flag: true
+  - tags: [FLASHER]
+    category: not_in_catalog
+    description: "Flasher 2A, 75 FPM (item 21)"
+    qty: 1
+    must_flag: true
+  - tags: [OUTSIDE ALARM LIGHT]
+    category: not_in_catalog
+    description: "Outside alarm light, red globe with guard (item 22)"
+    qty: 1
+    must_flag: true
+  - tags: [OUTSIDE HORN]
+    category: not_in_catalog
+    description: "Outside alarm horn 120V weatherproof (item 23)"
+    qty: 1
+    must_flag: true
+  - tags: [TVSS/SPD]
+    category: not_in_catalog
+    description: "Surge protective device 120/240V 3PH 4W high-leg delta (item 4)"
+    qty: 1
+    must_flag: true
+  - tags: [GEN. RECEPT.]
+    category: not_in_catalog
+    description: "Generator receptacle 4-wire 100A, Russellstoll JRS1034HR (item 3)"
+    qty: 1
+    must_flag: true
+  - tags: [GFI]
+    category: not_in_catalog
+    description: "Panel GFI duplex receptacle 20A (item 13)"
+    qty: 1
+    must_flag: true
+not_in_scope: [PUMP NO. 1, PUMP NO. 2, LEVEL TRANSMITTER, FLOAT, FS1, FLOOD LIGHT, GFI EXTERIOR, RTU, JUNCTION BOX]
+notes: >-
+  Read visually (text is stroked). The sheet is a standard with alternatives: 240V vs 480V panels, pumps under
+  vs over 15 HP (main, motor breakers and starters change per the HP tables), and a second schematic with soft
+  starters (71S-73S, items 41-42). This label covers the base 240V, under-15 HP build on the standard schematic
+  (68S-70S); soft starters (item 41), shunt-trip motor breakers (item 42) and DC miniature breakers (item 40,
+  "as shown" but not shown on the standard schematic) are left out. The BOM has no quantities; counts come from
+  bubbles: item 11 120V breakers are 30A, 20A and 3x 10A; item 25 pilot lights are PL1, PL2, PL-3, PL-4; item 14
+  relays are PMR, R1, R2. Lower confidence: the 30A 120V breaker is assumed to be item 11 (no bubble on it); the
+  item 10 fuse holder pole count is not stated; "Manual Return" on the H-O-A is read as maintained. The control
+  transformer is in the panel BOM but mounted outside (note 3); it is kept as a flagged item. The RTU (item 38,
+  PBCRTU2019) is drawn as external ("TO RTU") and is treated as out of scope, as are the junction box and its
+  terminals (items 31, 33, 36), floodlight, exterior GFI, level/pressure transmitters and floats. The service
+  entrance fused disconnect (item 43) and service fuses (item 44) are drawn in a separate enclosure at the meter
+  and are not labeled either way. Motor temperature/moisture relays (item 20) are "provide if required".
+  Terminal blocks (items 30, 36, 37) are "as shown" and not counted: too ambiguous on this sheet. Relay sockets
+  are not separate BOM items.

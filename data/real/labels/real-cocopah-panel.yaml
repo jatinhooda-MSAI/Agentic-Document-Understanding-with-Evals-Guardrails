@@ -1,0 +1,139 @@
+# Draft label: Cocopah East lift station control panel, sheets EI-1..EI-10 (raster, no text layer).
+# 480V 3PH 3W, duplex 11 HP pumps, NEMA size 2 starters, 120VAC control. Read visually.
+# Source of truth: Bill of Materials on EI-2 (page 2), checked against backpanel view (EI-2), door
+# labels (EI-3), schematics (EI-4..EI-8) and field terminal wiring (EI-9).
+id: real-cocopah-panel
+labeled_by: claude-draft
+labeled_on: "2026-11-30"
+source_pages: "all"
+items:
+  # ---- in catalog
+  - tags: [CB302, CB305]
+    category: circuit_breaker
+    specs: {poles: 3, amps: 30}                    # BOM 2: pump breakers, PDG13F0030TFFJ
+    qty: 2
+  - tags: [CB313]
+    category: circuit_breaker
+    specs: {poles: 1, amps: 10}                    # BOM 3: control power main, QC1010
+    qty: 1
+  - tags: [CB427, CB702]
+    category: circuit_breaker
+    specs: {poles: 1, amps: 1}                     # BOM 4: FAZ-B1-1-NA-L (B curve per part number, not in text)
+    qty: 2
+  - tags: [1CPT]
+    category: control_transformer
+    specs: {va: 750, primary: 480}                 # BOM 9: 480/120V 750VA
+    qty: 1
+  - tags: [FU308A, FU308B, FU308C]
+    category: fuse
+    specs: {amps: 1}                               # BOM 12: FNQ-R-1 class CC, PMR fuses
+    qty: 3
+  - tags: [FU310A, FU310B]
+    category: fuse
+    specs: {amps: {min: 4.5, max: 5}}              # BOM 11: FNQ-R-4-1/2, transformer primary
+    qty: 2
+  - tags: [FU307A, FU307B, FU307C, FU308A, FU308B, FU308C]
+    category: fuse_holder
+    specs: {poles: 3}                              # backpanel "FU307A,B,C" (schematic says FU308); not in BOM
+    qty: 1
+  - tags: [FU310A, FU310B]
+    category: fuse_holder
+    specs: {poles: 2}                              # backpanel "FU310A, B"; not in BOM
+    qty: 1
+  - tags: [MLO]
+    category: power_distribution_block
+    specs: {}                                      # incoming lug blocks, drawn as three 1-pole blocks; not in BOM
+    qty: 1
+  - tags: [CR522, CR526, CR530, CR534, CR611, CR626]
+    category: relay
+    specs: {contacts: 4, coil: 120VAC}             # BOM 14: Finder 55.34, 4PDT 120VAC
+    qty: 6
+  - tags: []
+    category: pilot_light
+    specs: {color: red, voltage: 120VAC}           # over temperature x2, float backup active x1; not in BOM
+    qty: 3
+  - tags: []
+    category: pilot_light
+    specs: {color: amber, voltage: 120VAC}         # seal failure x2; not in BOM
+    qty: 2
+  - tags: []
+    category: pilot_light
+    specs: {color: green, voltage: 120VAC}         # pump run x2; not in BOM
+    qty: 2
+  - tags: []
+    category: pushbutton
+    specs: {contact: 1NC}                          # pump 1 reset, pump 2 reset, float backup reset; drawn NC; not in BOM
+    qty: 3
+  - tags: []
+    category: selector_switch
+    specs: {positions: 3, contact: 2NO}            # pump H-O-A x2 (XOO / OOX); not in BOM
+    qty: 2
+  - tags: []
+    category: terminal_block
+    specs: {kind: feed-through}                    # backpanel: (30) 120VAC + (11) HighTide + (4) 24VAC + (12) class 2 + (17) class 1
+    qty: 74
+  # ---- not in catalog (must be flagged)
+  - tags: [1M, 2M, 1-OL, 2-OL]
+    category: not_in_catalog
+    description: "NEMA size 2 starters Eaton AN16GN0AB with overload heater packs H2011B-3 (BOM 5, 6); combined starter"
+    qty: 2
+    must_flag: true
+  - tags: [SPD]
+    category: not_in_catalog
+    description: "Surge protective device, Square D SDSA3650D (BOM 7)"
+    qty: 1
+    must_flag: true
+  - tags: [PMR]
+    category: not_in_catalog
+    description: "Phase monitor relay, Macromatic PMDU (BOM 8)"
+    qty: 1
+    must_flag: true
+  - tags: [2CPT]
+    category: not_in_catalog
+    description: "Transformer 120/24V 40VA, Triad TCT40-01E07AB (BOM 10); catalog transformers are 480/240V primary"
+    qty: 1
+    must_flag: true
+  - tags: [ALT]
+    category: not_in_catalog
+    description: "Alternator relay 120VAC DPDT with switch, Macromatic ARP120A3R (BOM 13)"
+    qty: 1
+    must_flag: true
+  - tags: [TR532]
+    category: not_in_catalog
+    description: "Multi-function timer 12-240VAC, Macromatic TE-8812U (BOM 15)"
+    qty: 1
+    must_flag: true
+  - tags: [ETM]
+    category: not_in_catalog
+    description: "Elapsed time meters 120VAC, Redington 722-0003 (BOM 16)"
+    qty: 2
+    must_flag: true
+  - tags: [PM516]
+    category: not_in_catalog
+    description: "Process meter, Precision Digital PD6000-6H7 (BOM 19)"
+    qty: 1
+    must_flag: true
+  - tags: [ALARM STROBE]
+    category: not_in_catalog
+    description: "Alarm strobe red 120VAC (BOM 17)"
+    qty: 1
+    must_flag: true
+  - tags: [ALARM HORN]
+    category: not_in_catalog
+    description: "Alarm horn 120VAC with integral silence, Floyd Bell (BOM 18)"
+    qty: 1
+    must_flag: true
+not_in_scope: [PUMP NO. 1, PUMP NO. 2, 1FS, 2FS, 3FS, 4FS, TS1, FLS1, MC605, MC620, FM427, HTT11000, 1PWRS, HIGH TIDE]
+notes: >-
+  Raster drawing; everything read visually from page renders. The BOM (EI-2) lists 23 lines but omits door
+  operators, pilot lights, terminals, fuse holders and the MLO lug blocks; those are labeled from the backpanel
+  view, door label detail (EI-3) and schematics, and marked "not in BOM". Customer-supplied items (triangle
+  symbol: MiniCAS MC605/MC620, Omnisite/HighTide cellular HTT11000 and its 1PWRS power supply, Badger flow meter
+  FM427) are out of scope, as is the pressure transducer (BOM 20, shipped loose), pumps and floats. No main
+  breaker: the drawing says the installer supplies a 40A fuse or breaker upstream. CB427/CB702 are FAZ-B1
+  (B curve), which the catalog does not have; the description text does not state the curve, so it is left out.
+  PMR fuse tags differ between schematic (FU308A-C) and backpanel (FU307A-C). Fuse holder pole counts (3P and
+  2P) and MLO are read from the backpanel drawing and are less certain. Pushbutton colors are not stated (drawn
+  cross-hatched). Reset pushbuttons are drawn as NC. Relay sockets for the Finder 55.34 relays are not listed
+  or drawn, so none are labeled. Terminal count (74) is from the backpanel labels and matches the field terminal
+  strip on EI-9 (12 class 2 + 17 class 1). Terminal size not stated.

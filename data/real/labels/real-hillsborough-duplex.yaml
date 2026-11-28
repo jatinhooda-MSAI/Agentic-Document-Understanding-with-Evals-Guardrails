@@ -1,0 +1,280 @@
+# Draft label: Hillsborough County duplex lift station standard, 480V 3PH, 3-20 HP, cabinet "ME".
+# Source of truth: "List of Major Components" on sheet E-1.2 (pdf page 6), checked against E-1.3..E-1.8.
+id: real-hillsborough-duplex
+labeled_by: claude-draft
+labeled_on: "2026-11-30"
+source_pages: "all"
+items:
+  # ---- in catalog
+  - tags: [CB10]
+    category: circuit_breaker
+    specs: {poles: 3, amps: 20}                    # HGL36020T, odor control
+    qty: 1
+  - tags: [CB3, CB4]
+    category: circuit_breaker
+    specs: {poles: 3, amps: {min: 15, max: 50}}    # pump breakers, H15..H50 by HP per cross-reference table
+    qty: 2
+  - tags: [CB11]
+    category: circuit_breaker
+    specs: {poles: 2, amps: 15}                    # HGL26015, T1 primary
+    qty: 1
+  - tags: [CB20, CB23, CB24]
+    category: circuit_breaker
+    specs: {poles: 1, amps: 10}                    # QOU1103100; BOM qty 4 but only 3 tags listed
+    qty: 4
+  - tags: [CB21]
+    category: circuit_breaker
+    specs: {poles: 1, amps: 15}
+    qty: 1
+  - tags: [CB12]
+    category: circuit_breaker
+    specs: {poles: 1, amps: 30}                    # QOU130
+    qty: 1
+  - tags: [MS1, MS2]
+    category: contactor
+    specs: {amps: {min: 27, max: 50}, coil: 120VAC}  # Size 1 (27A) or Size 2 (45A) by HP; 8502S..V02S, coil on 120VAC
+    qty: 2
+  - tags: [FU1, FU2, FU3]
+    category: fuse_holder
+    specs: {poles: 3}                              # DFCC3V
+    qty: 1
+  - tags: [FU1, FU2, FU3]
+    category: fuse
+    specs: {amps: 1}                               # LP-CC-1
+    qty: 3
+  - tags: [FU4]
+    category: fuse
+    specs: {amps: 2}                               # GMA-2-R
+    qty: 1
+  - tags: [FU5, FU6, FU7, FU8, FU9, FU10, FU11, FU12]
+    category: fuse
+    specs: {amps: {min: 0.5, max: 1}}             # 500mA fast acting
+    qty: 8
+  - tags: [FU13]
+    category: fuse
+    specs: {amps: {min: 0.1, max: 1}}             # 100mA
+    qty: 1
+  - tags: [FU14]
+    category: fuse
+    specs: {amps: {min: 0.3, max: 1}}             # 300mA
+    qty: 1
+  - tags: [FU4, FU5, FU6, FU7, FU8, FU9, FU10, FU13, FU14]
+    category: fuse_holder
+    specs: {poles: 1}                              # "FUSE TERMINAL BLOCK, 10A"
+    qty: 9
+  - tags: [TB1, TB2, TB3, TB4, TB5, TB6, TB7, TB8]
+    category: terminal_block
+    specs: {kind: feed-through}                    # "TERMINAL BLOCK, 30A", BOM qty 76
+    qty: 76
+  - tags: []
+    category: terminal_accessory
+    specs: {kind: end barrier}                     # items 16 (10) and 67 (2, fuse TB end barrier)
+    qty: 12
+  - tags: []
+    category: terminal_accessory
+    specs: {kind: end stop}                        # item 17
+    qty: 19
+  - tags: [24VDC_PS1, 24VDC_PS2]
+    category: power_supply
+    specs: {amps: 10}
+    qty: 2
+  - tags: [PLC_MOD_0]
+    category: plc_cpu
+    specs: {}                                      # M340 processor BMXP342020; tier not stated
+    qty: 1
+  - tags: [PLC_MOD_1, PLC_MOD_2]
+    category: plc_io_module
+    specs: {io_type: DI16}
+    qty: 2
+  - tags: [PLC_MOD_3]
+    category: plc_io_module
+    specs: {io_type: DO16R}                        # "DISCRETE OUTPUT MODULE, 16PT", BMXDRA1605 (relay)
+    qty: 1
+  - tags: [CR1, CR2, CR4, CR5, CR7, CR8A, CR10A, CR10B, CR17, CR18, CR19, CR20, CR21]
+    category: relay
+    specs: {contacts: 4, coil: 24VDC}              # RXM4AB1BD
+    qty: 13
+  - tags: [CR16]
+    category: relay
+    specs: {contacts: 4, coil: 120VAC}             # RXM4AB2F7
+    qty: 1
+  - tags: []
+    category: relay_socket
+    specs: {contacts: 4}                           # RXZE2M114 (bases for the 4PDT RXM relays), BOM qty 20
+    qty: 20
+  - tags: []
+    category: relay_socket
+    specs: {}                                      # 8501NR51 octal bases for PMR, SF1, SF2, CR13
+    qty: 4
+  - tags: [PB1, PB2]
+    category: pushbutton
+    specs: {contact: 1NO}                          # 9001SKR1BH5, TeSys T reset on inner door
+    qty: 2
+  - tags: [SW4, SW7]
+    category: selector_switch
+    specs: {positions: 2, operation: maintained}   # 9001KS11BH2
+    qty: 2
+  - tags: [SW1, SW2]
+    category: selector_switch
+    specs: {positions: 3, operation: maintained}   # 9001KS43BH2, HAND-OFF-AUTO
+    qty: 2
+  # ---- not in catalog (must be flagged)
+  - tags: [CB1, CB2]
+    category: not_in_catalog
+    description: "Main and emergency breakers 3P 250A electronic trip, mechanically interlocked (JJL36250U31X); above 100A catalog max"
+    qty: 2
+    must_flag: true
+  - tags: [PDB1A, PDB1B, PDB1C]
+    category: not_in_catalog
+    description: "Power distribution blocks 1P 350A (Bussmann 16325-1); above 310A catalog max"
+    qty: 3
+    must_flag: true
+  - tags: [NB1]
+    category: not_in_catalog
+    description: "Neutral distribution block 1P 350A (16325-1); above 310A catalog max"
+    qty: 1
+    must_flag: true
+  - tags: [T1]
+    category: not_in_catalog
+    description: "3kVA 480V-120V single-phase transformer with enclosure; above 1000VA catalog max"
+    qty: 1
+    must_flag: true
+  - tags: [T2]
+    category: not_in_catalog
+    description: "Transformer 120V/24V 100VA; catalog transformers are 480/240V primary, 120V secondary"
+    qty: 1
+    must_flag: true
+  - tags: [PM1, PM2]
+    category: not_in_catalog
+    description: "TeSys T motor management controller LTMR27EBD + LTMEV40BD extension + connector"
+    qty: 2
+    must_flag: true
+  - tags: [PMR]
+    category: not_in_catalog
+    description: "Phase monitor relay SDU-100-ASA"
+    qty: 1
+    must_flag: true
+  - tags: [SF1, SF2]
+    category: not_in_catalog
+    description: "Leak detection / seal-fail relays PNRU110A/BE"
+    qty: 2
+    must_flag: true
+  - tags: [CR11, CR12]
+    category: not_in_catalog
+    description: "Control relays 4PDT, 24VAC coil (RXM4AB1B7); catalog relays are 24VDC/120VAC only"
+    qty: 2
+    must_flag: true
+  - tags: [CR13]
+    category: not_in_catalog
+    description: "Time-delay relay 24VAC, 1-10 s (9050JCK11V14)"
+    qty: 1
+    must_flag: true
+  - tags: [BYP]
+    category: not_in_catalog
+    description: "UPS bypass relay 3PDT 120VAC 10A with status LED (RUMC3AB2F7 + RUZSC3M base); catalog relays are 2 or 4 pole"
+    qty: 1
+    must_flag: true
+  - tags: [120VAC_UPS]
+    category: not_in_catalog
+    description: "UPS 120VAC 1PH 850VA (SDU-850a)"
+    qty: 1
+    must_flag: true
+  - tags: [120VAC_UPS_RELAY]
+    category: not_in_catalog
+    description: "UPS alarm relay card (SDUCFRELAYCARD)"
+    qty: 1
+    must_flag: true
+  - tags: [24VDC_RED]
+    category: not_in_catalog
+    description: "24VDC power supply redundancy module (8710620000)"
+    qty: 1
+    must_flag: true
+  - tags: [CPSA]
+    category: not_in_catalog
+    description: "Surge arrester 120VAC (DS42S-120)"
+    qty: 1
+    must_flag: true
+  - tags: [SP-1, SP-2, SP-24, SP-25, SP-28]
+    category: not_in_catalog
+    description: "Analog surge protectors 24VDC single channel, plug & base (DLA-24D3)"
+    qty: 5
+    must_flag: true
+  - tags: [SP-5, SP-6, SP-7, SP-8, SP-9, SP-10, SP-11, SP-26, SP-27]
+    category: not_in_catalog
+    description: "Discrete surge protectors 24VDC two channel, plug & base (DLA-24D3)"
+    qty: 9
+    must_flag: true
+  - tags: [PLC_BP]
+    category: not_in_catalog
+    description: "M340 backplane, 8-slot"
+    qty: 1
+    must_flag: true
+  - tags: [PLC_PS]
+    category: not_in_catalog
+    description: "M340 PLC power supply module, 120VAC input"
+    qty: 1
+    must_flag: true
+  - tags: [PLC_MOD_4]
+    category: not_in_catalog
+    description: "M340 analog input module, 8 channel (BMXAMI0810); catalog analog input is 4 channel only"
+    qty: 1
+    must_flag: true
+  - tags: [PLC_MOD_5]
+    category: not_in_catalog
+    description: "M340 Ethernet I/O scanner module (BMXNOE0100)"
+    qty: 1
+    must_flag: true
+  - tags: [PLC_MOD_7]
+    category: not_in_catalog
+    description: "M340 DNP comm module (BMXNOR0200H)"
+    qty: 1
+    must_flag: true
+  - tags: [OPI]
+    category: not_in_catalog
+    description: "Operator interface touchscreen 5.7in, 24VDC (Magelis HMIGT02310)"
+    qty: 1
+    must_flag: true
+  - tags: [ENET_SW_1]
+    category: not_in_catalog
+    description: "Managed Ethernet switch (ConneXium TCSESB083F23F0); catalog has unmanaged switches only"
+    qty: 1
+    must_flag: true
+  - tags: [RAD1]
+    category: not_in_catalog
+    description: "Radio transceiver MDS"
+    qty: 1
+    must_flag: true
+  - tags: [ECR1]
+    category: not_in_catalog
+    description: "Cellular router GE MDS"
+    qty: 1
+    must_flag: true
+  - tags: [SW5, SW6]
+    category: not_in_catalog
+    description: "Cabinet door switches (9007-AP221)"
+    qty: 2
+    must_flag: true
+  - tags: [JB4]
+    category: not_in_catalog
+    description: "Generator termination box (BOM item 6, detailed on E-5.0: enclosure + 5x 1P 175A PDBs)"
+    qty: 1
+    must_flag: true
+not_in_scope: [M1, M2, M3, JB1, JB3, LS1, LS2, LS3, RECP1]
+notes: >-
+  County standard covering 3-20 HP, not one station. CB3/CB4 and MS1/MS2 come from the cross-reference
+  chart: breakers H15-H50 and starters Size 1 (27A) or Size 2 (45A), so their amps are ranges spanning the
+  chart. MS1/MS2 coil is 120VAC from the schematic (starter coils on 120VAC lines) and part number V02.
+  FU5-FU14 are sub-1A GMA fuses; per the labeling rule they get {min: real, max: 1}, though a 1A fuse is not a
+  real substitute for 100-500mA (and GMA 5x20mm is not class CC), so treat those three items with caution.
+  BOM says 4x 1P 10A breakers but only names CB20, CB23, CB24. The ME BOM also has enclosure, subpanels,
+  door stop kits, cabinet fluorescent lights, wire duct, ground bars, cable fittings, antenna cables, antenna
+  surge suppressor, terminal/fuse jumpers, diode modules, MINI-CAS (Flygt only) and PLC terminal connectors;
+  these are untagged or outside the template's categories and are left out. terminal_accessory (end barriers,
+  end stops) is a catalog category not listed in the template; drop those two items if the scorer should
+  ignore accessories. JB4 (generator termination box) is a BOM line of the ME cabinet, so it is labeled as one
+  not_in_catalog item; its internal PDB1-5 are not labeled separately. JB1 (wet-well junction box, sheet E-3.0,
+  "contractor shall mount terminals") is treated as field equipment; its TB1/TB2/TB3 PDBs and TB5-TB7
+  terminals reuse ME tag names, so only JB1 itself is listed in not_in_scope. PB1 is also used on E-1.8 for an
+  external alarm-silence button at JB3; the in-panel PB1/PB2 are the TeSys T reset buttons. Level/flow/
+  pressure transmitters (LT, PIT, FIT, LIT) are field instruments. RECP1 and the area light are on the field
+  side of TB2. Managed Ethernet switch labeled not_in_catalog (catalog switches are unmanaged).

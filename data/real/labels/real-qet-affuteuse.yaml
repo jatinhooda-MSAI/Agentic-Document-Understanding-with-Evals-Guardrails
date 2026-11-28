@@ -1,0 +1,158 @@
+# Draft label: QElectroTech example "affuteuse" (knife grinder, 3x220V 50Hz, 24VAC control). French, IEC.
+# Source of truth: nomenclature on folio 13, cross-checked against folios 3-11.
+id: real-qet-affuteuse
+labeled_by: claude-draft
+labeled_on: "2026-11-30"
+source_pages: "all"
+items:
+  # ---- in catalog
+  - tags: [D1]
+    category: circuit_breaker
+    specs: {poles: 3, amps: {min: 32, max: 40}, curve: D}   # iC60N D32, 3P on folio 3
+    qty: 1
+  - tags: [itcv]
+    category: disconnect
+    specs: {}            # 3P load switch after D1 (folio 3); not in the parts list, rating not stated
+    qty: 1
+  - tags: [repartiteur]
+    category: power_distribution_block
+    specs: {}            # dashed "repartiteur" box on folio 3; not in the parts list, rating not stated
+    qty: 1
+  - tags: [FU1]
+    category: fuse_holder
+    specs: {poles: 2}    # Legrand 05828 10x38, two fuse elements drawn on folio 4
+    qty: 1
+  - tags: [FU1]
+    category: fuse
+    specs: {amps: 4}     # "4 A gl"
+    qty: 2
+  - tags: [BR]
+    category: contactor
+    specs: {amps: 25, coil: 24VAC}                # 3RT2026-1AB00 (25A AC-3, 24VAC coil)
+    qty: 1
+  - tags: [GA, DR]
+    category: contactor
+    specs: {amps: {min: 7, max: 9}, coil: 24VAC}  # 3RA1315-8XB30-1AB0 reversing pair (7A AC-3, 24VAC)
+    qty: 2
+  - tags: [PPE, DESC]
+    category: contactor
+    specs: {amps: {min: 7, max: 9}}               # 3RT2015-1BB42 (7A AC-3); coil left out, see notes
+    qty: 2
+  - tags: [S2]
+    category: pushbutton
+    specs: {color: blue, contact: 1NO}            # reset button ZB4BW36 (illuminated), 43-44 NO
+    qty: 1
+  - tags: [AUTO/MANU]
+    category: selector_switch
+    specs: {operation: maintained, contact: 2NO}  # ZB4BD2 head; two NO contacts on folio 7
+    qty: 1
+  - tags: []
+    category: terminal_block
+    specs: {kind: feed-through}   # folio 9: 12, folio 10: 19, folio 11: 18 (incl. 2 spares "-")
+    qty: 49
+  - tags: []
+    category: terminal_block
+    specs: {kind: ground}         # folio 9: 4, folio 10: 4, folio 11: 1
+    qty: 9
+  # ---- not in catalog (must be flagged)
+  - tags: [Q1]
+    category: not_in_catalog
+    description: "Motor protection circuit breaker GV2-ME05, 0.63-1A (combined breaker + overload, no catalog equivalent)"
+    qty: 1
+    must_flag: true
+  - tags: [Q2]
+    category: not_in_catalog
+    description: "Motor protection circuit breaker GV2-ME07, 1.6-2.5A (combined breaker + overload)"
+    qty: 1
+    must_flag: true
+  - tags: [Q3]
+    category: not_in_catalog
+    description: "Motor protection circuit breaker GV2-ME22, 20-25A (combined breaker + overload)"
+    qty: 1
+    must_flag: true
+  - tags: [Q4]
+    category: not_in_catalog
+    description: "Motor protection circuit breaker GV2-ME06, 1-1.6A (combined breaker + overload)"
+    qty: 1
+    must_flag: true
+  - tags: [D2]
+    category: not_in_catalog
+    description: "Circuit breaker 2P, 1A, curve D (iC60N D1A); catalog has curve D only in 3P"
+    qty: 1
+    must_flag: true
+  - tags: [T1]
+    category: not_in_catalog
+    description: "Control transformer 63VA, 220/400V primary, 24V secondary (Legrand 42302); catalog has 480/240V primary, 120V secondary only"
+    qty: 1
+    must_flag: true
+  - tags: [PR1]
+    category: not_in_catalog
+    description: "Safety relay Preventa XPS-AC5121, 24VAC"
+    qty: 1
+    must_flag: true
+  - tags: [DCY]
+    category: not_in_catalog
+    description: "Control relay CA2KN40B7, 4NO, 24VAC coil; catalog relays are 24VDC/120VAC only"
+    qty: 1
+    must_flag: true
+  - tags: [KA1]
+    category: not_in_catalog
+    description: "Relay KA1 ('relais voyant'), 24VAC control circuit; not in parts list, no 24VAC relay in catalog"
+    qty: 1
+    must_flag: true
+  - tags: [T1, T2]
+    category: not_in_catalog
+    description: "Time-delay relays T1/T2 on folio 6 (translation timers); not in parts list"
+    qty: 2
+    must_flag: true
+  - tags: [P1]
+    category: not_in_catalog
+    description: "Pass counter Crouzet NTR 800D"
+    qty: 1
+    must_flag: true
+  - tags: [A1]
+    category: not_in_catalog
+    description: "Ammeter 0-50A, 50/5 input (Socomec R72A90-A)"
+    qty: 1
+    must_flag: true
+  - tags: [TI]
+    category: not_in_catalog
+    description: "Current transformer 50/5 on spindle motor feed (folio 3); not in parts list"
+    qty: 1
+    must_flag: true
+  - tags: [VERRINE]
+    category: not_in_catalog
+    description: "Stack light (colonne) 24V, Schneider XVBC34"
+    qty: 1
+    must_flag: true
+  - tags: [V1]
+    category: not_in_catalog
+    description: "Pilot light 'sous tension', LED 220VAC (ZBV...M1); no 220VAC pilot light in catalog"
+    qty: 1
+    must_flag: true
+  - tags: [V2]
+    category: not_in_catalog
+    description: "Pilot light 'defaut', red, 24VAC (ZBVB4); catalog pilot lights are 120VAC/24VDC only"
+    qty: 1
+    must_flag: true
+not_in_scope: [M, M_CROUZET, FC_D, FC_G, ATU_CABLE, ATU_BROCHE, MA, G, D]
+notes: >-
+  European machine panel (3x220V, 24VAC control); many devices have no US-catalog equivalent, so the
+  not_in_catalog list is long by nature. Judgment calls: (1) Q1-Q4 are GV2-ME motor circuit breakers
+  (combined thermal-magnetic), labeled not_in_catalog rather than overload_relay. (2) GA/DR are one
+  Siemens 3RA13 reversing assembly in the parts list (DR qty 0); labeled as two contactors.
+  (3) Contactor amps and coil voltages are decoded from Siemens part numbers, not printed as text.
+  PPE/DESC part number 3RT2015-1BB42 is a 24VDC coil but the control circuit is 24VAC, so coil is left out.
+  (4) Items whose stated variant does not exist in the catalog (2P curve-D breaker, 24VAC relays, 220VAC and
+  24VAC pilot lights, 24V-secondary transformer) are labeled not_in_catalog/must_flag. (5) The "coffret de
+  commande" (folio 7) is a separate operator box on a 19G1 cable; its devices (S2, AUTO/MANU, V1, V2, P1, A1)
+  are counted as panel-builder supply. Machine-mounted devices wired through "bornier organes" (BP BR station:
+  MA, ATU_BROCHE; BP CHARIOT pendant: G, D, DCY pushbutton; limit switches; ATU_CABLE) are out of scope.
+  The tag DCY is used both for the field pushbutton and the in-panel relay, so DCY is not listed in
+  not_in_scope. (6) itcv (disconnect) and repartiteur (PDB), timers T1/T2, KA1 and the CT are drawn but
+  missing from the parts list; ratings not stated. (7) AUTO/MANU: parts list says 2-position head ZB4BD2 but
+  the symbol shows 1-0-2, so positions is left out. (8) Pushbutton contact blocks ZB4Z101/Z102 are treated as
+  part of the operators, not separate items. The parts list also has untagged contactor auxiliary contact
+  blocks (3x 3RH2911-1HA30, 2x 3RH1921-1FA40); they are left out because untagged not_in_catalog items
+  cannot be matched to a flag. Terminal size is not stated (cables 4G10, 4G6, 4G1.5, 19G1),
+  so terminals carry kind only. The parts list says T1 is "63KVA"; folio 4 says 63VA.
