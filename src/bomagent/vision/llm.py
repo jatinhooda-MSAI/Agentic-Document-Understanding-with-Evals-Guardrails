@@ -56,6 +56,10 @@ class Usage:
 
 def cost_of(model: str, u: dict) -> float:
     p = PRICES.get(model) or PRICES["claude-opus-5-5"]
+    prompt = (u.get("input_tokens", 0) or 0) + (u.get("cache_creation_input_tokens", 0) or 0) + (
+        u.get("cache_read_input_tokens", 0) or 0)
+    if "long" in p and prompt > p["long_threshold"]:
+        p = p["long"]
     return (u.get("input_tokens", 0) * p["input"] + u.get("output_tokens", 0) * p["output"]
             + u.get("cache_creation_input_tokens", 0) * p["cache_write"]
             + u.get("cache_read_input_tokens", 0) * p["cache_read"]) / 1e6

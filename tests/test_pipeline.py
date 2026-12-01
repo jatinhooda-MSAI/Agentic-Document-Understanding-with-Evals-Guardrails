@@ -40,3 +40,12 @@ def test_unknown_part_numbers_are_removed_and_quote_is_never_auto_approved(drawi
     assert all(ln.part_number != "ZX-FAKE-1" for ln in q.lines)
     assert q.status in ("draft", "needs_review") and q.approved_by is None
     assert approve(q, "Reviewer").status == "approved"
+
+
+def test_misread_default_gauge_in_notes_is_ignored():
+    """Regression: a note misread as '#19 AWG' (not a wire size) crashed the quote."""
+    from bomagent.pipeline.state import merge
+    from bomagent.schemas import PageExtraction
+
+    st = merge([PageExtraction(page=1, notes=["CONTROL WIRING #19 AWG, 24VDC WIRING #18 AWG UNLESS NOTED."])], "x")
+    assert st.control_ac_gauge == "16" and st.control_dc_gauge == "18"

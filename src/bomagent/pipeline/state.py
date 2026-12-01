@@ -157,12 +157,13 @@ def merge(pages: list[PageExtraction], drawing_id: str, guard: GuardrailLog | No
             for code, full in MFRS.items():
                 if full.upper().split()[0] in name:
                     st.preferred_manufacturer = full
+        # default gauges from the notes; a misread that isn't a real wire size is ignored, not trusted
         m = re.search(r"CONTROL WIRING\s*#\s*(\d+)", n.upper())
-        if m:
-            st.control_ac_gauge = m.group(1)
+        if m and normalize_gauge(m.group(1)):
+            st.control_ac_gauge = normalize_gauge(m.group(1))
         m = re.search(r"24\s*VDC WIRING\s*#\s*(\d+)", n.upper())
-        if m:
-            st.control_dc_gauge = m.group(1)
+        if m and normalize_gauge(m.group(1)):
+            st.control_dc_gauge = normalize_gauge(m.group(1))
     # untrusted text guardrail
     texts = [("note", n) for n in notes] + [(f"device {d.tag}", t) for d in devices.values() for t in d.texts]
     texts += [("title block", v) for v in title.values()] + [("bom", r.description) for r in bom]
