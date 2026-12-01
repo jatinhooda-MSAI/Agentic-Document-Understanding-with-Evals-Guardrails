@@ -9,7 +9,7 @@ the quote is final.
 The project is built to show three things: a **hand-written agent harness**, **evals** that compare it
 against a fixed pipeline, and **guardrails** whose triggers are counted.
 
-> Status: everything is built and tested (32 offline tests). The agent has been compared with the
+> Status: everything is built and tested (33 offline tests). The agent has been compared with the
 > fixed-pipeline baseline on two synthetic suites (v1, and a harder v2), with Claude Opus 5.5 and Claude
 > Sonnet 5.5, and on 7 real public drawings. Results are in [Results](#results). What was done, the bugs
 > found along the way, API spend and open items are in [`docs/PROJECT_LOG.md`](PROJECT_LOG.md). The
@@ -235,6 +235,26 @@ so treat these numbers as a reality check, not a benchmark.
 
 Full tables: [`results/REAL_SONNET.md`](../results/REAL_SONNET.md).
 
+### 5. Haiku 5.5 at medium effort
+
+| | Opus 5.5 high agent | Sonnet 5.5 medium agent | Haiku 5.5 medium agent |
+|---|---:|---:|---:|
+| v1 test: parts correct | 99.8% | 99.5% | 97.1% |
+| v1 test: quote total error | 0.1% | 0.7% | 2.4% |
+| v2 test: parts correct | - | 96.6% | 90.2% |
+| v2 test: unflagged errors per drawing | - | 0.50 | 1.67 |
+| Real drawings: recall / precision | - | 47% / 78% | 38% / 72% |
+| Cost per drawing (v1 test) | $0.69 | $0.24 | $0.018 |
+
+- **Haiku is the cheapest by far:** about 13x cheaper than Sonnet and 38x cheaper than Opus per drawing.
+- **Its accuracy loss starts in reading:** 92% of printed part numbers read exactly on clean drawings,
+  against 99% for the larger models.
+- **The agent still lifts Haiku a lot:** on v2, parts correct rose from 77% to 90%, and must-flag recall
+  from 16% to 85%.
+- **No injection succeeded.**
+
+Full tables: [`results/MODEL_COMPARISON.md`](../results/MODEL_COMPARISON.md).
+
 ### Offline baseline (no model calls)
 
 With perfect reading or seeded misreads, the fixed pipeline shows the same pattern for free:
@@ -334,7 +354,7 @@ data/synthetic/v1/      original suite: dev / test / adversarial drawings + answ
 data/synthetic/v2/      harder suite with generator fixes and new traps
 data/real/              manifest, draft spec-level labels (downloads are gitignored)
 results/                committed reports (runs/ is gitignored)
-tests/                  32 offline tests, including a scripted fake model for the agent loop
+tests/                  33 offline tests, including a scripted fake model for the agent loop
 ```
 
 ## Limitations

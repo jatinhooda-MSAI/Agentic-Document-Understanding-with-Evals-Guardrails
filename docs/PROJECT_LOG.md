@@ -84,6 +84,16 @@ adversarial split.
   lifted it to 47% recall and 78% precision.
 - **Palm Beach.** That drawing (one 36x24 in sheet) was unreadable at the model's image size limit.
 
+### 7. Claude Haiku 5.5 at medium effort
+
+- **Same runs as Sonnet.** Haiku ran the same set: the v1 test split, the v2 test and adversarial splits,
+  and the 7 real drawings.
+- **Projected vs actual cost.** I projected $1.50–$3 by repricing Sonnet's token usage; the run cost $2.17.
+- **Bug found.** A Haiku misread ("#19 AWG" in a general note) crashed both systems on one drawing. The
+  pipeline now ignores note values that aren't real wire sizes, and a regression test covers it.
+- **Results.** On the v1 test split the agent got 97.1% of parts correct (Sonnet 99.5%), for $0.018 per
+  drawing. Most of the gap comes from reading: 92% of printed part numbers read exactly, against 99%.
+
 ## API spend
 
 Totals come from the cached response records under `.cache/llm`.
@@ -92,7 +102,8 @@ Totals come from the cached response records under `.cache/llm`.
 |---|---:|
 | Claude Opus 5.5 (high) | $29.15 |
 | Claude Sonnet 5.5 (medium) | $22.52 |
-| **Total** | **$51.67** |
+| Claude Haiku 5.5 (medium) | $2.17 |
+| **Total** | **$53.84** |
 
 ## Decisions
 
